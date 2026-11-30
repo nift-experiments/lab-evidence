@@ -46,6 +46,7 @@ def main():
             for pair in range(a.warmups+a.samples):
                 order=['v4.12','v4.13'] if pair%2==0 else ['v4.13','v4.12']
                 # ABBA across adjacent pairs: pair even A,B; pair odd B,A.
+                rec['order'].append(order)
                 for name in order:
                     nift=versions[name]
                     if case=='fresh-full':
@@ -66,7 +67,6 @@ def main():
                     r,out,err=measure(cmd,cwd,env,3600)
                     if r['exit_code'] or r['timeout']:raise RuntimeError(f'{name} {case} failed: {err[-1000:]}')
                     rec[name].append({'round':pair,'warmup':pair<a.warmups,'wall_ms':r['wall_ms'],'peak_rss_kib':r['peak_rss_kib']})
-                    rec['order'].append(order)
                     if case in ('warm-full','no-op','one-page','shared-template'):
                         validate('Nift',cwd,a.pages)
                     if case in ('one-page','shared-template'):
@@ -83,7 +83,7 @@ def main():
         old=vals['v4.12'];new=vals['v4.13'];ratios=[]
         for o,n in zip(old,new): ratios.append(n['wall_ms']/o['wall_ms'])
         med=statistics.median(ratios);boot=[]
-        for _ in range(2000):
+        for _ in range(1000000):
             sample=[random.choice(ratios) for _ in ratios];boot.append(statistics.median(sample))
         boot.sort();lo=boot[int(.025*len(boot))];hi=boot[int(.975*len(boot))-1]
         rec['paired_ratio_median']=med;rec['paired_ratio_ci95']=[lo,hi];rec['percent_change']=100*(med-1);rec['classification']=('unchanged' if abs(med-1)<=.03 else 'minor' if med<1.05 else 'meaningful' if med<1.10 else 'clear' if med<1.15 else 'high-priority')
