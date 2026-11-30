@@ -1,0 +1,88 @@
+=== identity
+2026-11-30T08:52:57Z
+Linux localhost 6.8.0-149-generic #149-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 23 13:21:10 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+CPU(s):                                  4
+Model name:                              AMD EPYC 7642 48-Core Processor
+BIOS Model name:                         pc-q35-10.1  CPU @ 2.0GHz
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+Hypervisor vendor:                       KVM
+               total        used        free      shared  buff/cache   available
+Mem:         8131768      553604     6410292         964     1478572     7578164
+0-3
+=== tools
+v22.22.1
+Nift v4.13.0
+2.11.7
+23.3.0
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+=== probe
+[
+  {
+    "starts": [
+      "generate-schema",
+      "asset-00000",
+      "build-helper",
+      "lint",
+      "asset-00004",
+      "asset-00002",
+      "asset-00006",
+      "generate-client",
+      "asset-00001",
+      "asset-00003",
+      "asset-00005",
+      "typecheck",
+      "asset-00007",
+      "unit-test",
+      "docs",
+      "build-web",
+      "package",
+      "integration-test",
+      "verify",
+      "release-prep"
+    ],
+    "complete": [
+      "asset-00000",
+      "asset-00001",
+      "asset-00002",
+      "asset-00003",
+      "asset-00004",
+      "asset-00005",
+      "asset-00006",
+      "asset-00007",
+      "build-helper",
+      "build-web",
+      "docs",
+      "generate-client",
+      "generate-schema",
+      "integration-test",
+      "lint",
+      "package",
+      "release-prep",
+      "typecheck",
+      "unit-test",
+      "verify"
+    ],
+    "failed": [],
+    "peak_concurrency": 2,
+    "output_hashes": {
+      "generate-schema": "ca1cce324db53bb085c21a60611d6842365e303cda
+=== hash
+c1fa47ecfded618b66c25e788ae02ad29e1ec4d5ae1024f6371eedbb2b1e0a71  /opt/campaign/tools/bin/nift
+c3240245f7235cd9d564d390533a9d39f75f54fcfa32f9dd602010a944ce1dcd  work/measure
+729198397051319a94ce7eef7e53987d53dabc57a71ff66d8430dc402d8316e0  work/tiny-body
