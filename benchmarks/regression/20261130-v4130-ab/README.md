@@ -1,27 +1,55 @@
 # Nift v4.12.0 vs v4.13.0 paired regression evidence
 
-Internal regression investigation only; not part of the public lab comparison.
+Internal investigation only; not part of the public lab competition.
 
-- Source-built both tags from exact release tags with the same GCC 13.3/default
-  Make flags on one fresh g6-standard-4 Linode (AMD EPYC 7642, 4 vCPU/8 GiB,
-  Ubuntu 24.04.5). Nift v4.12 binary `7dd42dce...`; v4.13 source-built binary
-  `9db24584...`. No public website result is replaced.
-- `ab-v412-v413.json`: 10,000-page website fixture, 15 paired measured samples
-  plus 3 warmups per case, ABBA ordering; full/warm/no-op/one-page/shared.
-- `nift-ab-v412-v413.json`: paired Nift-only scripting workloads, 10 measured +
-  2 warmups, ABBA ordering.
-- `profile-ab.json`: `perf stat` counters for fresh and warm 10k builds.
+- Both versions were built from exact tags with the same GCC 13.3/default Make
+  flags on one fresh g6-standard-4 Linode (AMD EPYC 7642, 4 vCPU/8 GiB,
+  Ubuntu 24.04.5). See `builds.json`/`hosts.json`.
+- `ab-v412-v413-30.json`: 10,000-page website fixture, 30 measured pairs plus
+  5 warmups, ABBA ordering. The earlier 15-sample file was under-resampled and
+  is retained only as a diagnostic.
+- `nift-ab-v412-v413.json`: paired Nift-only scripting workloads, 10 measured
+  pairs + 2 warmups.
+- `task-ab-v4*-cell13`: same-host 1,000-task full-dirty task-runner A/B.
+- `profile-ab.json`: perf counters for fresh/warm 10k builds.
 
-Website paired result: fresh +9.68% slower (95% bootstrap median-ratio CI
-1.008–1.210), warm full −2.54% (CI 0.968–1.018, unchanged), no-op +3.22%
-(CI 0.929–1.055), one-page −7.85% (CI 0.884–0.978), shared-template −2.09%
-(CI 0.971–1.024). The earlier +13.4%/+13.6% public-adjacent comparison mixed
-release/source and host conditions; it is not treated as a controlled result.
-Perf counters show lower v4.13 instructions/cycles on both fresh and warm, so
-the fresh wall regression is not explained by additional CPU work; first-build
-I/O/metadata is the leading hypothesis, not Runtime 2.0.
+## Website classification
 
-Scripting paired result: large changes favour v4.13 (loops −92.8%, function
-calls −95.8%, sort/index −89.1%, BFS −88.1%, JSON transform −82.2%),
-consistent with Runtime 2.0 replacing the legacy path. No-op was unchanged
-(−1.4%, CI crosses 1).
+Using 1,000,000 bootstrap resamples of the 30 paired ratios:
+
+| Case | Median ratio | Change | 95% CI | Classification |
+|---|---:|---:|---:|---|
+| fresh full | 1.0726 | +7.26% | 0.9871–1.1441 | possible/unresolved; CI includes 1 |
+| warm full | 0.9856 | −1.44% | 0.9678–1.0129 | unchanged |
+| no-op | 0.9687 | −3.13% | 0.9197–1.0138 | unchanged |
+| one-page | 0.9638 | −3.62% | 0.9529–0.9916 | slightly faster |
+| shared template | 0.9780 | −2.20% | 0.9466–1.0167 | unchanged |
+
+The earlier +13.4% fresh / +13.6% warm cross-host comparison is not controlled
+and must not be used. The controlled result is a possible fresh-only slowdown,
+not a confirmed 13–14% regression; warm full is unchanged.
+
+Perf counters show v4.13 with fewer instructions/cycles on the profiled runs, so
+the fresh wall difference is not explained by extra CPU work. First-build
+I/O/metadata remains a hypothesis; the counters do not prove it.
+
+## Scripting improvements
+
+v4.13 (Runtime 2.0 default) vs v4.12 (legacy default), same host, paired:
+
+- loops: −92.8% (13.9× faster)
+- function calls: −95.8% (23.8× faster)
+- sort/index: −89.1% (9.2× faster)
+- BFS: −88.1% (8.4× faster)
+- JSON transform: −82.2% (5.6× faster)
+- allocation: −91.2% (11.7× faster)
+- no-op: −1.4% (CI crosses 1; unchanged)
+
+These are engine-default script microbenchmark results, not website-build or
+general application claims.
+
+## Task regression check
+
+Same-host 1,000-task full-dirty A/B: v4.12 Nift 17,652.9 ms; v4.13 Nift
+14,610.2 ms — v4.13 is 17.2% faster. The earlier cross-host +28.7% apparent
+regression was confounded by host/kernel/date and is not confirmed.
