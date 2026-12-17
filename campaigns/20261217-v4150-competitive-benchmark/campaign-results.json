@@ -878,10 +878,11 @@
         "note": "v4.14.0 baseline vs v4.15.0 current; host/toolchain and filter-supplement differences remain; descriptive only."
       },
       "raw_files": [
-        "out/filesystem/evidence/work/official",
-        "out/filesystem/evidence-filter/work/official",
-        "out/filesystem/primary-audit.log",
-        "out/filesystem/filter-audit.log",
+        "benchmarks/filesystem-automation/20261217-v4150/evidence/work/official/summary.json",
+        "benchmarks/filesystem-automation/20261217-v4150/evidence-filter/work/official/summary.json",
+        "benchmarks/filesystem-automation/20261217-v4150/evidence/work/official/observations.jsonl",
+        "benchmarks/filesystem-automation/20261217-v4150/evidence-filter/work/official/observations.jsonl",
+        "benchmarks/filesystem-automation/20261217-v4150/postexec-memory.json",
         "out/filesystem/filesystem-primary.tgz",
         "out/filesystem/filesystem-filter.tgz"
       ]
@@ -1073,10 +1074,10 @@
         "note": "v4.14.0 baseline vs v4.15.0 current; descriptive only."
       },
       "raw_files": [
-        "out/concurrency/evidence/work/refresh-official/summary.json",
-        "out/concurrency/evidence/work/refresh-official/observations.jsonl",
-        "out/concurrency/evidence/work/environment.json",
-        "out/concurrency/evidence/work/refresh-official/audit.json"
+        "benchmarks/concurrency/20261217-v4150/evidence/work/refresh-official/summary.json",
+        "benchmarks/concurrency/20261217-v4150/evidence/work/refresh-official/observations.jsonl",
+        "benchmarks/concurrency/20261217-v4150/evidence/work/environment.json",
+        "benchmarks/concurrency/20261217-v4150/evidence/work/refresh-official/audit.json"
       ]
     },
     "task": {
@@ -1250,14 +1251,13 @@
       ],
       "historical": {
         "series": "20261216-v4140",
-        "note": "v4.14.0 measured on the same CPU model (EPYC 7642), same suite commit and Ubuntu 24.04.5/kernel 6.8.0-149. Nift improved across the selected cells."
+        "note": "v4.14.0 baseline vs v4.15.0 current on the same CPU model (EPYC 7642), same suite commit; Nift was slower on most current selected cells; descriptive comparison only; see raw identities."
       },
       "raw_files": [
         "out/task/task-official/observations.jsonl",
         "out/task/task-official/summary.json",
         "out/task/task-official/identity.json",
-        "out/task/official-audit.log",
-        "out/task/official-failed-cache.log"
+        "out/task/official-audit.log"
       ]
     },
     "build": {
@@ -1431,10 +1431,10 @@
         "note": "v4.14.0 baseline vs v4.15.0 current; cross-node/cross-toolchain differences cannot be attributed solely to Nift; descriptive only; no outliers removed."
       },
       "raw_files": [
-        "out/build/evidence/build-systems-official/summary.json",
-        "out/build/evidence/build-systems-official/observations.jsonl",
-        "out/build/evidence/build-systems-official/identity.json",
-        "out/build/evidence/build-systems-official/validation.json",
+        "benchmarks/build-systems/20261217-v4150/evidence/build-systems-official/summary.json",
+        "benchmarks/build-systems/20261217-v4150/evidence/build-systems-official/observations.jsonl",
+        "benchmarks/build-systems/20261217-v4150/evidence/build-systems-official/identity.json",
+        "benchmarks/build-systems/20261217-v4150/evidence/build-systems-official/validation.json",
         "out/build/build-evidence.tgz"
       ]
     },
@@ -1737,10 +1737,10 @@
         "note": "v4.14.0 baseline vs v4.15.0 current with an embedded adapter linked to exact release source; same suite; descriptive only."
       },
       "raw_files": [
-        "out/template/evidence/work/official/summary.json",
-        "out/template/evidence/work/official/observations.jsonl",
-        "out/template/evidence/work/official/environment.json",
-        "out/template/evidence/work/official/audit.json",
+        "benchmarks/template-engines/20261217-v4150/evidence/work/official/summary.json",
+        "benchmarks/template-engines/20261217-v4150/evidence/work/official/observations.jsonl",
+        "benchmarks/template-engines/20261217-v4150/evidence/work/official/environment.json",
+        "benchmarks/template-engines/20261217-v4150/evidence/work/official/audit.json",
         "out/template/template-evidence.tgz"
       ]
     },

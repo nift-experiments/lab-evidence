@@ -2,7 +2,7 @@
 
 Published release: **v4.15.0** (6fbb00a10a0dc6631b10022fb8ebfda1e7a4de93, release commit `a5014e5d9e83b250fd2476fa83e423929cb34867`); measured Linux executable SHA-256 `8feacba13c239d22b379d810fc037191c8e7b9ea6292dcd5282ca2dbe7e702fd`; archive `39fb04cfc2098f35755a2084863e76aa093935501d493e23e089e22716e8b9b6`.
 
-**Status:** all eight established suites completed against the published v4.15.0 Linux executable on fresh hosts. Raw evidence is preserved in canonical `nift-experiments/lab-evidence`. Historical comparisons are descriptive; suites use the same methodologies, workload sets and competitor versions as the frozen v4.14.0 campaign. No outliers were removed.
+**Status:** all eight established suites produced complete evidence against the published v4.15.0 Linux executable on fresh hosts; final exit files are 0 after the disclosed filesystem post-processing rescue. Raw evidence is preserved in canonical `nift-experiments/lab-evidence`. Historical comparisons are descriptive; suites use the same methodologies, workload sets and competitor versions as the frozen v4.14.0 campaign. No outliers were removed.
 
 ## Method and infrastructure
 
@@ -12,7 +12,7 @@ Published release: **v4.15.0** (6fbb00a10a0dc6631b10022fb8ebfda1e7a4de93, releas
 | CPU models | Scripting/filesystem/concurrency/task/build/template/website: AMD EPYC 7642; shell: AMD EPYC 7542 |
 | Affinity / engine | scripting/shell/template pinned CPU 0; filesystem/concurrency/task/build/website CPUs 0–3; Runtime 2.0 default; website all-core build-threads=-1 and GOMAXPROCS unset |
 | Budget / projected spend | US$10.00 authorized / US$1.72 projected; teardown receipt `teardown.json` |
-| Lifecycle | All eight suite scripts exited 0; raw outputs fetched before deletion; confirmed HTTP 404 per instance and empty Linode instance list |
+| Lifecycle | All eight suites completed and produced raw evidence; final exit files are 0 after the disclosed filesystem post-processing rescue; outputs fetched before deletion; confirmed HTTP 404 per instance and empty Linode instance list |
 
 **Filesystem post-processing note:** measurements and audits completed, but the filter-suite copy lacked `scripts/audit_distributions.py`; the parent suite script was copied in, the distribution audit was run (90 filter cells, 2,190 measured + 90 warmups, pass), the evidence archives were packaged, and the separate single-request post-exec memory diagnostic was run. No measured observations, fixtures or sampling decisions were changed.
 
@@ -21,7 +21,7 @@ Published release: **v4.15.0** (6fbb00a10a0dc6631b10022fb8ebfda1e7a4de93, releas
 | Suite | Coverage | Status / qualification |
 |---|---|---|
 | scripting | 260 jobs; 2,600 measured + 520 warmups; 15 families; 30 Nift cells | All exact checks passed; Runtime 2.0 verification 30/30 VM-only (legacy executions 0) |
-| shell | 76 startup cells + 141 workload jobs; 7,855 measured startup + 1,275 measured workload observations + warmups | Workload validation passed; exact exit/stdout/stderr checks; Runtime 2.0 syntax compatibility patch |
+| shell | 76 startup cells (4,900 repeated + 1,680 fresh measured = 6,580 startup; 456 warmups) + 141 workload jobs (1,275 measured + 255 warmups); 7,855 measured total | Workload validation passed; exact exit/stdout/stderr checks; Runtime 2.0 syntax compatibility patch |
 | filesystem | 752 cells (662 primary + 90 filter); 14,264 measured + 752 warmups | Primary and filter audits passed; exact result hashes; Runtime 2.0 syntax patch; filter predicate supplement matching expected hashes |
 | concurrency | 608 supported cells + 32 explicitly unsupported cells; 10,290 measured + 1,216 warmups | Audit passed; unsupported cells retained as refusals, not timings |
 | task-runners | 93 cells / 31 configurations × 3 runners; 1,434 measured + 93 warmups | Audit all_correct; Nift lowest median in 31/31 configurations; no rejected timing attempt in this fresh run |
@@ -210,7 +210,7 @@ Source-reuse and prepared persistent modes remain slower than prepared peer engi
 | 10000 | 10000 | fresh-full | 1,235.83 | 1,272.78 |
 | 10000 | 10000 | targeted-one-page | 163.39 | 139.46 |
 
-Nift remained fastest overall and improved cold/warm full builds; small incremental no-op/one-page and most targeted cells were slightly slower than the baseline. Astro and VitePress also shifted slower on this host, reinforcing the cross-node qualification.
+Nift remained fastest overall and improved cold/warm full builds; small incremental no-op/one-page cells were slightly slower than baseline. All three targeted fresh-full cells improved, while all three targeted-one-page cells were slower than baseline. Astro and VitePress also shifted slower on this host, reinforcing the cross-node qualification.
 
 ## Independent review and limitations
 
