@@ -1,0 +1,16 @@
+{
+  "adapter": "allcore415.py",
+  "suite_revision": "c8ebd809494e07c329fd006556d3c2afe6fcd66e",
+  "nift_version": "4.15.0",
+  "nift_binary_sha256": "8feacba13c239d22b379d810fc037191c8e7b9ea6292dcd5282ca2dbe7e702fd",
+  "original_sha256": "2456dfb7230926668551439e4e703adec81af8f6ffc47cb89b0ed5e8111ad4f7",
+  "adapted_sha256": "1e78226cabc6aae1d36a0cd3b7334acc6e0e6c5b6aeaa7386f1848c806f7c589",
+  "diff": "--- /opt/campaign/website/scripts/campaign.py\n+++ allcore-memory-adapter\n@@ -12,7 +12,7 @@\n         'Astro':legacy.astro_fixture(base,n,project),'VitePress':legacy.vitepress_fixture(base,n,project)}\n     fs['Nift']=(fs['Nift'][0],[nift,'build','--all'],fs['Nift'][2])\n     p=fs['Nift'][0]/'.nift/config.json'\n-    c=json.loads(p.read_text()); c['config']['build-threads']=1; p.write_text(json.dumps(c))\n+    c=json.loads(p.read_text()); c['config']['build-threads']=-1; p.write_text(json.dumps(c))\n     p=fs['Astro'][0]/'astro.config.mjs'\n     p.write_text('import { defineConfig } from \"astro/config\"; export default defineConfig({ output: \"static\", build: { format: \"file\" } });\\n')\n     p=fs['Hugo'][0]\n@@ -66,7 +66,7 @@\n     result=dict(schema=5,publishable=False,machine=metadata(ROOT),pages=a.pages,\n         workload='minimal generated HTML page throughput; not a real-site migration',\n         notes=['Tool-native sources; VitePress custom minimal theme still hydrates client assets.',\n-               'One CPU affinity recommended; Nift build threads=1; GOMAXPROCS=1.',\n+               'All-core publication: CPU affinity0-3; Nift build threads=-1; Hugo GOMAXPROCS unset.',\n                'Cold means entire fresh fixture; warm-full cleans output and retains internal build state.',\n                'VitePress also generates one 404 page; validated and disclosed, excluded from corpus count.',\n                'wait4 RSS not aggregate tree RSS; see measurement policy.'],\n@@ -82,7 +82,7 @@\n     dest=Path(a.output); dest.parent.mkdir(parents=True,exist_ok=True)\n     def save(): dest.write_text(json.dumps(result,indent=2)+'\\n')\n     with tempfile.TemporaryDirectory(prefix='website-campaign-') as td:\n-        base=Path(td); env=isolated_env(base/'home'); env['GOMAXPROCS']='1'; env['CI']='1'\n+        base=Path(td); env=isolated_env(base/'home'); env.pop('GOMAXPROCS',None); env['CI']='1'\n         warm=fixtures(base/'warm',a.pages,nift,hugo,project)\n         for mode in ('application-cold','warm-full'):\n             jobs={name:dict(id=f'{name}/{mode}',samples=[],command=cmd) for name,(_,cmd,_) in warm.items()}\n",
+  "affinity": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "GOMAXPROCS": "unset"
+}

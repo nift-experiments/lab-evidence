@@ -1,0 +1,76 @@
+Making install in lib
+make[1]: Entering directory '/opt/refresh-tools/src/make-4.4.1/lib'
+make  install-recursive
+make[2]: Entering directory '/opt/refresh-tools/src/make-4.4.1/lib'
+make[3]: Entering directory '/opt/refresh-tools/src/make-4.4.1/lib'
+make[4]: Entering directory '/opt/refresh-tools/src/make-4.4.1/lib'
+make[4]: Nothing to be done for 'install-exec-am'.
+make[4]: Nothing to be done for 'install-data-am'.
+make[4]: Leaving directory '/opt/refresh-tools/src/make-4.4.1/lib'
+make[3]: Leaving directory '/opt/refresh-tools/src/make-4.4.1/lib'
+make[2]: Leaving directory '/opt/refresh-tools/src/make-4.4.1/lib'
+make[1]: Leaving directory '/opt/refresh-tools/src/make-4.4.1/lib'
+Making install in po
+make[1]: Entering directory '/opt/refresh-tools/src/make-4.4.1/po'
+installing be.gmo as /opt/refresh-tools/share/locale/be/LC_MESSAGES/make.mo
+installing bg.gmo as /opt/refresh-tools/share/locale/bg/LC_MESSAGES/make.mo
+installing cs.gmo as /opt/refresh-tools/share/locale/cs/LC_MESSAGES/make.mo
+installing da.gmo as /opt/refresh-tools/share/locale/da/LC_MESSAGES/make.mo
+installing de.gmo as /opt/refresh-tools/share/locale/de/LC_MESSAGES/make.mo
+installing es.gmo as /opt/refresh-tools/share/locale/es/LC_MESSAGES/make.mo
+installing fi.gmo as /opt/refresh-tools/share/locale/fi/LC_MESSAGES/make.mo
+installing fr.gmo as /opt/refresh-tools/share/locale/fr/LC_MESSAGES/make.mo
+installing ga.gmo as /opt/refresh-tools/share/locale/ga/LC_MESSAGES/make.mo
+installing gl.gmo as /opt/refresh-tools/share/locale/gl/LC_MESSAGES/make.mo
+installing he.gmo as /opt/refresh-tools/share/locale/he/LC_MESSAGES/make.mo
+installing hr.gmo as /opt/refresh-tools/share/locale/hr/LC_MESSAGES/make.mo
+installing id.gmo as /opt/refresh-tools/share/locale/id/LC_MESSAGES/make.mo
+installing it.gmo as /opt/refresh-tools/share/locale/it/LC_MESSAGES/make.mo
+installing ja.gmo as /opt/refresh-tools/share/locale/ja/LC_MESSAGES/make.mo
+installing ko.gmo as /opt/refresh-tools/share/locale/ko/LC_MESSAGES/make.mo
+installing lt.gmo as /opt/refresh-tools/share/locale/lt/LC_MESSAGES/make.mo
+installing nl.gmo as /opt/refresh-tools/share/locale/nl/LC_MESSAGES/make.mo
+installing pl.gmo as /opt/refresh-tools/share/locale/pl/LC_MESSAGES/make.mo
+installing pt.gmo as /opt/refresh-tools/share/locale/pt/LC_MESSAGES/make.mo
+installing pt_BR.gmo as /opt/refresh-tools/share/locale/pt_BR/LC_MESSAGES/make.mo
+installing ro.gmo as /opt/refresh-tools/share/locale/ro/LC_MESSAGES/make.mo
+installing ru.gmo as /opt/refresh-tools/share/locale/ru/LC_MESSAGES/make.mo
+installing sr.gmo as /opt/refresh-tools/share/locale/sr/LC_MESSAGES/make.mo
+installing sv.gmo as /opt/refresh-tools/share/locale/sv/LC_MESSAGES/make.mo
+installing tr.gmo as /opt/refresh-tools/share/locale/tr/LC_MESSAGES/make.mo
+installing uk.gmo as /opt/refresh-tools/share/locale/uk/LC_MESSAGES/make.mo
+installing vi.gmo as /opt/refresh-tools/share/locale/vi/LC_MESSAGES/make.mo
+installing zh_CN.gmo as /opt/refresh-tools/share/locale/zh_CN/LC_MESSAGES/make.mo
+installing zh_TW.gmo as /opt/refresh-tools/share/locale/zh_TW/LC_MESSAGES/make.mo
+if test "make" = "gettext-tools"; then \
+  /usr/bin/mkdir -p /opt/refresh-tools/share/gettext/po; \
+  for file in Makefile.in.in remove-potcdate.sin quot.sed boldquot.sed en@quot.header en@boldquot.header insert-header.sin Rules-quot   Makevars.template; do \
+    /usr/bin/install -c -m 644 ./$file \
+		    /opt/refresh-tools/share/gettext/po/$file; \
+  done; \
+  for file in Makevars; do \
+    rm -f /opt/refresh-tools/share/gettext/po/$file; \
+  done; \
+else \
+  : ; \
+fi
+make[1]: Leaving directory '/opt/refresh-tools/src/make-4.4.1/po'
+Making install in doc
+make[1]: Entering directory '/opt/refresh-tools/src/make-4.4.1/doc'
+make[2]: Entering directory '/opt/refresh-tools/src/make-4.4.1/doc'
+make[2]: Nothing to be done for 'install-exec-am'.
+ /usr/bin/mkdir -p '/opt/refresh-tools/share/info'
+ /usr/bin/install -c -m 644 ./make.info ./make.info-1 ./make.info-2 ./make.info-3 '/opt/refresh-tools/share/info'
+ install-info --info-dir='/opt/refresh-tools/share/info' '/opt/refresh-tools/share/info/make.info'
+make[2]: Leaving directory '/opt/refresh-tools/src/make-4.4.1/doc'
+make[1]: Leaving directory '/opt/refresh-tools/src/make-4.4.1/doc'
+make[1]: Entering directory '/opt/refresh-tools/src/make-4.4.1'
+make[2]: Entering directory '/opt/refresh-tools/src/make-4.4.1'
+ /usr/bin/mkdir -p '/opt/refresh-tools/bin'
+  /usr/bin/install -c make '/opt/refresh-tools/bin'
+ /usr/bin/mkdir -p '/opt/refresh-tools/include'
+ /usr/bin/install -c -m 644 src/gnumake.h '/opt/refresh-tools/include'
+ /usr/bin/mkdir -p '/opt/refresh-tools/share/man/man1'
+ /usr/bin/install -c -m 644 doc/make.1 '/opt/refresh-tools/share/man/man1'
+make[2]: Leaving directory '/opt/refresh-tools/src/make-4.4.1'
+make[1]: Leaving directory '/opt/refresh-tools/src/make-4.4.1'
