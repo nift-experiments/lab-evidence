@@ -1,0 +1,50 @@
+STARTUP Nift 158.95610299958207 904.7777289997612
+SESSION Nift 204.5367790005912 failures 0
+STARTUP Hugo 268.4451090008224 867.7518090007652
+SESSION Hugo 475.0852745000884 failures 0
+STARTUP Astro 2819.894697999189 3511.467808000816
+SESSION Astro 186.66566050069378 failures 0
+STARTUP VitePress 599.9425059999339 1305.173016999106
+SESSION VitePress 19.22417849982594 failures 0
+FEEDBACK Nift page_text method explicit_reload ms 81.06504400166159 correct True
+FEEDBACK Nift markdown_article method explicit_reload ms 84.2273109992675 correct True
+FEEDBACK Nift shared_header method explicit_reload ms 88.37175000007846 correct True
+FEEDBACK Nift shared_css method explicit_reload ms 81.44177199937985 correct True
+FEEDBACK Nift shared_data method explicit_reload ms 82.41517199894588 correct True
+FEEDBACK Nift js_component method explicit_reload ms 78.79719499942439 correct True
+FEEDBACK Hugo page_text method server_update_no_explicit_playwright_reload ms 467.5986579986784 correct True
+FEEDBACK Hugo markdown_article method server_update_no_explicit_playwright_reload ms 517.7084959996137 correct True
+FEEDBACK Hugo shared_header method server_update_no_explicit_playwright_reload ms 526.696697999796 correct True
+FEEDBACK Hugo shared_css method server_update_no_explicit_playwright_reload ms 522.0627580001747 correct True
+FEEDBACK Hugo shared_data method server_update_no_explicit_playwright_reload ms 524.265275000289 correct True
+FEEDBACK Hugo js_component method server_update_no_explicit_playwright_reload ms 516.608862000794 correct True
+FEEDBACK Astro page_text method server_update_no_explicit_playwright_reload ms 228.26588899988565 correct True
+FEEDBACK Astro markdown_article method server_update_no_explicit_playwright_reload ms 179.6132729996316 correct True
+FEEDBACK Astro shared_header method server_update_no_explicit_playwright_reload ms 184.7547229990596 correct True
+FEEDBACK Astro shared_css method server_update_no_explicit_playwright_reload ms 56.21141800111218 correct True
+FEEDBACK Astro shared_data method server_update_no_explicit_playwright_reload ms 180.26355700021668 correct True
+FEEDBACK Astro js_component method server_update_no_explicit_playwright_reload ms 221.4503720006178 correct True
+FEEDBACK VitePress page_text method server_update_no_explicit_playwright_reload ms 73.35234700076398 correct True
+FEEDBACK VitePress markdown_article method server_update_no_explicit_playwright_reload ms 70.45218600069347 correct True
+FEEDBACK VitePress shared_header method server_update_no_explicit_playwright_reload ms 36.35748099986813 correct True
+FEEDBACK VitePress shared_css method server_update_no_explicit_playwright_reload ms 37.082767999891075 correct True
+FEEDBACK VitePress shared_data method server_update_no_explicit_playwright_reload ms 38.52186900076049 correct True
+FEEDBACK VitePress js_component method server_update_no_explicit_playwright_reload ms 36.8624410002667 correct True
+ADDDEL Nift add_page {'tool': 'Nift', 'scenario': 'add_page', 'server_response_ms': 1672.8257300001133, 'browser_visible_ms': 1706.9018920010421, 'feedback_method': 'navigate_to_new_route', 'correct': True, 'route': '/page-100.html'}
+ADDDEL Nift delete_page {'tool': 'Nift', 'scenario': 'delete_page', 'server_response_ms': 8.702667000761721, 'browser_visible_ms': 23.203529000966228, 'feedback_method': 'navigation_after_removal', 'correct': True}
+ADDDEL Hugo add_page {'tool': 'Hugo', 'scenario': 'add_page', 'server_response_ms': 1671.2733160002244, 'browser_visible_ms': 1708.2862420011224, 'feedback_method': 'navigate_to_new_route', 'correct': True, 'route': '/page-100.html'}
+ADDDEL Hugo delete_page {'tool': 'Hugo', 'scenario': 'delete_page', 'server_response_ms': None, 'browser_visible_ms': 8033.937516998776, 'feedback_method': 'navigation_after_removal', 'correct': False}
+ADDDEL Astro add_page {'tool': 'Astro', 'scenario': 'add_page', 'server_response_ms': None, 'browser_visible_ms': 180.8187779988657, 'feedback_method': 'navigate_to_new_route', 'correct': True, 'route': '/page-100.html'}
+ADDDEL Astro delete_page {'tool': 'Astro', 'scenario': 'delete_page', 'server_response_ms': 57.120878000205266, 'browser_visible_ms': 93.96391000154836, 'feedback_method': 'navigation_after_removal', 'correct': True}
+ADDDEL VitePress add_page {'tool': 'VitePress', 'scenario': 'add_page', 'server_response_ms': None, 'browser_visible_ms': 120.5582910006342, 'feedback_method': 'navigate_to_new_route', 'correct': True, 'route': '/page-100.html'}
+ADDDEL VitePress delete_page {'tool': 'VitePress', 'scenario': 'delete_page', 'server_response_ms': 20.054372000231524, 'browser_visible_ms': 106.4896609987045, 'feedback_method': 'navigation_after_removal', 'correct': True}
+MULTI Nift {'tool': 'Nift', 'profile': 'interactive', 'pages': 100, 'currently_open_page_feedback_ms': 205.46465699953842, 'currently_open_page_method': 'explicit_reload', 'previously_visited_page_feedback_ms': 220.9966020000138, 'previously_visited_page_method': 'explicit_reload', 'unvisited_page_feedback_ms': 297.8297939989716, 'unvisited_additional_after_open_observation_ms': 132.11282000156643, 'full_production_regenerate_ms': 27.46661, 'full_production_correct': True, 'full_production_cgroup_exact_peak_bytes': 2994176}
+MULTI Hugo {'tool': 'Hugo', 'profile': 'interactive', 'pages': 100, 'currently_open_page_feedback_ms': 431.95027700130595, 'currently_open_page_method': 'server_update_no_explicit_playwright_reload', 'previously_visited_page_feedback_ms': 449.6330970014242, 'previously_visited_page_method': 'server_update_no_explicit_playwright_reload', 'unvisited_page_feedback_ms': 547.7237060003972, 'unvisited_additional_after_open_observation_ms': 234.3737789997249, 'full_production_regenerate_ms': 82.920093, 'full_production_correct': True, 'full_production_cgroup_exact_peak_bytes': 17317888}
+MULTI Astro {'tool': 'Astro', 'profile': 'interactive', 'pages': 100, 'currently_open_page_feedback_ms': 268.2224460004363, 'currently_open_page_method': 'server_update_no_explicit_playwright_reload', 'previously_visited_page_feedback_ms': 284.0498370005662, 'previously_visited_page_method': 'server_update_no_explicit_playwright_reload', 'unvisited_page_feedback_ms': 466.04637900054513, 'unvisited_additional_after_open_observation_ms': 1917.4868010013597, 'full_production_regenerate_ms': 1673.937016, 'full_production_correct': True, 'full_production_cgroup_exact_peak_bytes': 296091648}
+MULTI VitePress {'tool': 'VitePress', 'profile': 'interactive', 'pages': 100, 'currently_open_page_feedback_ms': 47.83728899928974, 'currently_open_page_method': 'server_update_no_explicit_playwright_reload', 'previously_visited_page_feedback_ms': 49.8816130002524, 'previously_visited_page_method': 'server_update_no_explicit_playwright_reload', 'unvisited_page_feedback_ms': 220.7945970003493, 'unvisited_additional_after_open_observation_ms': 2718.9511910000874, 'full_production_regenerate_ms': 2500.686918, 'full_production_correct': True, 'full_production_cgroup_exact_peak_bytes': 347119616}
+STATE Nift {'tool': 'Nift', 'profile': 'interactive', 'pages': 100, 'counter_before': '2', 'counter_after': '0', 'state_preserved': False, 'update_auto_without_reload': False, 'update_auto_ms': None, 'update_method': 'explicit_reload', 'correct': True}
+STATE Hugo {'tool': 'Hugo', 'profile': 'interactive', 'pages': 100, 'counter_before': '2', 'counter_after': '0', 'state_preserved': False, 'update_auto_without_reload': True, 'update_auto_ms': 451.1883499999385, 'update_method': 'server_update_no_explicit_playwright_reload', 'correct': True}
+STATE Astro {'tool': 'Astro', 'profile': 'interactive', 'pages': 100, 'counter_before': '2', 'counter_after': '0', 'state_preserved': False, 'update_auto_without_reload': True, 'update_auto_ms': 214.42737899997155, 'update_method': 'server_update_no_explicit_playwright_reload', 'correct': True}
+STATE VitePress {'tool': 'VitePress', 'profile': 'interactive', 'pages': 100, 'counter_before': '2', 'counter_after': '0', 'state_preserved': False, 'update_auto_without_reload': True, 'update_auto_ms': 43.67925900078262, 'update_method': 'server_update_no_explicit_playwright_reload', 'correct': True}
+DEV_COMPLETE
+DEV_RC=0
