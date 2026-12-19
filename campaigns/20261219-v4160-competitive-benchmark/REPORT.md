@@ -14,7 +14,7 @@ Published release: **v4.16.0** (cd0578a7e701724d6196c8c602a414d54ff72fd7, releas
 | Budget / projected spend | US$10.00 authorized / US$2.56 projected; teardown receipt `teardown.json` |
 | Lifecycle | All eight suites completed and produced raw evidence; final exit files are 0 after the disclosed filesystem post-processing rescue; outputs fetched before deletion; confirmed HTTP 404 per instance and empty Linode instance list |
 
-**Filesystem post-processing note:** measurements and audits completed, but the filter-suite copy lacked `scripts/audit_distributions.py`; the parent suite script was copied in, the distribution audit was run (90 filter cells, 2,190 measured + 90 warmups, pass), and the evidence archives were packaged. No measured observations, fixtures or sampling decisions were changed.
+**Filesystem post-processing note:** the first setup attempt failed on git safe.directory before measurement and was restarted; during finalization the filter-suite copy lacked `scripts/audit_distributions.py`. The parent suite script was copied in, the distribution audit was run (90 filter cells, 2,190 measured + 90 warmups, pass), and the evidence archives were packaged. No measured observations, fixtures or sampling decisions were changed.
 
 ## Correctness and coverage
 
