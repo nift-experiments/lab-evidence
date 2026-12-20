@@ -1,0 +1,2163 @@
+{
+  "campaign": {
+    "name": "Nift v4.18.0 competitive benchmark campaign",
+    "release_version": "4.18.0",
+    "tag": "v4.18.0",
+    "tag_object": "e4c5dcf4e2d27fd5e0824666a0335b1478e62237",
+    "release_commit": "e4c5dcf4e2d27fd5e0824666a0335b1478e62237",
+    "linux_archive_sha256": "31be19c7abc02c75f756405999b91a3b93e3df85fac0832fe08d779f91e860ad",
+    "binary_sha256": "6e4b9421eda337f204544ba4cea11d361a80fed7645b82f4543cd6141855b9af",
+    "budget_usd": 10.0,
+    "actual_spend_estimate_usd": 1.63,
+    "method_note": "Eight fresh g6-standard-4 Linodes (4 shared vCPU, 8 GiB, us-east, Ubuntu 24.04.5, kernel 6.8.0-155), one suite per host, all provisioned in parallel and deleted after evidence collection."
+  },
+  "suites": {
+    "scripting": {
+      "host": {
+        "cpu": "AMD EPYC 7642 48-Core Processor",
+        "os": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-155-generic",
+        "linode_id": 114321480
+      },
+      "suite_commit": "0b6e6cfe240d7538cce4f28eead4f6f55fa0338e",
+      "tools": {
+        "nift": "Nift v4.18.0",
+        "python": "Python 3.12.3",
+        "ruby": "ruby 3.2.3 (2024-01-18 revision 52bb2ac0a6) [x86_64-linux-gnu]",
+        "lua54": "Lua 5.4.6  Copyright (C) 1994-2023 Lua.org, PUC-Rio",
+        "luajit": "LuaJIT 2.1.1703358377 -- Copyright (C) 2005-2023 Mike Pall. https://luajit.org/",
+        "node": "v24.22.3",
+        "bash": "GNU bash, version 5.2.21(1)-release (x86_64-pc-linux-gnu)\nCopyright (C) 2022 Free Software Foundation, Inc.\nLicense GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>\n\nThis is free software; you are free to change and redistribute it.\nThere is NO WARRANTY, to the extent permitted by law.",
+        "bun": "1.4.5",
+        "deno": "deno 2.9.8 (stable, release, x86_64-unknown-linux-gnu)\nv8 15.0.245.2-rusty\ntypescript 6.0.3"
+      },
+      "counts": {
+        "jobs": 260,
+        "measured": 2600,
+        "warmups": 520,
+        "families": 15,
+        "runtime2_verified_cases": 30,
+        "runtime2_all_vm": true,
+        "runtime2_all_legacy_zero": true
+      },
+      "selected": [
+        {
+          "family": "sanity/noop",
+          "size": "small",
+          "engines": {
+            "nift": 5.819953,
+            "python": 27.612173,
+            "ruby": 100.1563035,
+            "lua54": 2.9522760000000003,
+            "luajit": 2.1724225,
+            "node": 59.794686,
+            "bash": 4.401937,
+            "bun": 14.479949,
+            "deno": 83.156542
+          }
+        },
+        {
+          "family": "sanity/loops",
+          "size": "large",
+          "engines": {
+            "nift": 6.0689275,
+            "python": 35.3519515,
+            "ruby": 97.6748035,
+            "lua54": 2.589381,
+            "luajit": 1.940134,
+            "node": 45.071889,
+            "bash": 331.7875825,
+            "bun": 12.092184,
+            "deno": 66.271182
+          }
+        },
+        {
+          "family": "sanity/function-calls",
+          "size": "large",
+          "engines": {
+            "nift": 10.892601500000001,
+            "python": 38.4508355,
+            "ruby": 100.00621050000001,
+            "lua54": 4.630381,
+            "luajit": 1.8713685,
+            "node": 44.169809,
+            "bash": 586.839465,
+            "bun": 14.9467255,
+            "deno": 63.115860999999995
+          }
+        },
+        {
+          "family": "arrays-strings-hash/scan",
+          "size": "large",
+          "engines": {
+            "nift": 7.245717,
+            "python": 32.6685655,
+            "ruby": 104.5708135,
+            "lua54": 3.1086205,
+            "luajit": 1.9543295,
+            "node": 50.8826745,
+            "bash": 396.53472650000003,
+            "bun": 13.57236,
+            "deno": 69.0164105
+          }
+        },
+        {
+          "family": "arrays-strings-hash/frequency-count",
+          "size": "large",
+          "engines": {
+            "nift": 75.37699549999999,
+            "python": 63.7540985,
+            "ruby": 124.11088799999999,
+            "lua54": 24.155230500000002,
+            "luajit": 3.8815895,
+            "node": 49.753451,
+            "bash": 753.306066,
+            "bun": 22.550513000000002,
+            "deno": 69.791016
+          }
+        },
+        {
+          "family": "arrays-strings-hash/sort-index",
+          "size": "large",
+          "engines": {
+            "nift": 70.808064,
+            "python": 31.897724000000004,
+            "ruby": 104.8430635,
+            "lua54": 43.495866,
+            "luajit": 41.476853000000006,
+            "node": 58.797834,
+            "bash": 282.7069295,
+            "bun": 22.665186,
+            "deno": 74.8581075
+          }
+        },
+        {
+          "family": "arrays-strings-hash/map-set",
+          "size": "large",
+          "engines": {
+            "nift": 31.620682000000002,
+            "python": 41.054354000000004,
+            "ruby": 122.30969999999999,
+            "lua54": 9.164124000000001,
+            "luajit": 3.629625,
+            "node": 57.028695,
+            "bash": 320.0546865,
+            "bun": 25.687307,
+            "deno": 76.644332
+          }
+        },
+        {
+          "family": "dynamic-programming/fibonacci",
+          "size": "large",
+          "engines": {
+            "nift": 13.71673,
+            "python": 44.387714,
+            "ruby": 104.2884835,
+            "lua54": 3.574114,
+            "luajit": 2.790327,
+            "node": 49.2415845,
+            "bash": null,
+            "bun": 19.2478925,
+            "deno": 70.2652965
+          }
+        },
+        {
+          "family": "graphs-trees-search/bfs",
+          "size": "large",
+          "engines": {
+            "nift": 103.5261905,
+            "python": 121.05374499999999,
+            "ruby": 157.95430149999999,
+            "lua54": 45.261754999999994,
+            "luajit": 21.1425715,
+            "node": 111.337857,
+            "bash": null,
+            "bun": 37.085583,
+            "deno": 137.2284615
+          }
+        },
+        {
+          "family": "structured-data/json-transform",
+          "size": "large",
+          "engines": {
+            "nift": 108.2719065,
+            "python": 103.4667775,
+            "ruby": 204.5608265,
+            "lua54": null,
+            "luajit": null,
+            "node": 99.43759850000001,
+            "bash": null,
+            "bun": 26.5926885,
+            "deno": 116.489585
+          }
+        }
+      ],
+      "historical": {
+        "series": "20261219-v4160-bench",
+        "nift_deltas": [
+          {
+            "job": "sanity/noop/small/nift",
+            "old": 2.520995,
+            "new": 5.819953,
+            "ratio": 2.3085936306894697
+          },
+          {
+            "job": "sanity/noop/large/nift",
+            "old": 2.379089,
+            "new": 3.3099425,
+            "ratio": 1.3912646815650864
+          },
+          {
+            "job": "sanity/output/small/nift",
+            "old": 2.4586829999999997,
+            "new": 3.820069,
+            "ratio": 1.5537053780418217
+          },
+          {
+            "job": "sanity/output/large/nift",
+            "old": 2.4669265,
+            "new": 3.622824,
+            "ratio": 1.4685577377355994
+          },
+          {
+            "job": "sanity/arithmetic/small/nift",
+            "old": 2.525335,
+            "new": 3.9215834999999997,
+            "ratio": 1.552896348405261
+          },
+          {
+            "job": "sanity/arithmetic/large/nift",
+            "old": 4.902001,
+            "new": 6.421544,
+            "ratio": 1.3099842288893861
+          },
+          {
+            "job": "sanity/loops/small/nift",
+            "old": 2.5532015,
+            "new": 3.712632,
+            "ratio": 1.454108498682928
+          },
+          {
+            "job": "sanity/loops/large/nift",
+            "old": 4.857901,
+            "new": 6.0689275,
+            "ratio": 1.2492900740463835
+          },
+          {
+            "job": "sanity/function-calls/small/nift",
+            "old": 2.6218505,
+            "new": 4.2322645,
+            "ratio": 1.6142280042283115
+          },
+          {
+            "job": "sanity/function-calls/large/nift",
+            "old": 8.8540305,
+            "new": 10.892601500000001,
+            "ratio": 1.2302421479121854
+          },
+          {
+            "job": "sanity/strings/small/nift",
+            "old": 2.64324,
+            "new": 4.299514,
+            "ratio": 1.6266074968599145
+          },
+          {
+            "job": "sanity/strings/large/nift",
+            "old": 9.856914,
+            "new": 14.934977,
+            "ratio": 1.5151777726781426
+          },
+          {
+            "job": "sanity/allocation/small/nift",
+            "old": 2.6510495,
+            "new": 4.089652,
+            "ratio": 1.5426539564802544
+          },
+          {
+            "job": "sanity/allocation/large/nift",
+            "old": 8.8672775,
+            "new": 13.0135745,
+            "ratio": 1.4675952681079396
+          },
+          {
+            "job": "arrays-strings-hash/scan/small/nift",
+            "old": 2.5930545,
+            "new": 3.947635,
+            "ratio": 1.5223879791188346
+          },
+          {
+            "job": "arrays-strings-hash/scan/large/nift",
+            "old": 5.791056,
+            "new": 7.245717,
+            "ratio": 1.2511909744958432
+          },
+          {
+            "job": "arrays-strings-hash/frequency-count/small/nift",
+            "old": 3.25101,
+            "new": 5.004887999999999,
+            "ratio": 1.539487113235579
+          },
+          {
+            "job": "arrays-strings-hash/frequency-count/large/nift",
+            "old": 64.5465475,
+            "new": 75.37699549999999,
+            "ratio": 1.1677928319868696
+          },
+          {
+            "job": "arrays-strings-hash/sliding-window/small/nift",
+            "old": 2.8356190000000003,
+            "new": 4.34276,
+            "ratio": 1.5315033507675042
+          },
+          {
+            "job": "arrays-strings-hash/sliding-window/large/nift",
+            "old": 20.093966,
+            "new": 26.379314,
+            "ratio": 1.3127977821799837
+          },
+          {
+            "job": "arrays-strings-hash/sort-index/small/nift",
+            "old": 3.0942425,
+            "new": 4.634913,
+            "ratio": 1.4979152409677006
+          },
+          {
+            "job": "arrays-strings-hash/sort-index/large/nift",
+            "old": 55.626836999999995,
+            "new": 70.808064,
+            "ratio": 1.2729119219918976
+          },
+          {
+            "job": "arrays-strings-hash/map-set/small/nift",
+            "old": 3.02363,
+            "new": 4.3354685,
+            "ratio": 1.4338621127585056
+          },
+          {
+            "job": "arrays-strings-hash/map-set/large/nift",
+            "old": 30.6807335,
+            "new": 31.620682000000002,
+            "ratio": 1.0306364415961569
+          },
+          {
+            "job": "dynamic-programming/fibonacci/small/nift",
+            "old": 2.5616779999999997,
+            "new": 3.8516760000000003,
+            "ratio": 1.50357539081805
+          },
+          {
+            "job": "dynamic-programming/fibonacci/large/nift",
+            "old": 11.3205405,
+            "new": 13.71673,
+            "ratio": 1.2116674111099202
+          },
+          {
+            "job": "graphs-trees-search/bfs/small/nift",
+            "old": 4.000534,
+            "new": 5.854817000000001,
+            "ratio": 1.4635088715656461
+          },
+          {
+            "job": "graphs-trees-search/bfs/large/nift",
+            "old": 86.8537905,
+            "new": 103.5261905,
+            "ratio": 1.1919593825902164
+          },
+          {
+            "job": "structured-data/json-transform/small/nift",
+            "old": 3.665795,
+            "new": 5.371810999999999,
+            "ratio": 1.465387726264016
+          },
+          {
+            "job": "structured-data/json-transform/large/nift",
+            "old": 80.7735895,
+            "new": 108.2719065,
+            "ratio": 1.3404369815705666
+          }
+        ],
+        "note": "v4.16.0 baseline vs v4.18.0 current; descriptive comparison; see raw host identities."
+      },
+      "raw_files": [
+        "out/scripting/scripting.json",
+        "out/scripting/scripting-summary.json",
+        "out/scripting/runtime2-verification.json",
+        "out/scripting/machine-tools.txt"
+      ]
+    },
+    "shell": {
+      "host": {
+        "cpu": "AMD EPYC 7642 48-Core Processor",
+        "os": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-155-generic",
+        "linode_id": 114321482
+      },
+      "suite_commit": "aec1349fd0ba986108d9c851944e41e5ed330b6f",
+      "compat_commit": "81c14d036f9b0b19291cdfdc9a5c3c97a636a334",
+      "compat_patch_sha256": "b9ad88c67c94462ac2a6ec78b366efce9c41abf70011eb65ba6f47af33a30680",
+      "compat_note": "Bind run(...).stdout before f.write and qualify native::touch/native::ls for Runtime 2.0; measured work unchanged.",
+      "counts": {
+        "startup_cells": 76,
+        "workload_jobs": 141,
+        "workload_measured": 1275,
+        "workload_warmups": 255,
+        "startup_repeated_measured": 4900,
+        "startup_fresh_measured": 1680
+      },
+      "startup": [
+        {
+          "cell": "bare/immediate-exit",
+          "engines": {
+            "bash": 1.9404345,
+            "zsh": 2.4589535,
+            "fish": 2.5591455,
+            "nu": 15.164611,
+            "nift": 2.999984
+          },
+          "nift_old": 2.5468625
+        },
+        {
+          "cell": "bare/trivial-command",
+          "engines": {
+            "bash": 1.7890025,
+            "zsh": 2.3201425,
+            "fish": 2.4402995,
+            "nu": 14.508092000000001,
+            "nift": 2.6146955
+          },
+          "nift_old": 2.2367369999999998
+        },
+        {
+          "cell": "bare/interactive",
+          "engines": {
+            "bash": 2.3024674999999997,
+            "zsh": 3.1622814999999997,
+            "fish": 22.069737500000002,
+            "nu": 18.742624499999998,
+            "nift": 2.4600635
+          },
+          "nift_old": 2.0621185
+        },
+        {
+          "cell": "bare/interactive-login",
+          "engines": {
+            "bash": 2.1913285,
+            "zsh": 3.0230325000000002,
+            "fish": 24.051285,
+            "nu": 19.3616955,
+            "nift": null
+          },
+          "nift_old": null
+        },
+        {
+          "cell": "light/interactive",
+          "engines": {
+            "bash": 4.188706,
+            "zsh": 28.959436500000002,
+            "fish": 46.739665,
+            "nu": 22.561501,
+            "nift": 3.946201
+          },
+          "nift_old": 3.3948275
+        },
+        {
+          "cell": "moderate/interactive",
+          "engines": {
+            "bash": 4.4212365,
+            "zsh": 29.166306,
+            "fish": 43.005117,
+            "nu": 22.6728545,
+            "nift": 10.2194065
+          },
+          "nift_old": 9.394760999999999
+        }
+      ],
+      "selected": [
+        {
+          "case": "create-empty-100000",
+          "engines": {
+            "bash": 3961.628537,
+            "zsh": 6000.738177,
+            "fish": 6110.623586,
+            "nu": 4149.628688,
+            "nift": 2999.065454
+          },
+          "nift_old": 2634.213458,
+          "nift_ratio": 1.1385050990806986
+        },
+        {
+          "case": "create-small-100000",
+          "engines": {
+            "bash": 5770.187833,
+            "zsh": 7360.363224,
+            "fish": 9244.021665,
+            "nu": 5209.971768,
+            "nift": 10005.480821
+          },
+          "nift_old": 8652.212346,
+          "nift_ratio": 1.156407219435111
+        },
+        {
+          "case": "delete-selected-100000",
+          "engines": {
+            "bash": 2487.033085,
+            "zsh": 2331.971689,
+            "fish": 2414.55243,
+            "nu": 6808.082749,
+            "nift": 2910.76436
+          },
+          "nift_old": 2584.16664,
+          "nift_ratio": 1.126384156092968
+        },
+        {
+          "case": "delete-tree-100000",
+          "engines": {
+            "bash": 2482.092787,
+            "zsh": 2324.009557,
+            "fish": 2303.792534,
+            "nu": 7856.139901,
+            "nift": 3086.323214
+          },
+          "nift_old": 2487.25189,
+          "nift_ratio": 1.2408567167678382
+        },
+        {
+          "case": "copy-small-10000",
+          "engines": {
+            "bash": 592.5830020000001,
+            "zsh": 579.2282275,
+            "fish": 581.3395665,
+            "nu": 1855.931771,
+            "nift": 725.7311665
+          },
+          "nift_old": 623.713967,
+          "nift_ratio": 1.1635640772815978
+        },
+        {
+          "case": "rename-selected-10000",
+          "engines": {
+            "bash": 366.484913,
+            "zsh": 376.73408,
+            "fish": 367.854091,
+            "nu": 1255.92069,
+            "nift": 490.89851
+          },
+          "nift_old": 457.4306285,
+          "nift_ratio": 1.0731649334670645
+        },
+        {
+          "case": "concat-small-10000",
+          "engines": {
+            "bash": 119.81565549999999,
+            "zsh": 117.583441,
+            "fish": 118.896186,
+            "nu": 648.4515650000001,
+            "nift": 309.86631950000003
+          },
+          "nift_old": 262.0492885,
+          "nift_ratio": 1.1824734242695722
+        },
+        {
+          "case": "metadata-10000",
+          "engines": {
+            "bash": 48.212756999999996,
+            "zsh": 48.559793,
+            "fish": 46.5199435,
+            "nu": 2080.417583,
+            "nift": 94.87953200000001
+          },
+          "nift_old": 85.8846935,
+          "nift_ratio": 1.1047315666324176
+        },
+        {
+          "case": "traverse-100000",
+          "engines": {
+            "bash": 562.263078,
+            "zsh": 554.627043,
+            "fish": 517.703722,
+            "nu": 277.457518,
+            "nift": 1087.632787
+          },
+          "nift_old": 953.764568,
+          "nift_ratio": 1.140357718761471
+        },
+        {
+          "case": "processes-1000",
+          "engines": {
+            "bash": 955.6135775,
+            "zsh": 1135.5835425,
+            "fish": 780.514769,
+            "nu": 913.2971325,
+            "nift": 1041.792473
+          },
+          "nift_old": 896.7040465,
+          "nift_ratio": 1.1618019089646208
+        },
+        {
+          "case": "pipeline-8",
+          "engines": {
+            "bash": 12.9640985,
+            "zsh": 14.299208499999999,
+            "fish": 11.681429000000001,
+            "nu": 25.989058999999997,
+            "nift": 14.031872
+          },
+          "nift_old": 11.8540265,
+          "nift_ratio": 1.1837220036584193
+        },
+        {
+          "case": "arithmetic",
+          "engines": {
+            "bash": 68.4555005,
+            "zsh": 26.658108499999997,
+            "fish": 3739.559803,
+            "nu": 33.9459625,
+            "nift": 3.6796040000000003
+          },
+          "nift_old": 3.0549545,
+          "nift_ratio": 1.2044709667525328
+        },
+        {
+          "case": "function-calls",
+          "engines": {
+            "bash": 55.7181395,
+            "zsh": 184.167398,
+            "fish": 1536.957922,
+            "nu": 46.271859500000005,
+            "nift": 4.249306000000001
+          },
+          "nift_old": 3.37758,
+          "nift_ratio": 1.2580918882750374
+        },
+        {
+          "case": "fibonacci-mod",
+          "engines": {
+            "bash": 8.258308,
+            "zsh": 4.937423,
+            "fish": 165.923418,
+            "nu": 17.0662155,
+            "nift": 3.1980095
+          },
+          "nift_old": 2.7572504999999996,
+          "nift_ratio": 1.1598545362490642
+        },
+        {
+          "case": "string-transform",
+          "engines": {
+            "bash": 37.2673865,
+            "zsh": 15.052392000000001,
+            "fish": 934.351407,
+            "nu": 48.9714345,
+            "nift": 4.748736
+          },
+          "nift_old": 4.1819334999999995,
+          "nift_ratio": 1.1355359907086042
+        },
+        {
+          "case": "log-filter-group",
+          "engines": {
+            "bash": 52.3948985,
+            "zsh": 51.254576,
+            "fish": 56.684285,
+            "nu": 78.9655555,
+            "nift": 54.497747000000004
+          },
+          "nift_old": 47.637383,
+          "nift_ratio": 1.1440121931131273
+        },
+        {
+          "case": "source-tree-report",
+          "engines": {
+            "bash": 251.679273,
+            "zsh": 258.311913,
+            "fish": 260.5744955,
+            "nu": 278.792004,
+            "nift": 255.562945
+          },
+          "nift_old": 219.6182485,
+          "nift_ratio": 1.1636689880986826
+        },
+        {
+          "case": "selected-cleanup",
+          "engines": {
+            "bash": 38.493255500000004,
+            "zsh": 37.689772000000005,
+            "fish": 37.570947,
+            "nu": 125.81947550000001,
+            "nift": 40.3458835
+          },
+          "nift_old": 34.831822,
+          "nift_ratio": 1.1583052847479525
+        }
+      ],
+      "historical": {
+        "series": "20261219-v4160",
+        "note": "v4.16.0 baseline vs v4.18.0 current; host/toolchain differences remain; descriptive only, not a controlled version regression."
+      },
+      "raw_files": [
+        "out/shell/shell-workloads.json",
+        "out/shell/shell-repeated-summary.json",
+        "out/shell/shell-application-cold-summary.json",
+        "out/shell/workload-validation.json",
+        "out/shell/machine-tools.txt",
+        "out/shell/shell-compat.patch"
+      ]
+    },
+    "filesystem": {
+      "host": {
+        "cpu": "AMD EPYC 7642 48-Core Processor",
+        "os": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-155-generic",
+        "linode_id": 114321485
+      },
+      "suite_commit": "75e77bb4bb6fb0b8c49920f641c77b394aec5985",
+      "compat_commit": "3841a3e8444e7f7e40c06ee12da60cb040d6972d",
+      "compat_patch_sha256": "d2813504f8469bc53a5dddde90437c61c7cac48656841bba591036126b69bc7b",
+      "filter_patch_sha256": "3177608dbb9f2dcd815fc1a0a7c7c5f5a65cadbfc42a5560d6916afcc3fa9bf7",
+      "compat_note": "Primary adapter qualifies native::ls for Runtime 2.0. The generated filter supplement (base 999defe8) replaces the generic Nift filter predicate with explicit predicates for variants 101/102/103 (filter-compat.patch); expected output hashes match the v4.14.0 filter supplement exactly.",
+      "counts": {
+        "primary_cells": 662,
+        "filter_cells": 90,
+        "cells": 752,
+        "primary_measured": 12074,
+        "filter_measured": 2190,
+        "primary_observations": 12736,
+        "filter_observations": 2280,
+        "total_observations": 15016,
+        "total_measured": 14264,
+        "total_warmups": 752
+      },
+      "selected": [
+        {
+          "case": "walk-1000",
+          "source": "primary",
+          "engines": {
+            "nift": 18.002173,
+            "python": 8.91139,
+            "node": 11.16654,
+            "bun": 11.324985999999999,
+            "go": 5.669446499999999
+          },
+          "nift_old": 16.051249499999997
+        },
+        {
+          "case": "walk-10000",
+          "source": "primary",
+          "engines": {
+            "nift": 159.8718165,
+            "python": 74.07146499999999,
+            "node": 44.072565999999995,
+            "bun": 30.386346,
+            "go": 47.055711
+          },
+          "nift_old": 149.385238
+        },
+        {
+          "case": "walk-100000",
+          "source": "primary",
+          "engines": {
+            "nift": 1618.61414,
+            "python": 700.871699,
+            "node": 334.036977,
+            "bun": 218.210895,
+            "go": 420.316555
+          },
+          "nift_old": 1423.660837
+        },
+        {
+          "case": "stat-10000",
+          "source": "primary",
+          "engines": {
+            "nift": 271.3588545,
+            "python": 116.351753,
+            "node": 98.3515865,
+            "bun": 76.377653,
+            "go": 89.21620949999999
+          },
+          "nift_old": 240.28789849999998
+        },
+        {
+          "case": "filter-1-10000",
+          "source": "primary",
+          "engines": {
+            "nift": 267.68922299999997,
+            "python": 136.040545,
+            "node": 100.621535,
+            "bun": 76.9891355,
+            "go": 69.6450265
+          },
+          "nift_old": 233.91437200000001
+        },
+        {
+          "case": "filter-extension-10000",
+          "source": "filter",
+          "engines": {
+            "nift": 253.1676725,
+            "python": 108.25735700000001,
+            "node": 95.91824199999999,
+            "bun": 72.8358925,
+            "go": 73.288108
+          },
+          "nift_old": 229.05967850000002
+        },
+        {
+          "case": "read-10000",
+          "source": "primary",
+          "engines": {
+            "nift": 1679.254428,
+            "python": 1144.376332,
+            "node": 383.51714,
+            "bun": 392.343422,
+            "go": 242.675564
+          },
+          "nift_old": 1479.998552
+        },
+        {
+          "case": "copy-10000",
+          "source": "primary",
+          "engines": {
+            "nift": 991.761274,
+            "python": 1146.945308,
+            "node": 1368.211502,
+            "bun": 691.817011,
+            "go": 603.522217
+          },
+          "nift_old": 835.024412
+        },
+        {
+          "case": "mirror-0-10000",
+          "source": "primary",
+          "engines": {
+            "nift": 3431.840768,
+            "python": 2485.020509,
+            "node": 864.776379,
+            "bun": 963.673766,
+            "go": 561.113079
+          },
+          "nift_old": 3071.005526
+        },
+        {
+          "case": "mixed-10000",
+          "source": "primary",
+          "engines": {
+            "nift": 1134.214093,
+            "python": 892.060771,
+            "node": 525.478236,
+            "bun": 427.989108,
+            "go": 312.839251
+          },
+          "nift_old": 1011.004329
+        },
+        {
+          "case": "filter-prefix-100000",
+          "source": "filter",
+          "engines": {
+            "nift": 2803.592068,
+            "python": 1084.566296,
+            "node": 782.010479,
+            "bun": 626.938894,
+            "go": 716.879978
+          },
+          "nift_old": 2302.989237
+        },
+        {
+          "case": "filter-size-100000",
+          "source": "filter",
+          "engines": {
+            "nift": 2714.923982,
+            "python": 1120.38532,
+            "node": 863.695431,
+            "bun": 648.796121,
+            "go": 788.611753
+          },
+          "nift_old": 2339.27649
+        }
+      ],
+      "historical": {
+        "series": "20261219-v4160",
+        "note": "v4.16.0 baseline vs v4.18.0 current; host/toolchain and filter-supplement differences remain; descriptive only."
+      },
+      "raw_files": [
+        "benchmarks/filesystem-automation/20261221-v4180/evidence/work/official/summary.json",
+        "benchmarks/filesystem-automation/20261221-v4180/evidence-filter/work/official/summary.json",
+        "benchmarks/filesystem-automation/20261221-v4180/evidence/work/official/observations.jsonl",
+        "benchmarks/filesystem-automation/20261221-v4180/evidence-filter/work/official/observations.jsonl",
+        "out/filesystem/filesystem-primary.tgz",
+        "out/filesystem/filesystem-filter.tgz"
+      ]
+    },
+    "concurrency": {
+      "host": {
+        "cpu": "AMD EPYC 7642 48-Core Processor",
+        "os": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-155-generic",
+        "linode_id": 114321488
+      },
+      "suite_commit": "d6d0cac9e7dd65d12b5bbccd0ec5b542d187c0a6",
+      "counts": {
+        "supported_cells": 608,
+        "unsupported_cells": 32,
+        "measured": 10290,
+        "warmups": 1216,
+        "observations": 11506
+      },
+      "selected": [
+        {
+          "case": "schedule-1000",
+          "engines": {
+            "nift": 19.9062635,
+            "python": 7.591298999999999,
+            "node": 7.2305725,
+            "bun": 12.975757,
+            "go": 3.067905
+          },
+          "nift_old": 17.50524
+        },
+        {
+          "case": "tiny-1000",
+          "engines": {
+            "nift": 20.5175105,
+            "python": 9.196338,
+            "node": 7.3229869999999995,
+            "bun": 13.536922,
+            "go": 3.044684
+          },
+          "nift_old": 18.9629455
+        },
+        {
+          "case": "fan-1000",
+          "engines": {
+            "nift": 21.1192415,
+            "python": 8.925358,
+            "node": 7.347282,
+            "bun": 13.3066475,
+            "go": 3.136132
+          },
+          "nift_old": 20.973165
+        },
+        {
+          "case": "wait-100",
+          "engines": {
+            "nift": 28.788597,
+            "python": 13.7058155,
+            "node": 13.142711,
+            "bun": 21.1352275,
+            "go": 12.4064035
+          },
+          "nift_old": 27.887785
+        },
+        {
+          "case": "wait-1000",
+          "engines": {
+            "nift": 165.3848135,
+            "python": 20.4088085,
+            "node": 21.3982295,
+            "bun": 23.3747455,
+            "go": 15.0869675
+          },
+          "nift_old": 164.5267965
+        },
+        {
+          "case": "cpu-4",
+          "engines": {
+            "nift": 377.287937,
+            "python": 643.963403,
+            "node": 144.067708,
+            "bun": 153.796451,
+            "go": 16.950523
+          },
+          "nift_old": 355.748453
+        },
+        {
+          "case": "queue-10000-4-4",
+          "engines": {
+            "nift": 1441.5231205,
+            "python": 39.114719,
+            "node": 14.6287295,
+            "bun": 17.029579499999997,
+            "go": 12.90424
+          },
+          "nift_old": 1317.9696915
+        },
+        {
+          "case": "atomic-4",
+          "engines": {
+            "nift": 7.9335085,
+            "python": null,
+            "node": 70.8706955,
+            "bun": 45.8691225,
+            "go": 1.0744505
+          },
+          "nift_old": 10.037214500000001
+        },
+        {
+          "case": "mutex-8-4",
+          "engines": {
+            "nift": 82.4441645,
+            "python": 11.693629,
+            "node": null,
+            "bun": null,
+            "go": 1.6185770000000002
+          },
+          "nift_old": 82.1075165
+        },
+        {
+          "case": "process-100",
+          "engines": {
+            "nift": 90.50706650000001,
+            "python": 58.9169155,
+            "node": 185.7894655,
+            "bun": 81.4105165,
+            "go": 38.215802
+          },
+          "nift_old": 84.5680655
+        },
+        {
+          "case": "files-10000",
+          "engines": {
+            "nift": 140.61033350000002,
+            "python": 981.313427,
+            "node": 630.878522,
+            "bun": 129.75075349999997,
+            "go": 73.45752
+          },
+          "nift_old": 148.843176
+        },
+        {
+          "case": "mixed-64",
+          "engines": {
+            "nift": 66.477602,
+            "python": 62.316455000000005,
+            "node": 158.822784,
+            "bun": 76.62237400000001,
+            "go": 59.0435705
+          },
+          "nift_old": 62.8202785
+        },
+        {
+          "case": "nested-100",
+          "engines": {
+            "nift": 48.5474425,
+            "python": 6.1011135,
+            "node": 4.095153,
+            "bun": 11.595218,
+            "go": 1.982685
+          },
+          "nift_old": 40.233912000000004
+        },
+        {
+          "case": "failures",
+          "engines": {
+            "nift": 1.6137320000000002,
+            "python": 1.2138135,
+            "node": 2.335799,
+            "bun": 10.6718705,
+            "go": 1.043139
+          },
+          "nift_old": 1.243996
+        },
+        {
+          "case": "waiting-memory-1000",
+          "engines": {
+            "nift": 668.371763,
+            "python": 23.380357,
+            "node": 19.08759,
+            "bun": 23.749976,
+            "go": 15.9597
+          },
+          "nift_old": 635.047607
+        }
+      ],
+      "historical": {
+        "series": "20261219-v4160",
+        "note": "v4.16.0 baseline vs v4.18.0 current; descriptive only."
+      },
+      "raw_files": [
+        "benchmarks/concurrency/20261221-v4180/evidence/work/refresh-official/summary.json",
+        "benchmarks/concurrency/20261221-v4180/evidence/work/refresh-official/observations.jsonl",
+        "benchmarks/concurrency/20261221-v4180/evidence/work/environment.json",
+        "benchmarks/concurrency/20261221-v4180/evidence/work/refresh-official/audit.json"
+      ]
+    },
+    "task": {
+      "host": {
+        "cpu": "AMD EPYC 7713 64-Core Processor",
+        "os": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-155-generic",
+        "linode_id": 114321490
+      },
+      "suite_commit": "f37b63bd13cf71256607ba4652bcc911e270f94e",
+      "tools": {
+        "node": "22.22.1",
+        "npm": "9.2.0",
+        "turbo": "2.11.7",
+        "nx": "23.3.0"
+      },
+      "counts": {
+        "cells": 93,
+        "configurations": 31,
+        "measured": 1434,
+        "warmups": 93,
+        "observations": 1527,
+        "nift_lowest_configurations": 31
+      },
+      "failed_attempt": "No rejected timing attempt occurred in this fresh campaign; semantic failure/recovery probes are maintained separately.",
+      "selected": [
+        {
+          "case": "noop",
+          "size": 20,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 11.7006245,
+            "turbo": 67.979208,
+            "nx": 742.0588355
+          },
+          "nift_old": 6.9755645
+        },
+        {
+          "case": "leaf",
+          "size": 20,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 70.89616799999999,
+            "turbo": 485.25266450000004,
+            "nx": 805.0023775
+          },
+          "nift_old": 57.1455055
+        },
+        {
+          "case": "full",
+          "size": 20,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 553.578124,
+            "turbo": 4185.0571495,
+            "nx": 1322.390081
+          },
+          "nift_old": 453.3685495
+        },
+        {
+          "case": "noop",
+          "size": 1000,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 134.538473,
+            "turbo": 476.76131250000003,
+            "nx": 1940.568405
+          },
+          "nift_old": 98.802488
+        },
+        {
+          "case": "leaf",
+          "size": 1000,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 198.940369,
+            "turbo": 846.85067,
+            "nx": 2109.280603
+          },
+          "nift_old": 156.6502965
+        },
+        {
+          "case": "full",
+          "size": 1000,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 16037.207883,
+            "turbo": 131553.725194,
+            "nx": 20214.455469
+          },
+          "nift_old": 13094.220517
+        },
+        {
+          "case": "full",
+          "size": 100,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 1720.02708,
+            "turbo": 14330.44152,
+            "nx": 2638.579715
+          },
+          "nift_old": 1423.906466
+        },
+        {
+          "case": "full",
+          "size": 100,
+          "jobs": 1,
+          "tiny": false,
+          "engines": {
+            "nift": 5886.368915,
+            "turbo": 43939.853632,
+            "nx": 7852.011918
+          },
+          "nift_old": 4810.790435
+        },
+        {
+          "case": "full",
+          "size": 100,
+          "jobs": 2,
+          "tiny": false,
+          "engines": {
+            "nift": 3228.738727,
+            "turbo": 23042.984097,
+            "nx": 4222.457559
+          },
+          "nift_old": 2572.948993
+        },
+        {
+          "case": "full",
+          "size": 1000,
+          "jobs": 4,
+          "tiny": true,
+          "engines": {
+            "nift": 1869.918005,
+            "turbo": 117374.916002,
+            "nx": 12437.612767
+          },
+          "nift_old": 1541.193835
+        },
+        {
+          "case": "uncached-full",
+          "size": 20,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 540.4708674999999,
+            "turbo": 4289.5805574999995,
+            "nx": 1320.8294765
+          },
+          "nift_old": 451.380307
+        },
+        {
+          "case": "target-leaf",
+          "size": 20,
+          "jobs": 4,
+          "tiny": false,
+          "engines": {
+            "nift": 69.824279,
+            "turbo": 504.1208365,
+            "nx": 764.367002
+          },
+          "nift_old": 54.562163999999996
+        }
+      ],
+      "historical": {
+        "series": "20261219-v4160",
+        "note": "v4.16.0 baseline vs v4.18.0 current on the same CPU model (EPYC 7642), same suite commit; descriptive comparison only; see raw identities."
+      },
+      "raw_files": [
+        "out/task/task-official/observations.jsonl",
+        "out/task/task-official/summary.json",
+        "out/task/task-official/identity.json",
+        "out/task/official-audit.log"
+      ]
+    },
+    "build": {
+      "host": {
+        "cpu": "AMD EPYC 7642 48-Core Processor",
+        "os": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-155-generic",
+        "linode_id": 114321492
+      },
+      "suite_commit": "e95bfe88ac9e1eaf67cfeb8f67020fc3373ab81e",
+      "plan": "docs/refresh-7f7e487-20261013/plan.json",
+      "tools": {
+        "make": "4.4.1",
+        "ninja": "1.13.2",
+        "compiler": "g++ 13.3.0-6ubuntu2~24.04.2"
+      },
+      "counts": {
+        "cells": 291,
+        "measured": 8880,
+        "warmups": 468,
+        "observations": 9348,
+        "certifications_passed": 9
+      },
+      "selected": [
+        {
+          "case": "noop",
+          "kind": "native",
+          "size": 100,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 5.765775,
+            "ninja": 4.542739,
+            "nift": 14.748467
+          },
+          "nift_old": 10.251161
+        },
+        {
+          "case": "noop",
+          "kind": "native",
+          "size": 1000,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 42.461673,
+            "ninja": 19.192791,
+            "nift": 62.4477155
+          },
+          "nift_old": 52.503367999999995
+        },
+        {
+          "case": "leaf",
+          "kind": "native",
+          "size": 1000,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 241.048774,
+            "ninja": 222.5695115,
+            "nift": 266.663652
+          },
+          "nift_old": 210.183085
+        },
+        {
+          "case": "full",
+          "kind": "native",
+          "size": 1000,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 5980.923993,
+            "ninja": 6454.254724,
+            "nift": 6722.870271
+          },
+          "nift_old": 5445.563576
+        },
+        {
+          "case": "noop",
+          "kind": "native",
+          "size": 10000,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 646.1711170000001,
+            "ninja": 182.0105715,
+            "nift": 530.366254
+          },
+          "nift_old": 452.37345300000004
+        },
+        {
+          "case": "full",
+          "kind": "native",
+          "size": 10000,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 66890.275178,
+            "ninja": 65539.491555,
+            "nift": 75589.838425
+          },
+          "nift_old": 61707.291808
+        },
+        {
+          "case": "full",
+          "kind": "native",
+          "size": 1000,
+          "profile": "heavy",
+          "jobs": 4,
+          "engines": {
+            "make": 16387.272753,
+            "ninja": 16930.106441,
+            "nift": 16447.803319
+          },
+          "nift_old": 14344.507581
+        },
+        {
+          "case": "full",
+          "kind": "native",
+          "size": 100,
+          "profile": "heavy",
+          "jobs": 1,
+          "engines": {
+            "make": 6185.41651,
+            "ninja": 6297.8736455,
+            "nift": 6393.782224500001
+          },
+          "nift_old": 5740.6055605
+        },
+        {
+          "case": "noop",
+          "kind": "tiny",
+          "size": 1000,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 10.792078499999999,
+            "ninja": 13.592262999999999,
+            "nift": 52.394836999999995
+          },
+          "nift_old": 50.998619500000004
+        },
+        {
+          "case": "full",
+          "kind": "tiny",
+          "size": 10000,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 5418.976087,
+            "ninja": 8263.903298,
+            "nift": 15725.128137
+          },
+          "nift_old": 24268.357448
+        },
+        {
+          "case": "noop",
+          "kind": "tiny",
+          "size": 10000,
+          "profile": "light",
+          "jobs": 4,
+          "engines": {
+            "make": 101.7140885,
+            "ninja": 115.852309,
+            "nift": 426.8290475
+          },
+          "nift_old": 406.985823
+        }
+      ],
+      "historical": {
+        "series": "20261219-v4160",
+        "note": "v4.16.0 baseline vs v4.18.0 current; cross-node/cross-toolchain differences cannot be attributed solely to Nift; descriptive only; no outliers removed."
+      },
+      "raw_files": [
+        "benchmarks/build-systems/20261221-v4180/evidence/build-systems-official/summary.json",
+        "benchmarks/build-systems/20261221-v4180/evidence/build-systems-official/observations.jsonl",
+        "benchmarks/build-systems/20261221-v4180/evidence/build-systems-official/identity.json",
+        "benchmarks/build-systems/20261221-v4180/evidence/build-systems-official/validation.json",
+        "out/build/build-evidence.tgz"
+      ]
+    },
+    "template": {
+      "host": {
+        "cpu": "AMD EPYC 7642 48-Core Processor",
+        "os": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-155-generic",
+        "linode_id": 114321495
+      },
+      "suite_commit": "3c0dcdd1aad3cbb0a0c638c9041233b1e329dc6f",
+      "embedded_source_commit": "e4c5dcf4e2d27fd5e0824666a0335b1478e62237",
+      "libnift_c_a_sha256": "892b5a3e784992c7b104d5c2c6783ab64e982bd9a3655954872b65ad7caf7771",
+      "adapter_sha256": "36558d6d4ac67a04bd0dd76098817885001ea32bf4c47e9909fe24a1cdc43a6c",
+      "tools": {
+        "node": "22.22.1",
+        "jinja2": "3.1.6",
+        "markupsafe": "3.0.4",
+        "nunjucks": "3.2.4",
+        "handlebars": "4.7.10",
+        "liquidjs": "10.30.0"
+      },
+      "counts": {
+        "pass": true,
+        "cells": 375,
+        "measured_observations": 17950,
+        "warmup_observations": 750,
+        "timed_engine_operations": 6081550,
+        "retained_observations": 18700,
+        "exact_corpus_hashes_verified": 5790,
+        "no_outlier_removal": true,
+        "unsupported_nift_modes": [
+          "parse-only",
+          "prepared-AST reuse"
+        ]
+      },
+      "comparison": {
+        "nift_cells": 43,
+        "faster_than_baseline": 0,
+        "slower_than_baseline": 43
+      },
+      "prepared_reuse": [
+        {
+          "case": "article",
+          "nift_source_reuse": 0.14291756249999998,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.00792157281553398,
+          "ratio": 18.041563945450665
+        },
+        {
+          "case": "collection",
+          "nift_source_reuse": 8.4058755,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.8955526093749999,
+          "ratio": 9.386244216145386
+        },
+        {
+          "case": "condition",
+          "nift_source_reuse": 0.02387828434065934,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.000558702,
+          "ratio": 42.73885602818558
+        },
+        {
+          "case": "includes-1",
+          "nift_source_reuse": 0.045104151982378854,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.0031875276243093923,
+          "ratio": 14.150199558553188
+        },
+        {
+          "case": "includes-4",
+          "nift_source_reuse": 0.09849827192982455,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.004522439790575916,
+          "ratio": 21.779896801518536
+        },
+        {
+          "case": "includes-8",
+          "nift_source_reuse": 0.1632739435483871,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.005262377880184332,
+          "ratio": 31.026647509142364
+        },
+        {
+          "case": "interpolation",
+          "nift_source_reuse": 0.030581891791044778,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.000968590405904059,
+          "ratio": 31.573605937692903
+        },
+        {
+          "case": "literal",
+          "nift_source_reuse": 0.01771845166163142,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.0005508365,
+          "ratio": 32.166444419771416
+        },
+        {
+          "case": "loop-10",
+          "nift_source_reuse": 0.06498417692307693,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.006244105633802817,
+          "ratio": 10.407283402010599
+        },
+        {
+          "case": "loop-100",
+          "nift_source_reuse": 0.3528925,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.023561432584269664,
+          "ratio": 14.977548531391163
+        },
+        {
+          "case": "loop-1000",
+          "nift_source_reuse": 3.19200975,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.33821691176470586,
+          "ratio": 9.437759139083646
+        },
+        {
+          "case": "loop-10000",
+          "nift_source_reuse": 32.374769,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 2.083749,
+          "ratio": 15.536789219814862
+        },
+        {
+          "case": "many-renders-100",
+          "nift_source_reuse": 0.02507653611111111,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.0006119345833333334,
+          "ratio": 40.979112464136385
+        },
+        {
+          "case": "many-renders-1000",
+          "nift_source_reuse": 0.0251486625,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.0007369774166666667,
+          "ratio": 34.124061241587114
+        },
+        {
+          "case": "many-templates-10",
+          "nift_source_reuse": 0.023682809523809523,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.0005921788856304985,
+          "ratio": 39.992661167907414
+        },
+        {
+          "case": "many-templates-100",
+          "nift_source_reuse": 0.023218962000000003,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.0007436067,
+          "ratio": 31.224788587838173
+        },
+        {
+          "case": "many-templates-1000",
+          "nift_source_reuse": 0.024017618999999997,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.0009424813333333334,
+          "ratio": 25.483389591447253
+        },
+        {
+          "case": "nested-loops",
+          "nift_source_reuse": 0.9226087857142857,
+          "best_peer": "handlebars",
+          "best_peer_prepared_reuse": 0.06770417647058824,
+          "ratio": 13.627058681011821
+        },
+        {
+          "case": "nested-object",
+          "nift_source_reuse": 0.026601840028694406,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.0010260910891089108,
+          "ratio": 25.925417646688917
+        },
+        {
+          "case": "transform",
+          "nift_source_reuse": 0.024311206703910616,
+          "best_peer": "nunjucks",
+          "best_peer_prepared_reuse": 0.0006197635000000001,
+          "ratio": 39.22658676077344
+        }
+      ],
+      "selected": [
+        {
+          "case": "literal",
+          "engine": "nift",
+          "mode": "fresh",
+          "median_ms": 3.9598595000000003,
+          "old_median_ms": 3.1200395,
+          "ratio": 1.2691696691660477
+        },
+        {
+          "case": "literal",
+          "engine": "jinja",
+          "mode": "fresh",
+          "median_ms": 86.413693,
+          "old_median_ms": 71.594222,
+          "ratio": 1.206992555907654
+        },
+        {
+          "case": "literal",
+          "engine": "nunjucks",
+          "mode": "fresh",
+          "median_ms": 52.526737,
+          "old_median_ms": 45.121826,
+          "ratio": 1.1641092938038455
+        },
+        {
+          "case": "literal",
+          "engine": "handlebars",
+          "mode": "fresh",
+          "median_ms": 65.7035815,
+          "old_median_ms": 57.00256,
+          "ratio": 1.1526426444707043
+        },
+        {
+          "case": "literal",
+          "engine": "liquid",
+          "mode": "fresh",
+          "median_ms": 67.7857095,
+          "old_median_ms": 57.7338855,
+          "ratio": 1.1741061408382083
+        },
+        {
+          "case": "loop-10000",
+          "engine": "nift",
+          "mode": "source-reuse",
+          "median_ms": 32.374769,
+          "old_median_ms": 28.4349925,
+          "ratio": 1.1385538083050313
+        },
+        {
+          "case": "loop-10000",
+          "engine": "jinja",
+          "mode": "render",
+          "median_ms": 18.959699,
+          "old_median_ms": 16.435344,
+          "ratio": 1.1535930735614661
+        },
+        {
+          "case": "loop-10000",
+          "engine": "nunjucks",
+          "mode": "render",
+          "median_ms": 13.492691749999999,
+          "old_median_ms": 11.47516375,
+          "ratio": 1.1758169246168708
+        },
+        {
+          "case": "loop-10000",
+          "engine": "handlebars",
+          "mode": "render",
+          "median_ms": 2.818522375,
+          "old_median_ms": 2.17671425,
+          "ratio": 1.2948518047327526
+        },
+        {
+          "case": "loop-10000",
+          "engine": "liquid",
+          "mode": "render",
+          "median_ms": 100.79469900000001,
+          "old_median_ms": 83.3881245,
+          "ratio": 1.2087416476191404
+        },
+        {
+          "case": "article",
+          "engine": "nift",
+          "mode": "fresh",
+          "median_ms": 4.8079675,
+          "old_median_ms": 3.6203529999999997,
+          "ratio": 1.3280383156007165
+        },
+        {
+          "case": "article",
+          "engine": "nift",
+          "mode": "source-reuse",
+          "median_ms": 0.14291756249999998,
+          "old_median_ms": 0.12330972500000001,
+          "ratio": 1.1590129042944501
+        },
+        {
+          "case": "article",
+          "engine": "jinja",
+          "mode": "render",
+          "median_ms": 2.2348613125,
+          "old_median_ms": 1.9608863125,
+          "ratio": 1.139719981853869
+        },
+        {
+          "case": "collection",
+          "engine": "nift",
+          "mode": "source-reuse",
+          "median_ms": 8.4058755,
+          "old_median_ms": 5.936505,
+          "ratio": 1.4159636857039621
+        }
+      ],
+      "historical": {
+        "series": "20261219-v4160",
+        "note": "v4.16.0 baseline vs v4.18.0 current with an embedded adapter linked to exact release source; same suite; descriptive only."
+      },
+      "raw_files": [
+        "benchmarks/template-engines/20261221-v4180/evidence/work/official/summary.json",
+        "benchmarks/template-engines/20261221-v4180/evidence/work/official/observations.jsonl",
+        "benchmarks/template-engines/20261221-v4180/evidence/work/official/environment.json",
+        "benchmarks/template-engines/20261221-v4180/evidence/work/official/audit.json",
+        "out/template/template-evidence.tgz"
+      ]
+    },
+    "website": {
+      "host": {
+        "cpu": "AMD EPYC 7713 64-Core Processor",
+        "os": "Ubuntu 24.04.5 LTS",
+        "kernel": "6.8.0-155-generic",
+        "linode_id": 114321497
+      },
+      "suite_commit": "c8ebd809494e07c329fd006556d3c2afe6fcd66e",
+      "adapter": "allcore416.py",
+      "tools": {
+        "node": "24.22.3",
+        "hugo": "0.170.1",
+        "astro": "7.4.13",
+        "vitepress": "1.6.4"
+      },
+      "counts": {
+        "full_cells": 33,
+        "full_measured": 165,
+        "full_warmups": 33,
+        "targeted_cells": 6,
+        "targeted_measured": 30,
+        "targeted_warmups": 6,
+        "total_observations": 234
+      },
+      "rows": [
+        {
+          "pages": 100,
+          "case": "Nift/application-cold",
+          "median_ms": 22.976545,
+          "old_median_ms": 18.086704,
+          "ratio": 1.2703555606372505
+        },
+        {
+          "pages": 100,
+          "case": "Hugo/application-cold",
+          "median_ms": 83.425798,
+          "old_median_ms": 97.980684,
+          "ratio": 0.8514514758847774
+        },
+        {
+          "pages": 100,
+          "case": "Astro/application-cold",
+          "median_ms": 1819.795637,
+          "old_median_ms": 1987.919609,
+          "ratio": 0.915427177618831
+        },
+        {
+          "pages": 100,
+          "case": "VitePress/application-cold",
+          "median_ms": 2680.653161,
+          "old_median_ms": 2767.939673,
+          "ratio": 0.9684651682074432
+        },
+        {
+          "pages": 100,
+          "case": "Nift/warm-full",
+          "median_ms": 15.082892,
+          "old_median_ms": 15.099257,
+          "ratio": 0.9989161718354751
+        },
+        {
+          "pages": 100,
+          "case": "Hugo/warm-full",
+          "median_ms": 85.672426,
+          "old_median_ms": 89.230067,
+          "ratio": 0.96012957157143
+        },
+        {
+          "pages": 100,
+          "case": "Astro/warm-full",
+          "median_ms": 1624.396315,
+          "old_median_ms": 1699.608429,
+          "ratio": 0.9557473870353465
+        },
+        {
+          "pages": 100,
+          "case": "VitePress/warm-full",
+          "median_ms": 2619.148471,
+          "old_median_ms": 2831.021784,
+          "ratio": 0.9251601262139917
+        },
+        {
+          "pages": 100,
+          "case": "Nift/incremental/no-op",
+          "median_ms": 6.813634,
+          "old_median_ms": 5.837786,
+          "ratio": 1.1671606324726531
+        },
+        {
+          "pages": 100,
+          "case": "Nift/incremental/one-page",
+          "median_ms": 8.564373,
+          "old_median_ms": 7.515427,
+          "ratio": 1.139572375594893
+        },
+        {
+          "pages": 100,
+          "case": "Nift/incremental/shared-template",
+          "median_ms": 17.666422,
+          "old_median_ms": 14.833158,
+          "ratio": 1.1910088195649235
+        },
+        {
+          "pages": 1000,
+          "case": "Nift/application-cold",
+          "median_ms": 124.30416,
+          "old_median_ms": 118.799912,
+          "ratio": 1.0463320881921192
+        },
+        {
+          "pages": 1000,
+          "case": "Hugo/application-cold",
+          "median_ms": 237.165049,
+          "old_median_ms": 234.560766,
+          "ratio": 1.0111028073637858
+        },
+        {
+          "pages": 1000,
+          "case": "Astro/application-cold",
+          "median_ms": 5343.796679,
+          "old_median_ms": 5516.589512,
+          "ratio": 0.9686775982472268
+        },
+        {
+          "pages": 1000,
+          "case": "VitePress/application-cold",
+          "median_ms": 9201.763561,
+          "old_median_ms": 9358.797029,
+          "ratio": 0.9832207635753397
+        },
+        {
+          "pages": 1000,
+          "case": "Nift/warm-full",
+          "median_ms": 94.597742,
+          "old_median_ms": 88.643574,
+          "ratio": 1.0671697646126046
+        },
+        {
+          "pages": 1000,
+          "case": "Hugo/warm-full",
+          "median_ms": 246.385231,
+          "old_median_ms": 237.903359,
+          "ratio": 1.0356525945478559
+        },
+        {
+          "pages": 1000,
+          "case": "Astro/warm-full",
+          "median_ms": 5622.685389,
+          "old_median_ms": 5459.470804,
+          "ratio": 1.0298956786947955
+        },
+        {
+          "pages": 1000,
+          "case": "VitePress/warm-full",
+          "median_ms": 8568.55323,
+          "old_median_ms": 9257.957051,
+          "ratio": 0.9255339145340349
+        },
+        {
+          "pages": 1000,
+          "case": "Nift/incremental/no-op",
+          "median_ms": 19.272263,
+          "old_median_ms": 18.36094,
+          "ratio": 1.0496337878126065
+        },
+        {
+          "pages": 1000,
+          "case": "Nift/incremental/one-page",
+          "median_ms": 20.064708,
+          "old_median_ms": 21.269645,
+          "ratio": 0.943349454116418
+        },
+        {
+          "pages": 1000,
+          "case": "Nift/incremental/shared-template",
+          "median_ms": 94.126117,
+          "old_median_ms": 101.341808,
+          "ratio": 0.9287984777220473
+        },
+        {
+          "pages": 10000,
+          "case": "Nift/application-cold",
+          "median_ms": 1145.674034,
+          "old_median_ms": 1201.486133,
+          "ratio": 0.9535474463940399
+        },
+        {
+          "pages": 10000,
+          "case": "Hugo/application-cold",
+          "median_ms": 1800.809354,
+          "old_median_ms": 1772.659388,
+          "ratio": 1.0158800761108202
+        },
+        {
+          "pages": 10000,
+          "case": "Astro/application-cold",
+          "median_ms": 76559.332849,
+          "old_median_ms": 78092.543068,
+          "ratio": 0.9803667525891052
+        },
+        {
+          "pages": 10000,
+          "case": "VitePress/application-cold",
+          "median_ms": 96511.219654,
+          "old_median_ms": 99694.058227,
+          "ratio": 0.9680739391132741
+        },
+        {
+          "pages": 10000,
+          "case": "Nift/warm-full",
+          "median_ms": 766.085104,
+          "old_median_ms": 767.884576,
+          "ratio": 0.9976565853042997
+        },
+        {
+          "pages": 10000,
+          "case": "Hugo/warm-full",
+          "median_ms": 1886.381893,
+          "old_median_ms": 1814.897864,
+          "ratio": 1.0393873564005693
+        },
+        {
+          "pages": 10000,
+          "case": "Astro/warm-full",
+          "median_ms": 76018.024854,
+          "old_median_ms": 78533.987153,
+          "ratio": 0.9679633953373793
+        },
+        {
+          "pages": 10000,
+          "case": "VitePress/warm-full",
+          "median_ms": 95202.171286,
+          "old_median_ms": 99967.045451,
+          "ratio": 0.9523355507457149
+        },
+        {
+          "pages": 10000,
+          "case": "Nift/incremental/no-op",
+          "median_ms": 115.842143,
+          "old_median_ms": 138.417926,
+          "ratio": 0.8369013056878196
+        },
+        {
+          "pages": 10000,
+          "case": "Nift/incremental/one-page",
+          "median_ms": 125.487901,
+          "old_median_ms": 144.749432,
+          "ratio": 0.8669319061645782
+        },
+        {
+          "pages": 10000,
+          "case": "Nift/incremental/shared-template",
+          "median_ms": 943.709183,
+          "old_median_ms": 907.913912,
+          "ratio": 1.0394258426122676
+        }
+      ],
+      "targeted": [
+        {
+          "pages": 100,
+          "case": "fresh-full",
+          "median_ms": 16.790901,
+          "old_median_ms": 16.724412
+        },
+        {
+          "pages": 100,
+          "case": "targeted-one-page",
+          "median_ms": 7.028205,
+          "old_median_ms": 5.623975
+        },
+        {
+          "pages": 1000,
+          "case": "fresh-full",
+          "median_ms": 108.379406,
+          "old_median_ms": 124.903482
+        },
+        {
+          "pages": 1000,
+          "case": "targeted-one-page",
+          "median_ms": 14.261583,
+          "old_median_ms": 13.262369
+        },
+        {
+          "pages": 10000,
+          "case": "fresh-full",
+          "median_ms": 1253.152687,
+          "old_median_ms": 1270.838105
+        },
+        {
+          "pages": 10000,
+          "case": "targeted-one-page",
+          "median_ms": 60.278063,
+          "old_median_ms": 73.026214
+        }
+      ],
+      "historical": {
+        "series": "20261219-v4160-allcore",
+        "note": "v4.16.0 all-core baseline vs v4.18.0 all-core current (allcore416.py); descriptive only."
+      },
+      "raw_files": [
+        "out/website/website-100.json",
+        "out/website/website-1000.json",
+        "out/website/website-10000.json",
+        "out/website/targeted-builds.json",
+        "out/website/website-10000-summary.json",
+        "out/website/targeted-builds-summary.json",
+        "out/website/website-100.adapter.json",
+        "out/website/targeted-builds.adapter.json"
+      ]
+    }
+  },
+  "teardown": {
+    "verified_at": "2026-12-20T22:30:08Z",
+    "campaign": "20261221-v4180-competitive-benchmark",
+    "hosts": [
+      {
+        "name": "scripting",
+        "id": 114321480,
+        "label": "nift-bench-418-scripting",
+        "type": "g6-standard-4",
+        "created_unix": 1797776521.3996425,
+        "deleted_unix": 1797779674.1072896,
+        "hours": 0.88,
+        "list_price_usd_per_hour": 0.072,
+        "projected_cost_usd": 0.063,
+        "delete_http_status": 404
+      },
+      {
+        "name": "shell",
+        "id": 114321482,
+        "label": "nift-bench-418-shell",
+        "type": "g6-standard-4",
+        "created_unix": 1797776524.6130958,
+        "deleted_unix": 1797789669.8860555,
+        "hours": 3.65,
+        "list_price_usd_per_hour": 0.072,
+        "projected_cost_usd": 0.263,
+        "delete_http_status": 404
+      },
+      {
+        "name": "filesystem",
+        "id": 114321485,
+        "label": "nift-bench-418-filesystem",
+        "type": "g6-standard-4",
+        "created_unix": 1797776526.843952,
+        "deleted_unix": 1797796307.316045,
+        "hours": 5.49,
+        "list_price_usd_per_hour": 0.072,
+        "projected_cost_usd": 0.396,
+        "delete_http_status": 404
+      },
+      {
+        "name": "concurrency",
+        "id": 114321488,
+        "label": "nift-bench-418-concurrency",
+        "type": "g6-standard-4",
+        "created_unix": 1797776529.2008963,
+        "deleted_unix": 1797779847.7609022,
+        "hours": 0.92,
+        "list_price_usd_per_hour": 0.072,
+        "projected_cost_usd": 0.066,
+        "delete_http_status": 404
+      },
+      {
+        "name": "task",
+        "id": 114321490,
+        "label": "nift-bench-418-task",
+        "type": "g6-standard-4",
+        "created_unix": 1797776531.3506875,
+        "deleted_unix": 1797782967.1030114,
+        "hours": 1.79,
+        "list_price_usd_per_hour": 0.072,
+        "projected_cost_usd": 0.129,
+        "delete_http_status": 404
+      },
+      {
+        "name": "build",
+        "id": 114321492,
+        "label": "nift-bench-418-build",
+        "type": "g6-standard-4",
+        "created_unix": 1797776533.398172,
+        "deleted_unix": 1797805807.8096695,
+        "hours": 8.13,
+        "list_price_usd_per_hour": 0.072,
+        "projected_cost_usd": 0.585,
+        "delete_http_status": 404
+      },
+      {
+        "name": "template",
+        "id": 114321495,
+        "label": "nift-bench-418-template",
+        "type": "g6-standard-4",
+        "created_unix": 1797776535.6506093,
+        "deleted_unix": 1797779710.0484045,
+        "hours": 0.88,
+        "list_price_usd_per_hour": 0.072,
+        "projected_cost_usd": 0.063,
+        "delete_http_status": 404
+      },
+      {
+        "name": "website",
+        "id": 114321497,
+        "label": "nift-bench-418-website",
+        "type": "g6-standard-4",
+        "created_unix": 1797776538.1085713,
+        "deleted_unix": 1797779871.3296857,
+        "hours": 0.93,
+        "list_price_usd_per_hour": 0.072,
+        "projected_cost_usd": 0.067,
+        "delete_http_status": 404
+      }
+    ],
+    "projected_total_usd": 1.63,
+    "linode_api_instances_remaining": 0,
+    "remaining_instance_ids": [],
+    "delete_confirmation": "GET /linode/instances/<id> returned HTTP 404 for every campaign host; GET /linode/instances returned HTTP 200 with the listed remaining instances at verified_at."
+  }
+}

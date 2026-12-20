@@ -1,0 +1,762 @@
+{
+  "bash/bare/immediate-exit": {
+    "samples": 30,
+    "median_ms": 1.9665245,
+    "min_ms": 1.816529,
+    "max_ms": 2.698722,
+    "p90_ms": 2.4956065,
+    "p95_ms": 2.6146312999999997,
+    "p99_ms": 2.68257103,
+    "median_peak_rss_kib": 3456.0
+  },
+  "bash/bare/trivial-command": {
+    "samples": 30,
+    "median_ms": 1.8595225,
+    "min_ms": 1.695658,
+    "max_ms": 5.861183,
+    "p90_ms": 2.097211,
+    "p95_ms": 2.1613241499999996,
+    "p99_ms": 4.801366980000003,
+    "median_peak_rss_kib": 3456.0
+  },
+  "bash/bare/interactive": {
+    "samples": 30,
+    "median_ms": 2.418463,
+    "min_ms": 2.085604,
+    "max_ms": 2.851644,
+    "p90_ms": 2.7603679,
+    "p95_ms": 2.8048031,
+    "p99_ms": 2.84421739,
+    "median_peak_rss_kib": null
+  },
+  "bash/bare/interactive-login": {
+    "samples": 30,
+    "median_ms": 2.298598,
+    "min_ms": 2.024316,
+    "max_ms": 2.825085,
+    "p90_ms": 2.5986711000000002,
+    "p95_ms": 2.7071677499999995,
+    "p99_ms": 2.80979649,
+    "median_peak_rss_kib": null
+  },
+  "bash/empty/interactive": {
+    "samples": 30,
+    "median_ms": 4.265890000000001,
+    "min_ms": 3.763767,
+    "max_ms": 5.341445,
+    "p90_ms": 4.8392432,
+    "p95_ms": 4.89214365,
+    "p99_ms": 5.212045840000001,
+    "median_peak_rss_kib": null
+  },
+  "bash/empty/interactive-login": {
+    "samples": 30,
+    "median_ms": 19.866584500000002,
+    "min_ms": 18.743764,
+    "max_ms": 23.951227,
+    "p90_ms": 22.093841899999997,
+    "p95_ms": 23.071025449999997,
+    "p99_ms": 23.91446196,
+    "median_peak_rss_kib": null
+  },
+  "bash/light/interactive": {
+    "samples": 30,
+    "median_ms": 4.415547,
+    "min_ms": 3.919359,
+    "max_ms": 5.885648,
+    "p90_ms": 4.9343371000000005,
+    "p95_ms": 5.4682967,
+    "p99_ms": 5.78760161,
+    "median_peak_rss_kib": null
+  },
+  "bash/light/interactive-login": {
+    "samples": 30,
+    "median_ms": 20.375428,
+    "min_ms": 18.549159,
+    "max_ms": 23.660383,
+    "p90_ms": 21.8292151,
+    "p95_ms": 22.72003535,
+    "p99_ms": 23.398335810000003,
+    "median_peak_rss_kib": null
+  },
+  "bash/moderate/interactive": {
+    "samples": 30,
+    "median_ms": 4.529965,
+    "min_ms": 4.129485,
+    "max_ms": 5.870526,
+    "p90_ms": 5.1382459,
+    "p95_ms": 5.4121827,
+    "p99_ms": 5.745767130000001,
+    "median_peak_rss_kib": null
+  },
+  "bash/moderate/interactive-login": {
+    "samples": 30,
+    "median_ms": 20.4189505,
+    "min_ms": 18.679973,
+    "max_ms": 25.242443,
+    "p90_ms": 22.9785197,
+    "p95_ms": 24.287134199999993,
+    "p99_ms": 25.21565077,
+    "median_peak_rss_kib": null
+  },
+  "bash/bare/function-string": {
+    "samples": 10,
+    "median_ms": 1.9486720000000002,
+    "min_ms": 1.859465,
+    "max_ms": 2.444552,
+    "p90_ms": 2.3141915,
+    "p95_ms": 2.37937175,
+    "p99_ms": 2.43151595,
+    "median_peak_rss_kib": 3584.0
+  },
+  "bash/bare/command-capture": {
+    "samples": 10,
+    "median_ms": 3.3826929999999997,
+    "min_ms": 3.172982,
+    "max_ms": 4.196437,
+    "p90_ms": 3.6789495999999997,
+    "p95_ms": 3.9376932999999994,
+    "p99_ms": 4.144688260000001,
+    "median_peak_rss_kib": 3520.0
+  },
+  "bash/bare/file-roundtrip": {
+    "samples": 10,
+    "median_ms": 4.3674705,
+    "min_ms": 4.048372,
+    "max_ms": 4.965862,
+    "p90_ms": 4.6443424,
+    "p95_ms": 4.805102199999999,
+    "p99_ms": 4.93371004,
+    "median_peak_rss_kib": 3520.0
+  },
+  "bash/bare/native-sum": {
+    "samples": 10,
+    "median_ms": 5.4363275,
+    "min_ms": 5.052388,
+    "max_ms": 5.589475,
+    "p90_ms": 5.5555171,
+    "p95_ms": 5.57249605,
+    "p99_ms": 5.58607921,
+    "median_peak_rss_kib": 3520.0
+  },
+  "bash/bare/external-100": {
+    "samples": 10,
+    "median_ms": 97.02911449999999,
+    "min_ms": 95.097975,
+    "max_ms": 107.286294,
+    "p90_ms": 104.5760133,
+    "p95_ms": 105.93115365,
+    "p99_ms": 107.01526593,
+    "median_peak_rss_kib": 3584.0
+  },
+  "bash/bare/short-pipeline": {
+    "samples": 10,
+    "median_ms": 4.752584000000001,
+    "min_ms": 4.553793,
+    "max_ms": 5.249496,
+    "p90_ms": 4.9416834,
+    "p95_ms": 5.0955897,
+    "p99_ms": 5.218714739999999,
+    "median_peak_rss_kib": 3520.0
+  },
+  "zsh/bare/immediate-exit": {
+    "samples": 30,
+    "median_ms": 2.487598,
+    "min_ms": 2.272396,
+    "max_ms": 3.12959,
+    "p90_ms": 2.8232124000000005,
+    "p95_ms": 3.0755602499999997,
+    "p99_ms": 3.1266940599999997,
+    "median_peak_rss_kib": 3712.0
+  },
+  "zsh/bare/trivial-command": {
+    "samples": 30,
+    "median_ms": 2.491632,
+    "min_ms": 2.138425,
+    "max_ms": 3.604961,
+    "p90_ms": 2.7225787,
+    "p95_ms": 2.8799859999999993,
+    "p99_ms": 3.4192183200000006,
+    "median_peak_rss_kib": 3712.0
+  },
+  "zsh/bare/interactive": {
+    "samples": 30,
+    "median_ms": 3.2328710000000003,
+    "min_ms": 2.641149,
+    "max_ms": 4.329765,
+    "p90_ms": 3.7273431,
+    "p95_ms": 3.8292802499999996,
+    "p99_ms": 4.208038080000001,
+    "median_peak_rss_kib": null
+  },
+  "zsh/bare/interactive-login": {
+    "samples": 30,
+    "median_ms": 3.0608905,
+    "min_ms": 2.669826,
+    "max_ms": 4.2421,
+    "p90_ms": 3.7607085000000002,
+    "p95_ms": 4.062181949999999,
+    "p99_ms": 4.2233747,
+    "median_peak_rss_kib": null
+  },
+  "zsh/empty/interactive": {
+    "samples": 30,
+    "median_ms": 579.8546735,
+    "min_ms": 543.759927,
+    "max_ms": 626.700854,
+    "p90_ms": 607.8073468,
+    "p95_ms": 620.6280912,
+    "p99_ms": 624.95005498,
+    "median_peak_rss_kib": null
+  },
+  "zsh/empty/interactive-login": {
+    "samples": 30,
+    "median_ms": 578.0939145,
+    "min_ms": 539.324519,
+    "max_ms": 706.072538,
+    "p90_ms": 606.8938912,
+    "p95_ms": 620.57585625,
+    "p99_ms": 683.01840916,
+    "median_peak_rss_kib": null
+  },
+  "zsh/light/interactive": {
+    "samples": 30,
+    "median_ms": 578.747654,
+    "min_ms": 541.539014,
+    "max_ms": 807.797912,
+    "p90_ms": 616.4984029,
+    "p95_ms": 633.7478796,
+    "p99_ms": 757.3717335400002,
+    "median_peak_rss_kib": null
+  },
+  "zsh/light/interactive-login": {
+    "samples": 30,
+    "median_ms": 574.9857770000001,
+    "min_ms": 549.89667,
+    "max_ms": 830.026252,
+    "p90_ms": 609.3226953000001,
+    "p95_ms": 672.2757768499997,
+    "p99_ms": 797.6281361100001,
+    "median_peak_rss_kib": null
+  },
+  "zsh/moderate/interactive": {
+    "samples": 30,
+    "median_ms": 584.416109,
+    "min_ms": 531.345831,
+    "max_ms": 838.209579,
+    "p90_ms": 600.9295536,
+    "p95_ms": 729.9598698499993,
+    "p99_ms": 835.23649117,
+    "median_peak_rss_kib": null
+  },
+  "zsh/moderate/interactive-login": {
+    "samples": 30,
+    "median_ms": 577.2019995,
+    "min_ms": 546.359604,
+    "max_ms": 817.971998,
+    "p90_ms": 617.7926452,
+    "p95_ms": 688.4715283499996,
+    "p99_ms": 795.77713945,
+    "median_peak_rss_kib": null
+  },
+  "zsh/bare/function-string": {
+    "samples": 10,
+    "median_ms": 2.6118885,
+    "min_ms": 2.39891,
+    "max_ms": 2.886778,
+    "p90_ms": 2.8584685,
+    "p95_ms": 2.8726232499999997,
+    "p99_ms": 2.88394705,
+    "median_peak_rss_kib": 3840.0
+  },
+  "zsh/bare/command-capture": {
+    "samples": 10,
+    "median_ms": 3.8913539999999998,
+    "min_ms": 3.764488,
+    "max_ms": 4.472897,
+    "p90_ms": 4.3561562,
+    "p95_ms": 4.414526599999999,
+    "p99_ms": 4.46122292,
+    "median_peak_rss_kib": 3712.0
+  },
+  "zsh/bare/file-roundtrip": {
+    "samples": 10,
+    "median_ms": 4.7966305,
+    "min_ms": 4.573034,
+    "max_ms": 5.785316,
+    "p90_ms": 5.500199599999999,
+    "p95_ms": 5.642757799999999,
+    "p99_ms": 5.75680436,
+    "median_peak_rss_kib": 3712.0
+  },
+  "zsh/bare/native-sum": {
+    "samples": 10,
+    "median_ms": 3.670628,
+    "min_ms": 3.344235,
+    "max_ms": 4.202692,
+    "p90_ms": 4.0382422,
+    "p95_ms": 4.1204671,
+    "p99_ms": 4.18624702,
+    "median_peak_rss_kib": 3712.0
+  },
+  "zsh/bare/external-100": {
+    "samples": 10,
+    "median_ms": 115.7143885,
+    "min_ms": 110.664902,
+    "max_ms": 124.241117,
+    "p90_ms": 123.27595969999999,
+    "p95_ms": 123.75853835,
+    "p99_ms": 124.14460127,
+    "median_peak_rss_kib": 3712.0
+  },
+  "zsh/bare/short-pipeline": {
+    "samples": 10,
+    "median_ms": 5.4134625,
+    "min_ms": 5.25454,
+    "max_ms": 5.901343,
+    "p90_ms": 5.7310647999999995,
+    "p95_ms": 5.8162039,
+    "p99_ms": 5.88431518,
+    "median_peak_rss_kib": 3712.0
+  },
+  "fish/bare/immediate-exit": {
+    "samples": 30,
+    "median_ms": 2.845916,
+    "min_ms": 2.638428,
+    "max_ms": 7.901452,
+    "p90_ms": 5.003962100000001,
+    "p95_ms": 5.286543399999999,
+    "p99_ms": 7.167715750000002,
+    "median_peak_rss_kib": 5504.0
+  },
+  "fish/bare/trivial-command": {
+    "samples": 30,
+    "median_ms": 2.8185775,
+    "min_ms": 2.482994,
+    "max_ms": 4.382213,
+    "p90_ms": 3.1850904000000004,
+    "p95_ms": 3.6201411499999994,
+    "p99_ms": 4.196164370000001,
+    "median_peak_rss_kib": 5504.0
+  },
+  "fish/bare/interactive": {
+    "samples": 30,
+    "median_ms": 22.7806595,
+    "min_ms": 20.92505,
+    "max_ms": 33.895763,
+    "p90_ms": 24.6545141,
+    "p95_ms": 25.224609349999998,
+    "p99_ms": 31.46092358000001,
+    "median_peak_rss_kib": null
+  },
+  "fish/bare/interactive-login": {
+    "samples": 30,
+    "median_ms": 24.187879,
+    "min_ms": 22.63945,
+    "max_ms": 69.020437,
+    "p90_ms": 26.1975179,
+    "p95_ms": 26.69925485,
+    "p99_ms": 56.77050582000004,
+    "median_peak_rss_kib": null
+  },
+  "fish/empty/interactive": {
+    "samples": 30,
+    "median_ms": 80.96865249999999,
+    "min_ms": 76.331916,
+    "max_ms": 136.213646,
+    "p90_ms": 89.2241164,
+    "p95_ms": 89.65043915,
+    "p99_ms": 122.72880434000004,
+    "median_peak_rss_kib": null
+  },
+  "fish/empty/interactive-login": {
+    "samples": 30,
+    "median_ms": 76.00005,
+    "min_ms": 71.36135,
+    "max_ms": 97.870151,
+    "p90_ms": 84.7776459,
+    "p95_ms": 91.87801889999999,
+    "p99_ms": 96.86874475,
+    "median_peak_rss_kib": null
+  },
+  "fish/light/interactive": {
+    "samples": 30,
+    "median_ms": 75.888674,
+    "min_ms": 72.327075,
+    "max_ms": 98.002242,
+    "p90_ms": 84.9053481,
+    "p95_ms": 89.90508399999997,
+    "p99_ms": 96.57620267,
+    "median_peak_rss_kib": null
+  },
+  "fish/light/interactive-login": {
+    "samples": 30,
+    "median_ms": 72.708526,
+    "min_ms": 66.89189,
+    "max_ms": 102.220433,
+    "p90_ms": 80.4062251,
+    "p95_ms": 82.3818806,
+    "p99_ms": 96.64658225000002,
+    "median_peak_rss_kib": null
+  },
+  "fish/moderate/interactive": {
+    "samples": 30,
+    "median_ms": 75.498887,
+    "min_ms": 70.708146,
+    "max_ms": 92.075053,
+    "p90_ms": 83.3805069,
+    "p95_ms": 83.99030934999999,
+    "p99_ms": 89.84401717,
+    "median_peak_rss_kib": null
+  },
+  "fish/moderate/interactive-login": {
+    "samples": 30,
+    "median_ms": 72.83716899999999,
+    "min_ms": 66.850712,
+    "max_ms": 85.425754,
+    "p90_ms": 80.5449258,
+    "p95_ms": 81.13814099999999,
+    "p99_ms": 84.2394974,
+    "median_peak_rss_kib": null
+  },
+  "fish/bare/function-string": {
+    "samples": 10,
+    "median_ms": 3.2094535,
+    "min_ms": 2.912161,
+    "max_ms": 4.49327,
+    "p90_ms": 4.1985434,
+    "p95_ms": 4.3459067,
+    "p99_ms": 4.46379734,
+    "median_peak_rss_kib": 5632.0
+  },
+  "fish/bare/command-capture": {
+    "samples": 10,
+    "median_ms": 4.1802125,
+    "min_ms": 3.81305,
+    "max_ms": 4.851778,
+    "p90_ms": 4.7880985,
+    "p95_ms": 4.81993825,
+    "p99_ms": 4.845410050000001,
+    "median_peak_rss_kib": 5632.0
+  },
+  "fish/bare/file-roundtrip": {
+    "samples": 10,
+    "median_ms": 4.9728625,
+    "min_ms": 4.553793,
+    "max_ms": 5.520011,
+    "p90_ms": 5.3371589,
+    "p95_ms": 5.42858495,
+    "p99_ms": 5.50172579,
+    "median_peak_rss_kib": 5504.0
+  },
+  "fish/bare/native-sum": {
+    "samples": 10,
+    "median_ms": 117.34984399999999,
+    "min_ms": 111.230952,
+    "max_ms": 126.118106,
+    "p90_ms": 121.2850925,
+    "p95_ms": 123.70159924999999,
+    "p99_ms": 125.63480464999999,
+    "median_peak_rss_kib": 5760.0
+  },
+  "fish/bare/external-100": {
+    "samples": 10,
+    "median_ms": 82.7333255,
+    "min_ms": 78.729702,
+    "max_ms": 86.332178,
+    "p90_ms": 85.4792228,
+    "p95_ms": 85.9057004,
+    "p99_ms": 86.24688248,
+    "median_peak_rss_kib": 5760.0
+  },
+  "fish/bare/short-pipeline": {
+    "samples": 10,
+    "median_ms": 5.1395135,
+    "min_ms": 4.642744,
+    "max_ms": 5.74414,
+    "p90_ms": 5.4765151,
+    "p95_ms": 5.61032755,
+    "p99_ms": 5.7173775099999995,
+    "median_peak_rss_kib": 5504.0
+  },
+  "nu/bare/immediate-exit": {
+    "samples": 30,
+    "median_ms": 15.2441975,
+    "min_ms": 13.80065,
+    "max_ms": 22.021773,
+    "p90_ms": 21.0880391,
+    "p95_ms": 21.3918751,
+    "p99_ms": 21.849477620000002,
+    "median_peak_rss_kib": 25344.0
+  },
+  "nu/bare/trivial-command": {
+    "samples": 30,
+    "median_ms": 14.3355645,
+    "min_ms": 13.48403,
+    "max_ms": 17.371387,
+    "p90_ms": 15.9089788,
+    "p95_ms": 16.397781749999996,
+    "p99_ms": 17.18501444,
+    "median_peak_rss_kib": 25536.0
+  },
+  "nu/bare/interactive": {
+    "samples": 30,
+    "median_ms": 18.498171,
+    "min_ms": 17.362019,
+    "max_ms": 21.114883,
+    "p90_ms": 20.5403055,
+    "p95_ms": 20.8554531,
+    "p99_ms": 21.061679599999998,
+    "median_peak_rss_kib": null
+  },
+  "nu/bare/interactive-login": {
+    "samples": 30,
+    "median_ms": 18.706815499999998,
+    "min_ms": 17.318917,
+    "max_ms": 22.657636,
+    "p90_ms": 20.8334411,
+    "p95_ms": 22.124106199999996,
+    "p99_ms": 22.62319212,
+    "median_peak_rss_kib": null
+  },
+  "nu/empty/interactive": {
+    "samples": 30,
+    "median_ms": 21.711314,
+    "min_ms": 20.111869,
+    "max_ms": 27.736495,
+    "p90_ms": 24.5817789,
+    "p95_ms": 25.676639249999994,
+    "p99_ms": 27.39535988,
+    "median_peak_rss_kib": null
+  },
+  "nu/empty/interactive-login": {
+    "samples": 30,
+    "median_ms": 22.645470500000002,
+    "min_ms": 20.008951,
+    "max_ms": 28.388417,
+    "p90_ms": 24.823141200000002,
+    "p95_ms": 26.404898749999997,
+    "p99_ms": 28.01193842,
+    "median_peak_rss_kib": null
+  },
+  "nu/light/interactive": {
+    "samples": 30,
+    "median_ms": 22.263831,
+    "min_ms": 20.738409,
+    "max_ms": 27.728908,
+    "p90_ms": 25.0532017,
+    "p95_ms": 25.4800826,
+    "p99_ms": 27.08386506,
+    "median_peak_rss_kib": null
+  },
+  "nu/light/interactive-login": {
+    "samples": 30,
+    "median_ms": 22.3130285,
+    "min_ms": 20.600733,
+    "max_ms": 26.228194,
+    "p90_ms": 25.1725819,
+    "p95_ms": 25.2836957,
+    "p99_ms": 25.97846514,
+    "median_peak_rss_kib": null
+  },
+  "nu/moderate/interactive": {
+    "samples": 30,
+    "median_ms": 22.362557,
+    "min_ms": 20.707538,
+    "max_ms": 30.465889,
+    "p90_ms": 24.908510500000002,
+    "p95_ms": 27.376556549999986,
+    "p99_ms": 30.11492462,
+    "median_peak_rss_kib": null
+  },
+  "nu/moderate/interactive-login": {
+    "samples": 30,
+    "median_ms": 22.734717,
+    "min_ms": 21.061195,
+    "max_ms": 32.163807,
+    "p90_ms": 26.59333,
+    "p95_ms": 29.0030038,
+    "p99_ms": 31.341483290000003,
+    "median_peak_rss_kib": null
+  },
+  "nu/bare/function-string": {
+    "samples": 10,
+    "median_ms": 15.805506,
+    "min_ms": 14.513701,
+    "max_ms": 21.051182,
+    "p90_ms": 17.741647999999998,
+    "p95_ms": 19.396414999999998,
+    "p99_ms": 20.720228600000002,
+    "median_peak_rss_kib": 26880.0
+  },
+  "nu/bare/command-capture": {
+    "samples": 10,
+    "median_ms": 16.663708,
+    "min_ms": 15.62537,
+    "max_ms": 21.93988,
+    "p90_ms": 18.1460668,
+    "p95_ms": 20.042973399999994,
+    "p99_ms": 21.56049868,
+    "median_peak_rss_kib": 26368.0
+  },
+  "nu/bare/file-roundtrip": {
+    "samples": 10,
+    "median_ms": 17.687061,
+    "min_ms": 16.760643,
+    "max_ms": 23.394569,
+    "p90_ms": 20.4306008,
+    "p95_ms": 21.9125849,
+    "p99_ms": 23.098172180000002,
+    "median_peak_rss_kib": 26816.0
+  },
+  "nu/bare/native-sum": {
+    "samples": 10,
+    "median_ms": 15.494628500000001,
+    "min_ms": 14.782969,
+    "max_ms": 21.410178,
+    "p90_ms": 17.648866499999997,
+    "p95_ms": 19.529522249999996,
+    "p99_ms": 21.03404685,
+    "median_peak_rss_kib": 25536.0
+  },
+  "nu/bare/external-100": {
+    "samples": 10,
+    "median_ms": 105.5993845,
+    "min_ms": 101.773065,
+    "max_ms": 137.708398,
+    "p90_ms": 114.613615,
+    "p95_ms": 126.16100649999997,
+    "p99_ms": 135.3989197,
+    "median_peak_rss_kib": 26496.0
+  },
+  "nu/bare/short-pipeline": {
+    "samples": 10,
+    "median_ms": 17.5146265,
+    "min_ms": 16.463197,
+    "max_ms": 19.186361,
+    "p90_ms": 18.2467736,
+    "p95_ms": 18.7165673,
+    "p99_ms": 19.09240226,
+    "median_peak_rss_kib": 26432.0
+  },
+  "nift/bare/immediate-exit": {
+    "samples": 30,
+    "median_ms": 3.1937425,
+    "min_ms": 2.672241,
+    "max_ms": 4.635734,
+    "p90_ms": 4.4129925000000005,
+    "p95_ms": 4.4237696,
+    "p99_ms": 4.576147700000001,
+    "median_peak_rss_kib": 7296.0
+  },
+  "nift/bare/trivial-command": {
+    "samples": 30,
+    "median_ms": 2.6326655,
+    "min_ms": 2.396972,
+    "max_ms": 3.270478,
+    "p90_ms": 2.9912549999999998,
+    "p95_ms": 3.0682381,
+    "p99_ms": 3.2138671000000003,
+    "median_peak_rss_kib": 7552.0
+  },
+  "nift/bare/interactive": {
+    "samples": 30,
+    "median_ms": 2.388634,
+    "min_ms": 2.223205,
+    "max_ms": 3.255507,
+    "p90_ms": 2.9638974,
+    "p95_ms": 3.1405353499999995,
+    "p99_ms": 3.2359090900000003,
+    "median_peak_rss_kib": null
+  },
+  "nift/empty/interactive": {
+    "samples": 30,
+    "median_ms": 2.4511525,
+    "min_ms": 2.146788,
+    "max_ms": 3.210973,
+    "p90_ms": 2.992095,
+    "p95_ms": 3.0967147500000003,
+    "p99_ms": 3.18276122,
+    "median_peak_rss_kib": null
+  },
+  "nift/light/interactive": {
+    "samples": 30,
+    "median_ms": 4.0380775,
+    "min_ms": 3.558017,
+    "max_ms": 5.617837,
+    "p90_ms": 4.9776282,
+    "p95_ms": 5.02721195,
+    "p99_ms": 5.45484366,
+    "median_peak_rss_kib": null
+  },
+  "nift/moderate/interactive": {
+    "samples": 30,
+    "median_ms": 10.396067,
+    "min_ms": 9.516249,
+    "max_ms": 12.897804,
+    "p90_ms": 11.6056103,
+    "p95_ms": 12.463071349999998,
+    "p99_ms": 12.87364642,
+    "median_peak_rss_kib": null
+  },
+  "nift/bare/function-string": {
+    "samples": 10,
+    "median_ms": 2.8348009999999997,
+    "min_ms": 2.530976,
+    "max_ms": 3.484725,
+    "p90_ms": 3.4338075,
+    "p95_ms": 3.45926625,
+    "p99_ms": 3.47963325,
+    "median_peak_rss_kib": 7936.0
+  },
+  "nift/bare/command-capture": {
+    "samples": 10,
+    "median_ms": 4.3136985,
+    "min_ms": 4.096012,
+    "max_ms": 4.898236,
+    "p90_ms": 4.8122347,
+    "p95_ms": 4.85523535,
+    "p99_ms": 4.88963587,
+    "median_peak_rss_kib": 8448.0
+  },
+  "nift/bare/file-roundtrip": {
+    "samples": 10,
+    "median_ms": 5.9561285,
+    "min_ms": 5.598014,
+    "max_ms": 6.85562,
+    "p90_ms": 6.8178992,
+    "p95_ms": 6.8367596,
+    "p99_ms": 6.85184792,
+    "median_peak_rss_kib": 8640.0
+  },
+  "nift/bare/native-sum": {
+    "samples": 10,
+    "median_ms": 2.8803305,
+    "min_ms": 2.564958,
+    "max_ms": 3.385096,
+    "p90_ms": 3.3469279000000003,
+    "p95_ms": 3.36601195,
+    "p99_ms": 3.38127919,
+    "median_peak_rss_kib": 7680.0
+  },
+  "nift/bare/external-100": {
+    "samples": 10,
+    "median_ms": 105.5108365,
+    "min_ms": 101.678677,
+    "max_ms": 111.055149,
+    "p90_ms": 109.073187,
+    "p95_ms": 110.064168,
+    "p99_ms": 110.8569528,
+    "median_peak_rss_kib": 8448.0
+  },
+  "nift/bare/short-pipeline": {
+    "samples": 10,
+    "median_ms": 5.911687000000001,
+    "min_ms": 5.499642,
+    "max_ms": 6.944959,
+    "p90_ms": 6.5135602,
+    "p95_ms": 6.729259599999999,
+    "p99_ms": 6.90181912,
+    "median_peak_rss_kib": 8448.0
+  }
+}
