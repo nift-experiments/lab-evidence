@@ -1,0 +1,27 @@
+commit 3841a3e8444e7f7e40c06ee12da60cb040d6972d
+Author: Nift benchmark compatibility <benchmark@nift.local>
+Date:   Wed Dec 16 02:00:06 2026 +1100
+
+    Runtime 2.0 compatibility: qualify native ls calls in filesystem adapter
+
+diff --git a/adapters/nift.f b/adapters/nift.f
+index d334531..157bb80 100644
+--- a/adapters/nift.f
++++ b/adapters/nift.f
+@@ -1,6 +1,6 @@
+ fn(walk(root,rel)) {
+  out := []
+- for(fname : ls(root + "/" + rel)) {
++ for(fname : native::ls(root + "/" + rel)) {
+   r := fname; if(rel != "") { r = rel + "/" + fname }
+   d := is_dir(root + "/" + r); out.push([r,d])
+   if(d) { for(e : walk(root,r)) { out.push(e) } }
+@@ -12,7 +12,7 @@ fn(write(path,data)) { s := ofstream(path); s.write(data); s.close() }
+ fn(parent(rel)) { parts := rel.split("/"); out := ""; i := 0; while(i < parts.size()-1) { if(i > 0) { out += "/" }; out += parts[i]; i += 1 }; return out }
+ fn(execute(kind,root,dest,n,variant)) {
+  rows := []; lines := []; entries := walk(root,"")
+- if(kind == "relocate") { make_dir(dest + "/moved"); for(fname : ls(dest)) { if(fname != "moved") { move(dest + "/" + fname,dest + "/moved/" + fname) } } }
++ if(kind == "relocate") { make_dir(dest + "/moved"); for(fname : native::ls(dest)) { if(fname != "moved") { move(dest + "/" + fname,dest + "/moved/" + fname) } } }
+  for(entry : entries) {
+   rel := entry[0]; dir := entry[1]; p := root + "/" + rel; q := dest + "/" + rel
+   if(dir) { if(kind == "walk") { rows.push([rel,-1,0]) }; continue }

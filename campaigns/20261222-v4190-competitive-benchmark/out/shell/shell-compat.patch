@@ -1,0 +1,41 @@
+commit 81c14d036f9b0b19291cdfdc9a5c3c97a636a334
+Author: Nift benchmark compatibility <benchmark@nift.local>
+Date:   Wed Dec 16 02:00:06 2026 +1100
+
+    Runtime 2.0 compatibility: bind run stdout and qualify native calls
+
+diff --git a/scripts/suite.py b/scripts/suite.py
+index e8ee9cb..2246018 100644
+--- a/scripts/suite.py
++++ b/scripts/suite.py
+@@ -87,7 +87,7 @@ def workloads(shell):
+       'nift':'r := run("/usr/bin/printf", "capture"); print(r.stdout)'}
+     fileio='/usr/bin/printf payload > roundtrip.txt; /usr/bin/cat roundtrip.txt'
+     if shell=='nu': fileio='^/usr/bin/printf payload | save -f roundtrip.txt; ^/usr/bin/cat roundtrip.txt'
+-    if shell=='nift': fileio='r := run("/usr/bin/printf", "payload"); f := file("roundtrip.txt"); f.open("w"); f.write(r.stdout); f.save(); f.close(); r = run("/usr/bin/cat", "roundtrip.txt"); print(r.stdout)'
++    if shell=='nift': fileio='r := run("/usr/bin/printf", "payload"); s := r.stdout; f := file("roundtrip.txt"); f.open("w"); f.write(s); f.save(); f.close(); r = run("/usr/bin/cat", "roundtrip.txt"); print(r.stdout)'
+     function_string={
+       'bash':'bench_upper() { local s=$1; s=${s^^}; printf "%s\\n" "${s//A/a}"; }; bench_upper alpha',
+       'zsh':'bench_upper() { local s=$1; s=${(U)s}; print -r -- "${s//A/a}"; }; bench_upper alpha',
+diff --git a/scripts/workload_suite.py b/scripts/workload_suite.py
+index 1faf1d0..7512d20 100644
+--- a/scripts/workload_suite.py
++++ b/scripts/workload_suite.py
+@@ -29,7 +29,7 @@ def source(c,shell):
+   text='""' if op=='create-empty' else payload
+   if nift:
+    start='paths := open("targets.txt").trim().split("\\n"); '
+-   body={'create-empty':'touch(p)','create-small':nift_write('p',text),'delete':'remove(p)','copy':'copy(p, "copied/" + p.split("/").last())','move':'move(p, "moved/" + p.split("/").last())','concat':'dest.write(open(p))','cleanup':'remove(p)'}[op]
++   body={'create-empty':'native::touch(p)','create-small':nift_write('p',text),'delete':'remove(p)','copy':'copy(p, "copied/" + p.split("/").last())','move':'move(p, "moved/" + p.split("/").last())','concat':'dest.write(open(p))','cleanup':'remove(p)'}[op]
+    if op=='delete':return start+'remove(paths); print("OK")'
+    code=start+('dest := file("output"); dest.open("w"); ' if op=='concat' else '')+'for(p : paths) { '+body+' }; '
+    if op=='concat':code+='dest.save(); dest.close(); '
+@@ -59,7 +59,7 @@ def source(c,shell):
+   return prefix+'/usr/bin/find files -type f -print0 | '+prefix+'/usr/bin/xargs -0 /usr/bin/wc -lc | '+prefix+"/usr/bin/awk '"+awk+"'"
+  if op in ('metadata','traverse','report'):
+   if nift:
+-   start='paths := '+('open("targets.txt").trim().split("\\n")' if op=='metadata' else 'ls("files/**/*.dat")')+'; '
++   start='paths := '+('open("targets.txt").trim().split("\\n")' if op=='metadata' else 'native::ls("files/**/*.dat")')+'; '
+    if op=='traverse':return start+'print(paths.size())'
+    return start+'total := 0; for(p : paths) { total += stat(p).size }; '+('print(paths.size()); ' if op=='report' else '')+'print(total)'
+   if nu:
