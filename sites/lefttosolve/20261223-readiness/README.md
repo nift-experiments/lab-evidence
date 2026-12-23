@@ -25,8 +25,9 @@ unmodified.
   AMD EPYC 7713, 8 GiB RAM, 160 GB disk, Ubuntu 24.04.5, Node v24.22.0, Python
   3.12.3, Nift v4.20.0, nginx 1.24, Playwright Chromium, axe-core 4.10.2.
 - Portability: Linode `114562637`, same class/region, Nift v4.20.0 binary only.
-- List price US$0.108/hour each. Both deleted at closure; see
-  `teardown-receipt.json`.
+- List price US$0.108/hour each. Both deleted at closure; API instances list
+  verified empty `[]`. Estimated campaign cost **US$0.62** (primary 3.444 h =
+  US$0.372; portability 2.278 h = US$0.246); see `teardown-receipt.json`.
 
 ## What changed in the migrations
 

@@ -4,20 +4,41 @@
     "label": "nift-nift-lefttosolve",
     "type": "g6-dedicated-4",
     "region": "ap-southeast",
-    "specs": {"vcpu": 4, "cpu": "AMD EPYC 7713", "memory_mb": 8192, "disk_gb": 160},
+    "specs": {
+      "vcpu": 4,
+      "cpu": "AMD EPYC 7713",
+      "memory_mb": 8192,
+      "disk_gb": 160
+    },
     "hourly_price_usd": 0.108,
     "role": "modes, incremental publication, search, verification, clean equivalence, lab report build",
-    "status": "active until campaign closure"
+    "status": "deleted",
+    "created_epoch": 1798001935.6053283,
+    "deleted_epoch": 1798014333.0379632,
+    "billable_hours_estimate": 3.444,
+    "estimated_cost_usd": 0.372,
+    "deleted_http_status": 404
   },
   "portability": {
     "id": 114562637,
     "label": "nift-lefttosolve-portability",
     "type": "g6-dedicated-4",
     "region": "ap-southeast",
-    "specs": {"vcpu": 4, "cpu": "AMD EPYC 7713", "memory_mb": 8192, "disk_gb": 160},
+    "specs": {
+      "vcpu": 4,
+      "cpu": "AMD EPYC 7713",
+      "memory_mb": 8192,
+      "disk_gb": 160
+    },
     "hourly_price_usd": 0.108,
     "role": "cross-machine cache portability tests",
-    "status": "active until campaign closure"
+    "status": "deleted",
+    "created_epoch": 1798006132.2062888,
+    "deleted_epoch": 1798014334.7806792,
+    "billable_hours_estimate": 2.278,
+    "estimated_cost_usd": 0.246,
+    "deleted_http_status": 404
   },
-  "note": "Both hosts are deleted at campaign closure; teardown-receipt.json records final times and estimated cost."
+  "note": "Both hosts deleted at campaign closure; API instances list verified empty []. Estimated at public hourly list price; provider invoice may round.",
+  "total_estimated_cost_usd": 0.618
 }
