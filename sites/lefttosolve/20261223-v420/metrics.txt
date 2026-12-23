@@ -1,0 +1,42 @@
+=== HOST ===
+localhost
+Linux localhost 6.8.0-155-generic #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+CPU(s):                                  4
+Model name:                              AMD EPYC 7713 64-Core Processor
+BIOS Model name:                         pc-q35-10.1  CPU @ 2.0GHz
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+               total        used        free      shared  buff/cache   available
+Mem:      8326922240  2445836288   616448000     1007616  5582655488  5881085952
+/dev/sda        157G   21G  129G  14% /
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+v24.22.0
+Python 3.12.3
+Nift v4.20.0
+nginx version: nginx/1.24.0 (Ubuntu)
+=== NIFT BINARY ===
+5ad21fd3eb4346be7e91ab160e75ee284c76de317036e3c7f96da50ee91a0d31  /usr/local/bin/nift
+-rwxr-xr-x 1 root root 11327624 Dec 23 01:37 /usr/local/bin/nift
+=== UPSTREAM FOOTPRINT ===
+4996fd5106b235350f9e7a0e523d75e610077261
+6d54b248b4dcdae52984a37c012010567821c97a03299144beb25d4f6c944305  package-lock.json
+8.7G	.
+dist_files=3 dist_html=0
+source_files=177862
+upstream_dependencies 8 11
+route_pages=56 route_handlers=55
+upstream_source_lines=41857
+=== MIGRATION METRICS ===
+---lefttosolve
+c5858f7763b9547d11bddeb37d2c42fe024bf098
+tracked_files=140
+tracked_bytes=3133239
+/root/collect_metrics.sh: line 27: cat tools/prepare.py templates/page.html public/assets/css/*.css public/assets/js/*.js | wc -l: syntax error in expression (error token is "tools/prepare.py templates/page.html public/assets/css/*.css public/assets/js/*.js | wc -l")
+=== CGROUP MEMORY PEAK (representative warm full build) ===
+---upstream
+2171555840
+---faithful
+1890414592
+---agent
+1849933824

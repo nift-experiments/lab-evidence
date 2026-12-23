@@ -1,0 +1,740 @@
+
+> open-math-agents@0.2.0 build:vinext
+> node scripts/build_statements.mjs && node scripts/build_data.mjs && vite build
+
+statements: 51782 formalized
+solved elsewhere: 7608 open problems relabelled known results, 28 unformalized ones no longer listed
+cards.json 8.7 MB (62848 problems: 56157 core + 6719 MathOverflow) · catalog.sql 135.1 MB (114264 statements, version 9097e2f90e66-56157-51782-3a939368d39b3903643d014f992f6fa2f9fd9a5fe3b7fce891c5aef24a70d55d) · catalog-mo.sql 16.0 MB (1739 buckets, largest 14853 B, version mo-35608-6719-1781-505fcd283c165d939617e3ae7b69b7d7ed5c5589ea57b8fbb55d4a3dd9737c27)
+[1/5] analyze client references...
+vite v8.3.8 building rsc environment for production...
+transforming...
+✓ 764 modules transformed.
+rendering chunks...
+✓ built in 2.83s
+[2/5] analyze server references...
+vite v8.3.8 building ssr environment for production...
+transforming...
+✓ 199 modules transformed.
+rendering chunks...
+✓ built in 442ms
+[3/5] build rsc environment...
+vite v8.3.8 building rsc environment for production...
+transforming...
+✓ 746 modules transformed.
+rendering chunks...
+computing gzip size...
+.cloudflare/output/v0/workers/default/bundle/__vinext_cacheability_manifest.js                                                                                                  0.02 kB
+.cloudflare/output/v0/workers/default/bundle/__vinext_cacheability_request_projection.js                                                                                        0.02 kB
+.cloudflare/output/v0/workers/default/bundle/__vinext_pregenerated_concrete_paths.js                                                                                            0.05 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/jetbrains-mono-latin-ext-hu.C2AqcwF5.woff2                                                                      1.57 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/jetbrains-mono-cyrillic-ext.BDfYyz3N.woff2                                                                      2.02 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/inter-latin-ext-hu.9T7OZmr1.woff2                                                                               2.02 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/newsreader-latin-ext-hu.BYJKo6Xv.woff2                                                                          2.17 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size3-Regular.gV2CO0n9.woff2                                                                              3.62 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size3-Regular.CTq5MqoE.woff                                                                               4.42 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size4-Regular.Dl5lxZxV.woff2                                                                              4.92 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size2-Regular.Dy4dx90m.woff2                                                                              5.20 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size1-Regular.mCD8mA8B.woff2                                                                              5.46 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size4-Regular.BF-4gkZK.woff                                                                               5.98 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size2-Regular.oD1tc_U0.woff                                                                               6.18 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size1-Regular.C195tn64.woff                                                                               6.49 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Caligraphic-Regular.Di6jR-x-.woff2                                                                        6.90 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Caligraphic-Bold.Dq_IR9rO.woff2                                                                           6.91 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/jetbrains-mono-vietnamese.DKSNrh_I.woff2                                                                        7.46 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size3-Regular.DgpXs0kz.ttf                                                                                7.58 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Caligraphic-Regular.CTRA-rTL.woff                                                                         7.65 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Caligraphic-Bold.BEiXGLvX.woff                                                                            7.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/jetbrains-mono-greek.Bmts2-vi.woff2                                                                             9.08 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Script-Regular.D3wIWfF6.woff2                                                                             9.64 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/inter-vietnamese.YEzCLjIM.woff2                                                                                10.28 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Regular.DDBCnlJ7.woff2                                                                         10.34 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size4-Regular.DWFBv043.ttf                                                                               10.36 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Script-Regular.D5yQViql.woff                                                                             10.58 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/inter-greek-ext.Ai74Rjx-.woff2                                                                                 11.27 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Fraktur-Regular.CTYiF6lA.woff2                                                                           11.31 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Fraktur-Bold.CL6g_b3V.woff2                                                                              11.34 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size2-Regular.B7gKUWhC.ttf                                                                               11.50 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/newsreader-vietnamese.CjmLAiqB.woff2                                                                           11.85 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Italic.C3H0VqGB.woff2                                                                          12.02 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/jetbrains-mono-cyrillic.DDOGhiFY.woff2                                                                         12.06 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Bold.D1sUS0GD.woff2                                                                            12.21 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Size1-Regular.Dbsnue_I.ttf                                                                               12.22 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Regular.CS6fqUqJ.woff                                                                          12.31 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Caligraphic-Regular.wX97UBjC.ttf                                                                         12.34 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Caligraphic-Bold.ATXxdsX0.ttf                                                                            12.36 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Fraktur-Regular.Dxdc4cR9.woff                                                                            13.20 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Fraktur-Bold.BsDP51OF.woff                                                                               13.29 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Typewriter-Regular.CO6r4hn1.woff2                                                                        13.56 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Italic.DN2j7dab.woff                                                                           14.11 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Bold.DbIhKOiC.woff                                                                             14.40 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/jetbrains-mono-latin-ext.Dey_PoKW.woff2                                                                        15.20 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Typewriter-Regular.C0xS9mPB.woff                                                                         16.02 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Math-BoldItalic.CZnvNsCZ.woff2                                                                           16.40 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Math-Italic.t53AETM-.woff2                                                                               16.44 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Script-Regular.C5JkGWo-.ttf                                                                              16.64 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-BoldItalic.DxDJ3AOS.woff2                                                                           16.78 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Italic.NWA7e6Wa.woff2                                                                               16.98 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Math-BoldItalic.iY-2wyZ7.woff                                                                            18.66 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/inter-cyrillic.C5ekK6td.woff2                                                                                  18.74 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Math-Italic.DA0__PXp.woff                                                                                18.74 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/inter-greek.BQL42Lnq.woff2                                                                                     19.04 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-BoldItalic.SpSLRI95.woff                                                                            19.41 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Regular.BNo7hRIc.ttf                                                                           19.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Fraktur-Regular.CB_wures.ttf                                                                             19.57 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Fraktur-Bold.BdnERNNW.ttf                                                                                19.58 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Italic.BMLOBm91.woff                                                                                19.67 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Italic.YYjJ1zSn.ttf                                                                            22.36 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_SansSerif-Bold.CFMepnvq.ttf                                                                              24.50 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Bold.Cx986IdX.woff2                                                                                 25.32 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/inter-cyrillic-ext.Cpd2YT5r.woff2                                                                              25.84 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Regular.B22Nviop.woff2                                                                              26.27 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Typewriter-Regular.D3Ib7_Hf.ttf                                                                          27.55 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_AMS-Regular.BQhdFMY1.woff2                                                                               28.07 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Bold.Jm3AIy58.woff                                                                                  29.91 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Regular.Dr94JaBh.woff                                                                               30.77 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Math-BoldItalic.B3XSjfu4.ttf                                                                             31.19 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Math-Italic.flOr_0UB.ttf                                                                                 31.30 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-BoldItalic.DzxPMmG6.ttf                                                                             32.96 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_AMS-Regular.DMm9YOAa.woff                                                                                33.51 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Italic.3WenGoN9.ttf                                                                                 33.58 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/newsreader-latin-ext.ppjp2k5c.woff2                                                                            36.32 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/jetbrains-mono-latin.D000Msq0.woff2                                                                            40.48 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/inter-latin.8kRkwJBP.woff2                                                                                     48.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Bold.waoOVXN0.ttf                                                                                   51.33 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_Main-Regular.ypZvNtVU.ttf                                                                                53.58 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/newsreader-latin.T5L87s1n.woff2                                                                                58.15 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/KaTeX_AMS-Regular.DRggAlZN.ttf                                                                                 63.63 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/inter-latin-ext.B_-bZUTo.woff2                                                                                 85.27 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/cards.fOWlz3oV.txt                                                                                          9,119.01 kB │ gzip: 2,140.21 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/media/open_review.Dk09xNTs.txt                                                                                    9,354.25 kB │ gzip: 2,306.82 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/css/D6Ys-e9F.css                                                                                                      2.09 kB │ gzip:     0.77 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/css/BchWyZ_m.css                                                                                                      2.93 kB │ gzip:     1.04 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/css/CnZFyJbZ.css                                                                                                    103.95 kB │ gzip:    19.68 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/navigation.react-server-CmKfAJc8.js                                                                                   0.04 kB │ gzip:     0.06 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-DIW3wIfD.js                                                                                                     0.05 kB │ gzip:     0.07 kB
+.cloudflare/output/v0/workers/default/bundle/index.js                                                                                                                           0.06 kB │ gzip:     0.08 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/cacheability-limits-BTpP4ZoO.js                                                                                       0.11 kB │ gzip:     0.13 kB │ map:     0.95 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/avatar-s_WMCaVK.js                                                                                                    0.14 kB │ gzip:     0.15 kB │ map:     0.57 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/work-unit-async-storage-DfLYVwR3.js                                                                                   0.19 kB │ gzip:     0.17 kB │ map:     1.20 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/cache-headers-PRkSv51s.js                                                                                             0.19 kB │ gzip:     0.18 kB │ map:     1.08 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/solved-index-BlabO4Av.js                                                                                              0.20 kB │ gzip:     0.18 kB │ map:     1.05 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/Search-iFSJB_mj.js                                                                                                    0.21 kB │ gzip:     0.20 kB │ map:     0.12 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/CopyPrompt-B8oK9R4R.js                                                                                                0.22 kB │ gzip:     0.20 kB │ map:     0.12 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/EventBanner-BNoPwRP0.js                                                                                               0.22 kB │ gzip:     0.20 kB │ map:     0.13 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/params-DqC4Zzby.js                                                                                                    0.23 kB │ gzip:     0.21 kB │ map:     1.29 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-shJAPNi-.js                                                                                                     0.24 kB │ gzip:     0.22 kB │ map:     0.75 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/time-C0-eDRFv.js                                                                                                      0.24 kB │ gzip:     0.19 kB │ map:     0.69 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route--UyuiMz8.js                                                                                                     0.26 kB │ gzip:     0.23 kB │ map:     0.55 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/compare-c1f121CO.js                                                                                                   0.29 kB │ gzip:     0.22 kB │ map:     1.65 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/framework~index-DmbQRWg6.js                                                                                           0.29 kB │ gzip:     0.19 kB │ map:     0.60 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/flags-B9t3a8x9.js                                                                                                     0.29 kB │ gzip:     0.22 kB │ map:     1.46 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/acceptholds-BPxDPJgQ.js                                                                                               0.30 kB │ gzip:     0.25 kB │ map:     1.63 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/loading-DlVLIsz2.js                                                                                                   0.34 kB │ gzip:     0.25 kB │ map:     0.51 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/MathTitle-Dd1DKq78.js                                                                                                 0.34 kB │ gzip:     0.26 kB │ map:     0.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/handle-CUnIHzSy.js                                                                                                    0.37 kB │ gzip:     0.25 kB │ map:     3.07 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-9WhO9fHI.js                                                                                                     0.39 kB │ gzip:     0.32 kB │ map:     1.16 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-Bj2Pd-dW.js                                                                                                     0.39 kB │ gzip:     0.29 kB │ map:     0.97 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/client-trace-metadata-DUR2PiYt.js                                                                                     0.40 kB │ gzip:     0.25 kB │ map:     5.82 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/SupporterBadge-C75W8Pm5.js                                                                                            0.40 kB │ gzip:     0.29 kB │ map:     0.88 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CosxD6bd.js                                                                                                     0.40 kB │ gzip:     0.29 kB │ map:     0.98 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-WLZsCERc.js                                                                                                     0.40 kB │ gzip:     0.29 kB │ map:     0.98 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/Link-CFg5ikcG.js                                                                                                      0.40 kB │ gzip:     0.29 kB │ map:     0.82 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/revalidation-request-BD0PoBts.js                                                                                      0.40 kB │ gzip:     0.29 kB │ map:     2.46 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-BH4WfH54.js                                                                                                     0.41 kB │ gzip:     0.32 kB │ map:     1.14 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/certificate-key-CKwaR7c1.js                                                                                           0.41 kB │ gzip:     0.31 kB │ map:     0.11 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/ledgerstatusenv-CByJEE5T.js                                                                                           0.41 kB │ gzip:     0.33 kB │ map:     1.78 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/base-path-DhuerTYQ.js                                                                                                 0.42 kB │ gzip:     0.28 kB │ map:     3.14 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-WE2EcI6x.js                                                                                                     0.42 kB │ gzip:     0.30 kB │ map:     1.40 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/asset-prefix-DG5zdfn4.js                                                                                              0.44 kB │ gzip:     0.29 kB │ map:     7.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-PeuGlWek.js                                                                                                     0.44 kB │ gzip:     0.31 kB │ map:     1.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/reviewlinks-DesOpONn.js                                                                                               0.50 kB │ gzip:     0.39 kB │ map:     1.60 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CUDnNDpc.js                                                                                                     0.50 kB │ gzip:     0.34 kB │ map:     1.25 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/isolate-shared-promise-ETr9WF6Q.js                                                                                    0.51 kB │ gzip:     0.34 kB │ map:     3.96 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/layout-_w6LtOiR.js                                                                                                    0.52 kB │ gzip:     0.34 kB │ map:     1.17 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-lead-CBAGcKwS.js                                                                                              0.53 kB │ gzip:     0.38 kB │ map:     2.00 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-F3ixmN4k.js                                                                                                     0.55 kB │ gzip:     0.39 kB │ map:     1.41 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/prerender-cache-life-header-BlffrdWa.js                                                                               0.55 kB │ gzip:     0.33 kB │ map:     2.11 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/layout-CYJRJA1Y.js                                                                                                    0.56 kB │ gzip:     0.36 kB │ map:     1.46 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/als-registry-Ca9CZnfN.js                                                                                              0.58 kB │ gzip:     0.35 kB │ map:     0.29 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/results-DXJebtDN.js                                                                                                   0.59 kB │ gzip:     0.43 kB │ map:     0.21 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-DBBVjBIG.js                                                                                                     0.60 kB │ gzip:     0.41 kB │ map:     1.72 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-By4IM1l0.js                                                                                                     0.60 kB │ gzip:     0.39 kB │ map:     1.85 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CqHV3OM0.js                                                                                                     0.61 kB │ gzip:     0.41 kB │ map:     1.56 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CM-NxeiR.js                                                                                                     0.62 kB │ gzip:     0.42 kB │ map:     1.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CngV90FR.js                                                                                                      0.63 kB │ gzip:     0.41 kB │ map:     0.98 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/request-context-BOsk2-tl.js                                                                                           0.65 kB │ gzip:     0.41 kB │ map:     3.73 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-5Xqvb8o3.js                                                                                                      0.65 kB │ gzip:     0.39 kB │ map:     1.33 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-C0WBKWgP.js                                                                                                      0.66 kB │ gzip:     0.39 kB │ map:     1.34 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-Dmq9HL6Q.js                                                                                                      0.66 kB │ gzip:     0.40 kB │ map:     1.35 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-9C0pJXUa.js                                                                                                     0.67 kB │ gzip:     0.37 kB │ map:     2.05 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CnYZCoO-.js                                                                                                     0.67 kB │ gzip:     0.41 kB │ map:     2.00 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/server-sYi_tmaO.js                                                                                                    0.70 kB │ gzip:     0.44 kB │ map:     7.45 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/DocList-DcseDDY0.js                                                                                                   0.71 kB │ gzip:     0.39 kB │ map:     1.55 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-DE7yruuH.js                                                                                                     0.72 kB │ gzip:     0.45 kB │ map:     2.08 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/rolldown-runtime-XKyaHtl9.js                                                                                          0.72 kB │ gzip:     0.42 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/LiveTabs-D89l9ZtQ.js                                                                                                  0.74 kB │ gzip:     0.45 kB │ map:     1.65 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/proxy-trust-D6ehidnW.js                                                                                               0.75 kB │ gzip:     0.42 kB │ map:     4.66 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-Di98HZfb.js                                                                                                     0.76 kB │ gzip:     0.47 kB │ map:     2.19 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/dist-CeW7sDxB.js                                                                                                      0.77 kB │ gzip:     0.43 kB │ map:     3.02 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route--hWB-4PO.js                                                                                                     0.78 kB │ gzip:     0.52 kB │ map:     2.39 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/ShareX-CoczbVMI.js                                                                                                    0.80 kB │ gzip:     0.55 kB │ map:     2.23 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/isr-decision-BDv8v_Pr.js                                                                                              0.82 kB │ gzip:     0.42 kB │ map:     4.62 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/textboard-dJCrDD_m.js                                                                                                 0.83 kB │ gzip:     0.54 kB │ map:     4.00 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/implicit-tags-Bictssx9.js                                                                                             0.84 kB │ gzip:     0.49 kB │ map:     4.45 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/navigation-errors-CJ5oAG9d.js                                                                                         0.84 kB │ gzip:     0.49 kB │ map:     6.31 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/utils-JoVumalc.js                                                                                                     0.84 kB │ gzip:     0.40 kB │ map:    11.40 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-2RkkEFhM.js                                                                                                     0.86 kB │ gzip:     0.54 kB │ map:     2.73 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/work-store-scope-7fRK7LDC.js                                                                                          0.87 kB │ gzip:     0.51 kB │ map:     6.46 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-C-t5y_sU.js                                                                                                     0.87 kB │ gzip:     0.57 kB │ map:     2.92 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-ja6zfp91.js                                                                                                     0.88 kB │ gzip:     0.56 kB │ map:     2.46 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-BdvHarec.js                                                                                                     0.88 kB │ gzip:     0.55 kB │ map:     2.99 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-DkrlfLlS.js                                                                                                     0.89 kB │ gzip:     0.56 kB │ map:     2.63 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/physics-links-BQdhoFAB.js                                                                                             0.89 kB │ gzip:     0.59 kB │ map:     2.26 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/worker-prerender-discovery-B1TQ3dGB.js                                                                                0.89 kB │ gzip:     0.52 kB │ map:     4.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-rows-Cs_-JmQr.js                                                                                              0.90 kB │ gzip:     0.50 kB │ map:     2.06 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DVkIL-xi.js                                                                                                      0.91 kB │ gzip:     0.51 kB │ map:     1.35 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/writeups-D21he03g.js                                                                                                  0.93 kB │ gzip:     0.57 kB │ map:     2.93 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-B3d_1cWG.js                                                                                                     0.95 kB │ gzip:     0.57 kB │ map:     2.87 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/framework~index~page~page~page~layout~page~page~page~page~page~page~page~page~page~page~pag~ehy3cpth-Rqs-rZ6P.js      0.96 kB │ gzip:     0.57 kB │ map:     2.76 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-static-generation-BX8cz43B.js                                                                                     0.97 kB │ gzip:     0.55 kB │ map:     2.20 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/navigation-context-state-DDWF3Im5.js                                                                                  0.99 kB │ gzip:     0.48 kB │ map:     6.75 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-action-request-BGVuFh-C.js                                                                                        0.99 kB │ gzip:     0.56 kB │ map:     3.88 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/http-error-responses-B2gV-Vqb.js                                                                                      1.01 kB │ gzip:     0.47 kB │ map:     6.04 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/track-DSZLnt5t.js                                                                                                     1.01 kB │ gzip:     0.66 kB │ map:     2.67 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DnFKLtxk.js                                                                                                      1.01 kB │ gzip:     0.62 kB │ map:     1.37 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-links-CHcNgT5W.js                                                                                             1.01 kB │ gzip:     0.66 kB │ map:     3.42 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route--UeaX014.js                                                                                                     1.02 kB │ gzip:     0.64 kB │ map:     3.32 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-BWoHDTVk.js                                                                                                     1.05 kB │ gzip:     0.67 kB │ map:     2.68 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-plain-CoaTHW4r.js                                                                                             1.08 kB │ gzip:     0.59 kB │ map:     5.97 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CXlXoGFn.js                                                                                                     1.09 kB │ gzip:     0.67 kB │ map:     4.19 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CQ3oVHik.js                                                                                                     1.10 kB │ gzip:     0.65 kB │ map:     3.70 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CTnMghXU.js                                                                                                     1.15 kB │ gzip:     0.64 kB │ map:     4.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/Title-CBg3a0_Q.js                                                                                                     1.15 kB │ gzip:     0.62 kB │ map:     2.82 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/ProfileTime-0DGwtzC6.js                                                                                               1.26 kB │ gzip:     0.63 kB │ map:     1.68 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/creditbatch-BDCYj_co.js                                                                                               1.30 kB │ gzip:     0.71 kB │ map:     5.87 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/cdn-cache-DF6ynvri.js                                                                                                 1.34 kB │ gzip:     0.74 kB │ map:     8.14 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-sqy18sMt.js                                                                                                     1.37 kB │ gzip:     0.83 kB │ map:     3.23 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/parse-cookie-DWW3KDQS.js                                                                                              1.39 kB │ gzip:     0.78 kB │ map:     6.54 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DRXnAEIm.js                                                                                                      1.46 kB │ gzip:     0.78 kB │ map:     3.09 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-C5A7hIHi.js                                                                                                     1.53 kB │ gzip:     0.92 kB │ map:     6.53 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CIsMMu18.js                                                                                                     1.55 kB │ gzip:     0.91 kB │ map:     5.78 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/render-Bq1l-aip.js                                                                                                    1.56 kB │ gzip:     0.89 kB │ map:     5.51 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-FKxvsr4Q.js                                                                                                     1.60 kB │ gzip:     0.91 kB │ map:     4.80 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-DlXVUX9n.js                                                                                                     1.65 kB │ gzip:     0.89 kB │ map:     5.01 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/solvedrows-DyrimVxa.js                                                                                                1.68 kB │ gzip:     0.86 kB │ map:     8.32 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-DCvv5MsG.js                                                                                                     1.68 kB │ gzip:     0.85 kB │ map:     4.76 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/middleware-request-headers-BM5qQvSl.js                                                                                1.69 kB │ gzip:     0.82 kB │ map:    10.34 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/DocPage-Bwa-QteJ.js                                                                                                   1.70 kB │ gzip:     0.87 kB │ map:     3.33 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/profileslice-bae6Y6gD.js                                                                                              1.71 kB │ gzip:     0.89 kB │ map:     7.44 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-prerender-static-params-BEzomoXv.js                                                                               1.73 kB │ gzip:     0.78 kB │ map:     7.93 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-page-segment-state-DlZunaTL.js                                                                                    1.74 kB │ gzip:     0.80 kB │ map:    10.57 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/site-CMz0oZkb.js                                                                                                      1.78 kB │ gzip:     0.89 kB │ map:     4.69 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-BS4E533I.js                                                                                                     1.80 kB │ gzip:     1.05 kB │ map:     5.69 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-C13TNS3g.js                                                                                                     1.84 kB │ gzip:     1.06 kB │ map:     5.33 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-BsgjhyA4.js                                                                                                     1.87 kB │ gzip:     1.08 kB │ map:     7.37 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BNv8uV5k.js                                                                                                      1.89 kB │ gzip:     0.88 kB │ map:     3.30 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/desk-C4WJaRoC.js                                                                                                      1.93 kB │ gzip:     0.94 kB │ map:     7.19 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/physics-style-Da6gwuwF.js                                                                                             1.94 kB │ gzip:     0.82 kB │ map:     3.45 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/deskonmain-CfiduGpW.js                                                                                                1.97 kB │ gzip:     0.95 kB │ map:    13.99 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-openprs-Cf6SdL5P.js                                                                                           2.02 kB │ gzip:     1.15 kB │ map:     8.52 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-2I2VKseT.js                                                                                                      2.08 kB │ gzip:     1.13 kB │ map:     4.30 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/supporters-8j6al3S7.js                                                                                                2.10 kB │ gzip:     1.13 kB │ map:     6.68 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/worker-image-optimization-CywttXPn.js                                                                                 2.13 kB │ gzip:     1.05 kB │ map:    10.44 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-pattern-BLvVlmk6.js                                                                                             2.23 kB │ gzip:     0.87 kB │ map:    13.25 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/ppr-fallback-shell-Bsn4mtxE.js                                                                                        2.25 kB │ gzip:     1.01 kB │ map:    12.91 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/stepinfo-el55WXjK.js                                                                                                  2.26 kB │ gzip:     1.18 kB │ map:    10.04 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DnmEbBKs.js                                                                                                      2.34 kB │ gzip:     0.95 kB │ map:     4.42 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CztLAa-4.js                                                                                                     2.38 kB │ gzip:     1.23 kB │ map:    10.24 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CXduotF4.js                                                                                                      2.41 kB │ gzip:     1.11 kB │ map:     5.40 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/sitemaps-Duw9VXdn.js                                                                                                  2.44 kB │ gzip:     1.03 kB │ map:     8.14 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/deskholds-BuUBd1i9.js                                                                                                 2.44 kB │ gzip:     1.26 kB │ map:    14.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CkzmPXk4.js                                                                                                      2.44 kB │ gzip:     1.26 kB │ map:     4.90 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/team-BbR1JcDe.js                                                                                                      2.48 kB │ gzip:     1.23 kB │ map:    13.49 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/profileslicekv-BN2O8qfo.js                                                                                            2.48 kB │ gzip:     1.22 kB │ map:    11.07 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CgAGXD_w.js                                                                                                      2.51 kB │ gzip:     1.17 kB │ map:     5.00 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/otherprs-DzgHjvA3.js                                                                                                  2.58 kB │ gzip:     1.25 kB │ map:    11.98 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/ghoidc-D3d2nzle.js                                                                                                    2.61 kB │ gzip:     1.40 kB │ map:    12.94 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-prerender-endpoints-fdwNP1Dq.js                                                                                   2.62 kB │ gzip:     1.06 kB │ map:     8.77 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BjgvdsAh.js                                                                                                      2.63 kB │ gzip:     1.19 kB │ map:     5.77 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/headers-CJkKCpLj.js                                                                                                   2.69 kB │ gzip:     1.14 kB │ map:    21.88 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-zD0XHUYV.js                                                                                                      2.69 kB │ gzip:     1.19 kB │ map:     5.19 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-0LbPYpCZ.js                                                                                                      2.77 kB │ gzip:     1.18 kB │ map:     6.12 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/thenable-params-5ZJepzCX.js                                                                                           2.83 kB │ gzip:     1.10 kB │ map:    14.16 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/elsewherestore-C-axZSM5.js                                                                                            2.84 kB │ gzip:     1.52 kB │ map:    15.08 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/handoffs-D-uaRg2z.js                                                                                                  2.91 kB │ gzip:     1.68 kB │ map:     4.95 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DA9U2qo2.js                                                                                                      2.91 kB │ gzip:     1.39 kB │ map:     3.86 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BPdjEusQ.js                                                                                                      2.92 kB │ gzip:     1.45 kB │ map:     5.20 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-B8bOZOb8.js                                                                                                     2.94 kB │ gzip:     1.59 kB │ map:     7.67 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/auth-CUgN_UBw.js                                                                                                      2.94 kB │ gzip:     1.32 kB │ map:    11.56 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-page-cache-render-N8T2lkVi.js                                                                                     2.97 kB │ gzip:     1.34 kB │ map:    10.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/deskthrottle-CVnCIUyq.js                                                                                              2.98 kB │ gzip:     1.59 kB │ map:    14.22 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-C5Q4nmLw.js                                                                                                     2.99 kB │ gzip:     1.47 kB │ map:    10.47 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BYP21K1E.js                                                                                                      3.06 kB │ gzip:     1.46 kB │ map:     7.03 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/steps-DNfnOuNC.js                                                                                                     3.19 kB │ gzip:     1.49 kB │ map:    14.25 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CrJ9zC7h.js                                                                                                      3.25 kB │ gzip:     1.33 kB │ map:     5.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-style-BGdEauDr.js                                                                                             3.32 kB │ gzip:     1.15 kB │ map:     4.97 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-B3vM88_g.js                                                                                                      3.32 kB │ gzip:     1.20 kB │ map:     6.88 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-C2nEtids.js                                                                                                     3.34 kB │ gzip:     1.66 kB │ map:    11.60 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-Dvjpim-K.js                                                                                                     3.34 kB │ gzip:     1.69 kB │ map:    10.44 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/isr-cache-Cw0TlU6R.js                                                                                                 3.45 kB │ gzip:     1.68 kB │ map:    23.92 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CxoVJ66K.js                                                                                                      3.50 kB │ gzip:     1.52 kB │ map:     7.69 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-C6-rXOGY.js                                                                                                      3.63 kB │ gzip:     1.57 kB │ map:     9.00 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-DQqvBNWo.js                                                                                                     3.64 kB │ gzip:     1.76 kB │ map:    11.79 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/deskoffline-BLALHXrc.js                                                                                               3.65 kB │ gzip:     1.76 kB │ map:    14.14 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-D2OWMX3x.js                                                                                                      3.66 kB │ gzip:     1.61 kB │ map:     5.24 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BVhC2pk_.js                                                                                                      3.70 kB │ gzip:     1.47 kB │ map:     9.27 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/request-error-log-vpWMXAV-.js                                                                                         3.70 kB │ gzip:     1.58 kB │ map:    28.69 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/seocore-CQRaaOJN.js                                                                                                   3.79 kB │ gzip:     1.79 kB │ map:    15.94 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/texplain-lDpYgeiC.js                                                                                                  3.91 kB │ gzip:     1.98 kB │ map:    10.52 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BpS-096p.js                                                                                                      3.96 kB │ gzip:     1.36 kB │ map:     7.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CMR0k9fK.js                                                                                                      4.02 kB │ gzip:     1.81 kB │ map:     6.68 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/pendingprs-Cu1RWzg9.js                                                                                                4.02 kB │ gzip:     1.94 kB │ map:    17.35 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-ChLqVIvz.js                                                                                                      4.06 kB │ gzip:     1.62 kB │ map:     7.94 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/metadata-routes-Dy0Rc8HV.js                                                                                           4.20 kB │ gzip:     1.55 kB │ map:    23.74 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-BlGwaIAn.js                                                                                                     4.21 kB │ gzip:     2.01 kB │ map:    13.54 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/request-pipeline-lkHh8yIS.js                                                                                          4.24 kB │ gzip:     1.76 kB │ map:    40.37 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-fUvUjG1Q.js                                                                                                      4.30 kB │ gzip:     1.79 kB │ map:     7.33 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/acceptenv-CL9E0qLn.js                                                                                                 4.40 kB │ gzip:     1.88 kB │ map:    22.41 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/snippet-CpelW3Ju.js                                                                                                   4.40 kB │ gzip:     2.22 kB │ map:    13.42 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/cert-BatATYzv.js                                                                                                      4.41 kB │ gzip:     2.13 kB │ map:    14.99 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BnM3kF6U.js                                                                                                      4.48 kB │ gzip:     1.84 kB │ map:     8.55 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/cache-handler-CCvRjyeR.js                                                                                             4.48 kB │ gzip:     1.67 kB │ map:    19.30 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-ZfNzXl1O.js                                                                                                      4.60 kB │ gzip:     2.03 kB │ map:     6.79 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-page-tracing-DxqnTtID.js                                                                                          4.62 kB │ gzip:     2.29 kB │ map:    17.75 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/tokenenv-Be5bUO3-.js                                                                                                  4.62 kB │ gzip:     2.13 kB │ map:    13.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/edgecache-Dq1VBk-N.js                                                                                                 4.80 kB │ gzip:     2.15 kB │ map:    27.51 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/impact-CwAXxVIm.js                                                                                                    4.87 kB │ gzip:     2.26 kB │ map:     0.13 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BffAfpG5.js                                                                                                      4.87 kB │ gzip:     1.88 kB │ map:     9.53 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/unified-request-context-DrSvrtHO.js                                                                                   4.91 kB │ gzip:     1.98 kB │ map:    23.62 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CeG3o1Rp.js                                                                                                      5.02 kB │ gzip:     2.17 kB │ map:     9.12 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CRO1Bhwd.js                                                                                                      5.08 kB │ gzip:     1.90 kB │ map:     9.33 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DXjcNIVN.js                                                                                                      5.25 kB │ gzip:     2.31 kB │ map:    12.34 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/taken-core-BfuNWnPw.js                                                                                                5.27 kB │ gzip:     2.39 kB │ map:    22.99 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-D95-TbVx.js                                                                                                      5.41 kB │ gzip:     1.85 kB │ map:    11.83 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CMhzSdMk.js                                                                                                      5.46 kB │ gzip:     2.02 kB │ map:     8.34 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-7Ea_2ylV.js                                                                                                     5.83 kB │ gzip:     2.51 kB │ map:    22.27 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/framework~index~page~page~page~layout~page~page~page~page~page~page~page~page~page~page~pag~dm2p695e-CcOTYhCj.js      5.85 kB │ gzip:     2.42 kB │ map:    23.97 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/middleware-response-headers-DtYw2aOi.js                                                                               5.87 kB │ gzip:     2.33 kB │ map:    31.81 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DXFkgPBW.js                                                                                                      6.01 kB │ gzip:     2.31 kB │ map:    13.39 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-B5sTyOAH.js                                                                                                      6.41 kB │ gzip:     2.57 kB │ map:    12.02 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-Dg_-3cp7.js                                                                                                      6.43 kB │ gzip:     2.52 kB │ map:     9.73 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/acceptlane-D4PBpf3T.js                                                                                                6.48 kB │ gzip:     2.69 kB │ map:    27.88 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-B-8utt43.js                                                                                                      6.58 kB │ gzip:     2.74 kB │ map:    14.51 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BIcWJoGb.js                                                                                                      6.74 kB │ gzip:     2.41 kB │ map:    16.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-e2bCkOSD.js                                                                                                      6.78 kB │ gzip:     2.42 kB │ map:    12.53 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/file-based-metadata-B-nEwitz.js                                                                                       6.79 kB │ gzip:     2.53 kB │ map:    32.01 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-D1RV3AFC.js                                                                                                      6.82 kB │ gzip:     2.54 kB │ map:    14.80 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/rankings-BTz55shb.js                                                                                                  6.83 kB │ gzip:     3.23 kB │ map:    29.68 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/response-stage-policy-C_Jjk23j.js                                                                                     6.89 kB │ gzip:     2.40 kB │ map:    32.59 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/proposals-LrohSYzK.js                                                                                                 7.32 kB │ gzip:     3.13 kB │ map:    25.60 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-iLpgKXMN.js                                                                                                     7.61 kB │ gzip:     3.16 kB │ map:    30.95 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-rsc-response-stage-D28IyEVO.js                                                                                    7.69 kB │ gzip:     2.70 kB │ map:    23.12 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BNGLgf9G.js                                                                                                      7.96 kB │ gzip:     2.75 kB │ map:    17.89 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-miss-response-BKaicLZq.js                                                                                       8.01 kB │ gzip:     2.76 kB │ map:    41.39 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-tD3IJthR.js                                                                                                      8.09 kB │ gzip:     3.04 kB │ map:    12.16 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-page-cache-ByVpFQD9.js                                                                                            8.21 kB │ gzip:     2.87 kB │ map:    64.88 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-worker-stages-CsM0tXsR.js                                                                                         8.32 kB │ gzip:     3.36 kB │ map:    53.11 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/SponsorStrip-Bd22-PAb.js                                                                                              8.45 kB │ gzip:     3.15 kB │ map:     9.21 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/config-headers-DWO_6l3h.js                                                                                            8.58 kB │ gzip:     3.50 kB │ map:    88.68 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/authcore-C10jEn4-.js                                                                                                  8.76 kB │ gzip:     3.56 kB │ map:    33.54 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/elsewhere_cleared-_F9DOC0Y.js                                                                                         8.93 kB │ gzip:     3.73 kB │ map:     0.15 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-C2RPJw0C.js                                                                                                      9.24 kB │ gzip:     3.20 kB │ map:    14.10 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CMgrpDyl.js                                                                                                      9.31 kB │ gzip:     3.26 kB │ map:    14.27 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-page-cache-finalizer-iQ8SxY5N.js                                                                                  9.88 kB │ gzip:     3.43 kB │ map:    36.30 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DGtAfQuN.js                                                                                                     10.28 kB │ gzip:     3.33 kB │ map:    21.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/cacheability-request-DksU1Bjq.js                                                                                     10.89 kB │ gzip:     3.81 kB │ map:    44.03 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-route-handler-dispatch-BVR2xn7a.js                                                                               11.01 kB │ gzip:     4.14 kB │ map:    38.31 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-Cykam4Ld.js                                                                                                     11.02 kB │ gzip:     4.21 kB │ map:    25.24 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/mainindex-CQSq-xDk.js                                                                                                11.18 kB │ gzip:     4.53 kB │ map:    58.34 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/ledger-D_6BODtZ.js                                                                                                   11.30 kB │ gzip:     4.74 kB │ map:    23.90 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-wRtMB3xh.js                                                                                                    11.68 kB │ gzip:     5.13 kB │ map:    53.64 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/collab-BD9pNsHJ.js                                                                                                   11.73 kB │ gzip:     3.52 kB │ map:    21.43 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/headers-BCRdq0JS.js                                                                                                  11.78 kB │ gzip:     3.95 kB │ map:    61.85 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CmYWXxSw.js                                                                                                     12.43 kB │ gzip:     4.22 kB │ map:    27.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/metadata-route-response-BUppk0Kc.js                                                                                  12.66 kB │ gzip:     4.49 kB │ map:    46.50 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BRMYER_-.js                                                                                                     12.70 kB │ gzip:     4.39 kB │ map:    29.04 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/client-build-files-Cu3yFUan.js                                                                                       12.89 kB │ gzip:     5.25 kB │ map:    68.66 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-roles-DXZkjU7g.js                                                                                            13.98 kB │ gzip:     5.63 kB │ map:    39.19 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/submissions-Ca_O1Xkq.js                                                                                              14.67 kB │ gzip:     5.71 kB │ map:    50.75 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-C3NxJWFJ.js                                                                                                    15.67 kB │ gzip:     5.65 kB │ map:    43.87 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/physics-core-BAZddZer.js                                                                                             15.78 kB │ gzip:     6.25 kB │ map:    37.04 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/ledgercore-DlMYwhTk.js                                                                                               16.04 kB │ gzip:     5.84 kB │ map:    74.35 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-core-CbgNKdxq.js                                                                                             16.06 kB │ gzip:     6.45 kB │ map:    38.64 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/navigation-signal-Dzsb6ecY.js                                                                                        16.32 kB │ gzip:     5.77 kB │ map:    87.75 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/placeholders-CXmS7Sb5.js                                                                                             16.32 kB │ gzip:     2.77 kB │ map:     0.10 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-BxniVmV6.js                                                                                                    17.94 kB │ gzip:     6.76 kB │ map:    84.25 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/md-BWq1kcT-.js                                                                                                       17.99 kB │ gzip:     7.45 kB │ map:     7.55 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-CjstvFy5.js                                                                                                     18.18 kB │ gzip:     5.75 kB │ map:    45.15 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-DDhbEMeq.js                                                                                                     18.39 kB │ gzip:     7.25 kB │ map:    59.44 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/text-stream-D8ZZZERc.js                                                                                              19.61 kB │ gzip:     6.20 kB │ map:    77.12 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/app-route-handler-execution-DTBMDB6o.js                                                                              21.59 kB │ gzip:     7.25 kB │ map:    87.13 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-ByCxGZzx.js                                                                                                    22.70 kB │ gzip:     9.83 kB │ map:    52.11 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/deskd1-_t6C3G0q.js                                                                                                   24.88 kB │ gzip:     7.34 kB │ map:    70.64 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/fetch-cache-DQP9K9nW.js                                                                                              24.93 kB │ gzip:     8.70 kB │ map:   116.58 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/submitcore-CfuHI_bE.js                                                                                               25.64 kB │ gzip:     9.41 kB │ map:   112.37 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/db-CbMg5ZH4.js                                                                                                       27.60 kB │ gzip:    11.40 kB │ map:   116.80 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-Y9tQla3I.js                                                                                                     30.87 kB │ gzip:    10.42 kB │ map:    79.36 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/server-CLxmpfBx.js                                                                                                   32.26 kB │ gzip:    12.61 kB │ map:   117.97 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/route-CiK-QJvW.js                                                                                                    32.59 kB │ gzip:    12.05 kB │ map:   111.12 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-challenges-CyFuCPcF.js                                                                                       35.91 kB │ gzip:    12.76 kB │ map:    23.07 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/acceptshadow-BNAne-Ut.js                                                                                             40.42 kB │ gzip:    11.40 kB │ map:   148.77 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/page-BKkC78QL.js                                                                                                     41.67 kB │ gzip:    13.74 kB │ map:   120.72 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/settled_ids-Dls1zqbg.js                                                                                              47.04 kB │ gzip:    14.62 kB │ map:     0.10 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/join-Dh2dH3Od.js                                                                                                     53.54 kB │ gzip:    20.57 kB │ map:    59.67 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/framework~index~page~page~page~page~page~page~page~page~page~page~page~page~page~page~page~~bcqbmaqj-De2kc805.js     56.53 kB │ gzip:    17.22 kB │ map:    16.71 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/event-pqjdUYaV.js                                                                                                    56.81 kB │ gzip:    18.44 kB │ map:     3.75 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/elsewhere_reports_lost-DPuzQNf3.js                                                                                   61.77 kB │ gzip:    17.74 kB │ map:     0.17 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/share-C1Z2IKfF.js                                                                                                    80.40 kB │ gzip:    28.87 kB │ map:     8.62 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/points-B1ypPTag.js                                                                                                  107.14 kB │ gzip:    28.81 kB │ map:    11.13 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/submitenv-DvioCJrB.js                                                                                               115.96 kB │ gzip:    32.59 kB │ map:   396.85 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/compensation-CSqwKTto.js                                                                                            117.01 kB │ gzip:    11.08 kB │ map:     2.37 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/biology-DdPwi_g3.js                                                                                                 178.14 kB │ gzip:    65.73 kB │ map:    12.06 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/catalog-CfOGcDHl.js                                                                                                 184.59 kB │ gzip:    39.39 kB │ map:    65.95 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/physics-DK7pRYZk.js                                                                                                 242.82 kB │ gzip:    81.47 kB │ map:     8.90 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/katex-DqzQOzxn.js                                                                                                   263.38 kB │ gzip:    77.50 kB │ map:   983.90 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/countryenv-BD0RUtXY.js                                                                                              384.79 kB │ gzip:   171.39 kB │ map:   441.09 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/worker-entry-Wwsw7LcO.js                                                                                            429.65 kB │ gzip:    87.29 kB │ map: 1,095.33 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/UseCases-BFdx8u_5.js                                                                                                913.75 kB │ gzip:   202.97 kB │ map:    23.10 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/auditors-CIeUTv11.js                                                                                              1,027.06 kB │ gzip:   317.86 kB │ map:    10.63 kB
+.cloudflare/output/v0/workers/default/bundle/_next/static/outcome-BgLZOdvU.js                                                                                               1,656.78 kB │ gzip:   487.19 kB │ map:    13.80 kB
+
+✓ built in 4.55s
+[4/5] build client environment...
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 213 modules transformed.
+rendering chunks...
+computing gzip size...
+.cloudflare/output/v0/workers/default/assets/.vite/vinext-client-reference-sources.json                       1.23 kB │ gzip:  0.42 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/jetbrains-mono-latin-ext-hu.C2AqcwF5.woff2    1.57 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/jetbrains-mono-cyrillic-ext.BDfYyz3N.woff2    2.02 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/inter-latin-ext-hu.9T7OZmr1.woff2             2.02 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/newsreader-latin-ext-hu.BYJKo6Xv.woff2        2.17 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size3-Regular.gV2CO0n9.woff2            3.62 kB
+.cloudflare/output/v0/workers/default/assets/vinext-client-entry-manifest.json                                3.77 kB │ gzip:  0.67 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size3-Regular.CTq5MqoE.woff             4.42 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size4-Regular.Dl5lxZxV.woff2            4.92 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size2-Regular.Dy4dx90m.woff2            5.20 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size1-Regular.mCD8mA8B.woff2            5.46 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size4-Regular.BF-4gkZK.woff             5.98 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size2-Regular.oD1tc_U0.woff             6.18 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size1-Regular.C195tn64.woff             6.49 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Caligraphic-Regular.Di6jR-x-.woff2      6.90 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Caligraphic-Bold.Dq_IR9rO.woff2         6.91 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/jetbrains-mono-vietnamese.DKSNrh_I.woff2      7.46 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size3-Regular.DgpXs0kz.ttf              7.58 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Caligraphic-Regular.CTRA-rTL.woff       7.65 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Caligraphic-Bold.BEiXGLvX.woff          7.71 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/jetbrains-mono-greek.Bmts2-vi.woff2           9.08 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Script-Regular.D3wIWfF6.woff2           9.64 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/inter-vietnamese.YEzCLjIM.woff2              10.28 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Regular.DDBCnlJ7.woff2       10.34 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size4-Regular.DWFBv043.ttf             10.36 kB
+.cloudflare/output/v0/workers/default/assets/.vite/manifest.json                                             10.36 kB │ gzip:  1.37 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Script-Regular.D5yQViql.woff           10.58 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/inter-greek-ext.Ai74Rjx-.woff2               11.27 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Fraktur-Regular.CTYiF6lA.woff2         11.31 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Fraktur-Bold.CL6g_b3V.woff2            11.34 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size2-Regular.B7gKUWhC.ttf             11.50 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/newsreader-vietnamese.CjmLAiqB.woff2         11.85 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Italic.C3H0VqGB.woff2        12.02 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/jetbrains-mono-cyrillic.DDOGhiFY.woff2       12.06 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Bold.D1sUS0GD.woff2          12.21 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Size1-Regular.Dbsnue_I.ttf             12.22 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Regular.CS6fqUqJ.woff        12.31 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Caligraphic-Regular.wX97UBjC.ttf       12.34 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Caligraphic-Bold.ATXxdsX0.ttf          12.36 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Fraktur-Regular.Dxdc4cR9.woff          13.20 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Fraktur-Bold.BsDP51OF.woff             13.29 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Typewriter-Regular.CO6r4hn1.woff2      13.56 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Italic.DN2j7dab.woff         14.11 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Bold.DbIhKOiC.woff           14.40 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/jetbrains-mono-latin-ext.Dey_PoKW.woff2      15.20 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Typewriter-Regular.C0xS9mPB.woff       16.02 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Math-BoldItalic.CZnvNsCZ.woff2         16.40 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Math-Italic.t53AETM-.woff2             16.44 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Script-Regular.C5JkGWo-.ttf            16.64 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-BoldItalic.DxDJ3AOS.woff2         16.78 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Italic.NWA7e6Wa.woff2             16.98 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Math-BoldItalic.iY-2wyZ7.woff          18.66 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/inter-cyrillic.C5ekK6td.woff2                18.74 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Math-Italic.DA0__PXp.woff              18.74 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/inter-greek.BQL42Lnq.woff2                   19.04 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-BoldItalic.SpSLRI95.woff          19.41 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Regular.BNo7hRIc.ttf         19.43 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Fraktur-Regular.CB_wures.ttf           19.57 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Fraktur-Bold.BdnERNNW.ttf              19.58 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Italic.BMLOBm91.woff              19.67 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Italic.YYjJ1zSn.ttf          22.36 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_SansSerif-Bold.CFMepnvq.ttf            24.50 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Bold.Cx986IdX.woff2               25.32 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/inter-cyrillic-ext.Cpd2YT5r.woff2            25.84 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Regular.B22Nviop.woff2            26.27 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Typewriter-Regular.D3Ib7_Hf.ttf        27.55 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_AMS-Regular.BQhdFMY1.woff2             28.07 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Bold.Jm3AIy58.woff                29.91 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Regular.Dr94JaBh.woff             30.77 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Math-BoldItalic.B3XSjfu4.ttf           31.19 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Math-Italic.flOr_0UB.ttf               31.30 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-BoldItalic.DzxPMmG6.ttf           32.96 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_AMS-Regular.DMm9YOAa.woff              33.51 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Italic.3WenGoN9.ttf               33.58 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/newsreader-latin-ext.ppjp2k5c.woff2          36.32 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/jetbrains-mono-latin.D000Msq0.woff2          40.48 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/inter-latin.8kRkwJBP.woff2                   48.43 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Bold.waoOVXN0.ttf                 51.33 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_Main-Regular.ypZvNtVU.ttf              53.58 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/newsreader-latin.T5L87s1n.woff2              58.15 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/KaTeX_AMS-Regular.DRggAlZN.ttf               63.63 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/media/inter-latin-ext.B_-bZUTo.woff2               85.27 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/css/D6Ys-e9F.css                                    2.09 kB │ gzip:  0.77 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/css/BchWyZ_m.css                                    2.93 kB │ gzip:  1.04 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/css/CnZFyJbZ.css                                  103.95 kB │ gzip: 19.68 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BUtzHfgH.js                                  0.14 kB │ gzip:  0.13 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/CO8MQ60I.js                                  0.15 kB │ gzip:  0.13 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/C_e231tF.js                                  0.26 kB │ gzip:  0.21 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/P-15qt7x.js                                  0.46 kB │ gzip:  0.32 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/CcyWYbDU.js                                  0.75 kB │ gzip:  0.45 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/jx_rkGEd.js                                  0.89 kB │ gzip:  0.53 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/__OCQuZB.js                                  1.49 kB │ gzip:  0.72 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BgFUHNOq.js                                  1.50 kB │ gzip:  0.68 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BPzVHebp.js                                  1.52 kB │ gzip:  0.81 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BTdwym_f.js                                  1.73 kB │ gzip:  0.91 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BpGl_lpd.js                                  1.80 kB │ gzip:  0.78 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BDHBeTdV.js                                  1.82 kB │ gzip:  1.02 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/D6AssJQu.js                                  2.22 kB │ gzip:  0.56 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/Bq_RDO1b.js                                  2.38 kB │ gzip:  1.16 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/Dcq3GYgs.js                                  2.64 kB │ gzip:  0.99 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/TYEDrFNG.js                                  3.79 kB │ gzip:  1.41 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/euy6DBBp.js                                  3.79 kB │ gzip:  1.71 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/DRUEtSaI.js                                  4.02 kB │ gzip:  1.48 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/4gQfY8BB.js                                  5.08 kB │ gzip:  2.24 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/jgbndbet.js                                  5.19 kB │ gzip:  2.30 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/DNlt-mkB.js                                  5.35 kB │ gzip:  2.09 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BtaIfnyH.js                                  7.33 kB │ gzip:  3.06 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BtH5rAtx.js                                  8.89 kB │ gzip:  3.16 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/BYYgfIDE.js                                 10.01 kB │ gzip:  0.95 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/DRCV0_oy.js                                 11.09 kB │ gzip:  4.29 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/DqJ8y_jl.js                                 13.71 kB │ gzip:  5.22 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/C7Y0AbY7.js                                109.28 kB │ gzip: 32.19 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/DkqeZylu.js                                146.43 kB │ gzip: 44.68 kB
+.cloudflare/output/v0/workers/default/assets/_next/static/chunks/B0PXqnjO.js                                219.27 kB │ gzip: 68.42 kB
+
+✓ built in 949ms
+[5/5] build ssr environment...
+vite v8.3.8 building ssr environment for production...
+transforming...
+✓ 195 modules transformed.
+rendering chunks...
+computing gzip size...
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/navigation-server-CylOBTMq.js            0.04 kB │ gzip:  0.06 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/app-nav-failure-handler-BW2-CIfV.js      0.13 kB │ gzip:  0.13 kB │ map:   2.76 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/Link-ENOxEccw.js                         0.19 kB │ gzip:  0.18 kB │ map:   0.77 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/site-CRdVV4E1.js                         0.20 kB │ gzip:  0.17 kB │ map:   4.05 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/static.edge-CQperz17.js                  0.26 kB │ gzip:  0.20 kB │ map:   0.69 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/PrintButton--PXZDVSR.js                  0.26 kB │ gzip:  0.23 kB │ map:   0.52 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/hybrid-client-route-owner-D2TL_8nm.js    0.33 kB │ gzip:  0.24 kB │ map:  29.78 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/jsx-runtime-LKYXHABd.js                  0.48 kB │ gzip:  0.34 kB │ map:   2.15 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/layout-segment-context-Cnn2sII4.js       0.58 kB │ gzip:  0.39 kB │ map:   3.40 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/rolldown-runtime-XKyaHtl9.js             0.72 kB │ gzip:  0.42 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/streamed-icons-Bjxs8xAA.js               0.78 kB │ gzip:  0.50 kB │ map:   2.78 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/AutoRefresh-DVhSMa92.js                  0.97 kB │ gzip:  0.59 kB │ map:   2.39 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/client-page-root-DvlP80XI.js             1.02 kB │ gzip:  0.60 kB │ map:   7.50 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/navigation-C2F0EW_y.js                   1.11 kB │ gzip:  0.56 kB │ map:  25.27 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/app-router-scroll-state-Chjrq4uf.js      1.13 kB │ gzip:  0.60 kB │ map:   5.90 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/navigation-errors-CtjzsIPH.js            1.22 kB │ gzip:  0.69 kB │ map:   8.00 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/NavController-ChSZz4oP.js                1.48 kB │ gzip:  0.69 kB │ map:   4.42 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/OwnerDecide-p9TRr15x.js                  1.54 kB │ gzip:  0.76 kB │ map:   3.77 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/CopyPrompt-DwLtB0Ct.js                   1.57 kB │ gzip:  0.84 kB │ map:   4.31 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/navigation-context-state-B806QbwH.js     1.64 kB │ gzip:  0.68 kB │ map:   8.11 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/ProfileTime-Bor1FKZR.js                  1.76 kB │ gzip:  0.94 kB │ map:  16.70 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/ReductionList-zLjU_C-C.js                1.87 kB │ gzip:  0.82 kB │ map:   4.90 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/Footprint-CKuDO9aX.js                    1.87 kB │ gzip:  1.06 kB │ map:   5.41 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/BiologyTeam-3DoWe-o-.js                  2.44 kB │ gzip:  1.20 kB │ map:   6.94 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/app-router-scroll-BDL9QzrO.js            2.55 kB │ gzip:  1.16 kB │ map:  10.74 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/TokenCompare-BqUmy04m.js                 2.69 kB │ gzip:  1.03 kB │ map:   6.15 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/PhysicsList-ECkHtML-.js                  3.85 kB │ gzip:  1.45 kB │ map:   9.89 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/EventBanner-Bg5oJy_Q.js                  3.85 kB │ gzip:  1.76 kB │ map:   4.93 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/react-dom-BRJCdz-1.js                    3.94 kB │ gzip:  1.45 kB │ map:  13.95 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/BiologyList-1Yoh-k-X.js                  4.07 kB │ gzip:  1.52 kB │ map:  10.84 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/VerifyBox-BbtcmgfW.js                    5.14 kB │ gzip:  2.28 kB │ map:  22.60 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/ContributorsTable-D0kYk89V.js            5.26 kB │ gzip:  2.35 kB │ map:  16.40 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/SubmitForm-Cgf2Mr26.js                   5.40 kB │ gzip:  2.12 kB │ map:  11.35 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/error-boundary-CsQQiQSb.js               6.33 kB │ gzip:  2.03 kB │ map:  24.56 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/MapCanvas-BZdZsJNm.js                    7.39 kB │ gzip:  3.10 kB │ map:  22.91 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/react-CQmtu_zT.js                        7.64 kB │ gzip:  2.95 kB │ map:  30.46 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/Search-DtfleYOG.js                       8.95 kB │ gzip:  3.21 kB │ map:  22.29 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/link-8Ex7DKUr.js                        10.08 kB │ gzip:  4.23 kB │ map:  99.01 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/app-elements-D2L2lwbE.js                11.12 kB │ gzip:  3.46 kB │ map:  48.35 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/_next/static/app-router-navigation-DRrL3t8-.js       52.29 kB │ gzip: 15.04 kB │ map: 267.78 kB
+.cloudflare/output/v0/workers/default/bundle/ssr/index.js                                            304.71 kB │ gzip: 96.40 kB │ map: 900.98 kB
+
+✓ built in 791ms
+
+  Route (app)
+  ┌ ◐ /                             (60s)
+  ├ ◐ /a/:handle                    (300s)
+  ├ ? /about                      
+  ├ ƒ /account                    
+  ├ λ /api/auth/:provider/callback
+  ├ λ /api/auth/:provider/start   
+  ├ λ /api/auth/logout            
+  ├ λ /api/auth/unlink            
+  ├ λ /api/biology                
+  ├ λ /api/biology/roles          
+  ├ λ /api/certificate            
+  ├ λ /api/compensation           
+  ├ λ /api/contributors           
+  ├ λ /api/country                
+  ├ λ /api/desk/beat              
+  ├ λ /api/desk/board             
+  ├ λ /api/desk/bundle            
+  ├ λ /api/desk/next              
+  ├ λ /api/desk/note              
+  ├ λ /api/desk/release           
+  ├ λ /api/desk/review            
+  ├ λ /api/desk/taken             
+  ├ λ /api/desk/telemetry         
+  ├ λ /api/github-sponsors        
+  ├ λ /api/kofi                   
+  ├ λ /api/ledger                 
+  ├ λ /api/ledger-status          
+  ├ λ /api/map                    
+  ├ λ /api/mcp                    
+  ├ λ /api/pending                
+  ├ λ /api/physics                
+  ├ λ /api/problems               
+  ├ λ /api/problems/:id           
+  ├ λ /api/proposals              
+  ├ λ /api/proposals/decide       
+  ├ λ /api/proposals/owner        
+  ├ λ /api/queue                  
+  ├ λ /api/receipts               
+  ├ λ /api/research/returns       
+  ├ λ /api/solved                 
+  ├ λ /api/solved-elsewhere       
+  ├ λ /api/stats                  
+  ├ λ /api/submissions/:id        
+  ├ λ /api/submit                 
+  ├ λ /api/tokens                 
+  ├ λ /api/verdict                
+  ├ λ /api/verdict/batch          
+  ├ λ /api/verify                 
+  ├ ◐ /biology                      (300s)
+  ├ λ /biology.txt                
+  ├ ? /biology/challenges         
+  ├ ◐ /biology/challenges/:id       (300s)
+  ├ ◐ /biology/p/:id                (300s)
+  ├ λ /biology/p/:id/agent.txt    
+  ├ ? /biology/verify             
+  ├ ◐ /board                        (120s)
+  ├ ƒ /c/:id/:handle              
+  ├ ◐ /calendar                     (600s)
+  ├ ◐ /contributors                 (300s)
+  ├ ◐ /contributors/hardest         (300s)
+  ├ ? /faq                        
+  ├ ◐ /feed                         (60s)
+  ├ ◐ /graveyard                    (300s)
+  ├ ? /impact                     
+  ├ ? /join                       
+  ├ λ /join.txt                   
+  ├ ◐ /labs                         (300s)
+  ├ ? /letters                    
+  ├ ƒ /letters/:slug              
+  ├ ◐ /live                         (30s)
+  ├ ◐ /live/countries               (600s)
+  ├ ◐ /live/labs                    (300s)
+  ├ ◐ /live/tokens                  (300s)
+  ├ ƒ /login                      
+  ├ ? /map                        
+  ├ λ /math.txt                   
+  ├ λ /mcp                        
+  ├ ? /news                       
+  ├ ƒ /news/:slug                 
+  ├ ƒ /owner/proposals            
+  ├ ◐ /p/:id                        (180s)
+  ├ λ /p/:id/agent.txt            
+  ├ ? /papers                     
+  ├ ƒ /papers/:slug               
+  ├ ? /papers/how                 
+  ├ ? /papers/wanted              
+  ├ ? /physics                    
+  ├ λ /physics.txt                
+  ├ ƒ /physics/p/:id              
+  ├ λ /physics/p/:id/agent.txt    
+  ├ ? /physics/verify             
+  ├ ◐ /prizes                       (300s)
+  ├ ◐ /programs                     (300s)
+  ├ ◐ /programs/:source             (300s)
+  ├ ? /propose                    
+  ├ ƒ /proposed                   
+  ├ ƒ /proposed/:ref              
+  ├ λ /r/:seq                     
+  ├ ◐ /research                     (300s)
+  ├ ◐ /review                       (300s)
+  ├ λ /sitemap.xml                
+  ├ λ /sitemaps/:file             
+  ├ ◐ /solved                       (60s)
+  ├ ◐ /solved/:kind                 (60s)
+  ├ ? /sponsors                   
+  ├ ◐ /status                       (300s)
+  ├ ? /submit                     
+  ├ ƒ /submit/:ref                
+  ├ ? /support                    
+  ├ ƒ /track                      
+  └ ? /verify                     
+
+  λ API  ƒ Dynamic  ◐ ISR  ? Unknown
+
+  ? Some routes could not be classified. vinext currently uses static analysis
+    and cannot detect dynamic API usage (headers(), cookies(), etc.) at build time.
+    Automatic classification will be improved in a future release.
+
+  Build complete.
+
+
+---STDERR---
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - `__dirname` (vite.config.ts:12:28). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+[plugin rsc:virtual:vite-rsc/assets-manifest] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:virtual:vite-rsc/assets-manifest) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin vinext:action-owner-manifest] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (vinext:action-owner-manifest) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin rsc:virtual:vite-rsc/assets-manifest] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:virtual:vite-rsc/assets-manifest) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mapp/layout.tsx is dynamically imported by \0virtual:vinext-rsc-entry but also statically imported by \0virtual:vinext-rsc-entry, dynamic import will not move module into another chunk.
+
+[plugin rsc:inject-async-local-storage] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:inject-async-local-storage) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin rsc:inject-async-local-storage] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:inject-async-local-storage) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin rsc:virtual:vite-rsc/assets-manifest] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:virtual:vite-rsc/assets-manifest) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin vinext:action-owner-manifest] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (vinext:action-owner-manifest) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin rsc:virtual:vite-rsc/assets-manifest] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:virtual:vite-rsc/assets-manifest) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin rsc:virtual:vite-rsc/assets-manifest] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:virtual:vite-rsc/assets-manifest) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 3.3s of this 4.5s build (72%).
+12 callbacks are listed without a time. Their calls overlapped, so the time inside one call includes work from other calls. To find their cost, profile the build with `node --cpu-prof`:
+  - plugin rsc:virtual-client-package resolveId (4240 calls)
+  - plugin alias resolveId (3715 calls)
+  - plugin vinext:og-inline-fetch-assets resolveId (3393 calls)
+  … and 9 more
+See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.
+
+`output.codeSplitting.groups[0].name` is a function. Set `output.codeSplitting.groups[0].debugName` so the bundler timing report can identify this group.
+`output.codeSplitting.groups[1].name` is a function. Set `output.codeSplitting.groups[1].debugName` so the bundler timing report can identify this group.
+`output.codeSplitting.groups[2].name` is a function. Set `output.codeSplitting.groups[2].debugName` so the bundler timing report can identify this group.
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mnode_modules/vinext/dist/shims/slot.js is dynamically imported by \0virtual:vite-rsc/client-references but also statically imported by node_modules/vinext/dist/server/app-route-tree.js, node_modules/vinext/dist/server/app-ssr-entry.js, node_modules/vinext/dist/shims/client-page-root.js, dynamic import will not move module into another chunk.
+
+[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mnode_modules/vinext/dist/shims/default-global-error.js is dynamically imported by \0virtual:vite-rsc/client-references but also statically imported by node_modules/vinext/dist/server/app-ssr-entry.js, node_modules/vinext/dist/shims/error-boundary.js, dynamic import will not move module into another chunk.
+
+[plugin rsc:inject-async-local-storage] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:inject-async-local-storage) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin rsc:inject-async-local-storage] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:inject-async-local-storage) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+
+[plugin rsc:virtual:vite-rsc/assets-manifest] [33m[SOURCEMAP_BROKEN] [0mSourcemap is likely to be incorrect: a plugin (rsc:virtual:vite-rsc/assets-manifest) was used to transform files, but didn't generate a sourcemap for the transformation. Consult the plugin documentation for help: https://rolldown.rs/guide/troubleshooting#warning-sourcemap-is-likely-to-be-incorrect
+

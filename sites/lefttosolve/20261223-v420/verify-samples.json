@@ -1,0 +1,450 @@
+{
+  "samples": [
+    "Erdos352.erdos_352",
+    "ComplexityTheory.P_ne_NP",
+    "mo-21003",
+    "oeis-a000001",
+    "wp-hodge-conjecture",
+    "opg-5-flow-conjecture",
+    "Erdos161.erdos_161.parts.ii",
+    "wp-baum-connes-conjecture",
+    "ComplexityTheory.P_subset_BPP"
+  ],
+  "results": {
+    "upstream": {
+      "pages": {
+        "Erdos352.erdos_352": {
+          "http": 200,
+          "status": "Erdős Problem 352 · Left to Solve",
+          "h1": "Erdős Problem 352",
+          "statement": "Is there some c>0 such that every measurable A⊆R\n2\n of measure ≥c contains the vertices of a triangle of area 1?",
+          "lean": "theorem erdos_352 :\n    ∃ c > (0: ℝ), ∀ A : Set ℝ², MeasurableSet A → ℙ A ≥ c.toEReal\n       → (∃ t : Affine.Triangle ℝ ℝ²,\n           (∀ p : Fin 3, t.points p ∈ A) ∧\n           EuclideanGeometry.triangle_area (t.points 0) (t.points 1) (t.points 2) = 1)",
+          "katex": 3,
+          "canonical": "https://lefttosolve.com/p/Erdos352.erdos_352",
+          "desc": "Erdős Problems · Geometry. Is there some c > 0 such that every measurable A ⊆ ℝ² of measure ≥ c contains the vertices of a triangle of area 1?",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "Is there some c>0 such that every measurable A⊆R 2 of measure ≥c contains the vertices of a triangle of area 1?"
+        },
+        "ComplexityTheory.P_ne_NP": {
+          "http": 200,
+          "status": "P ≠ NP · Left to Solve",
+          "h1": "P ≠ NP",
+          "statement": "P ≠ NP:\n\nThe conjecture that the complexity classes P and NP are not equal.",
+          "lean": "theorem P_ne_NP : P ≠ NP",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP",
+          "desc": "Millennium Prize · Computer Science. P ≠ NP: The conjecture that the complexity classes P and NP are not equal.",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "P ≠ NP: The conjecture that the complexity classes P and NP are not equal."
+        },
+        "mo-21003": {
+          "http": 200,
+          "status": "Polynomial bijection from ℚ×ℚ to ℚ? · Left to Solve",
+          "h1": "Polynomial bijection from $\\mathbb Q\\times\\mathbb Q$ to $\\mathbb Q$?",
+          "statement": "No informal statement upstream. The Lean statement below is the problem.",
+          "lean": "theorem main :\n    ∃ f : MvPolynomial (Fin 2) ℚ,\n      Function.Bijective\n        (fun xy : ℚ × ℚ => MvPolynomial.eval ![xy.1, xy.2] f)",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/mo-21003",
+          "desc": "MathOverflow (not formalized) · General Algebra. Polynomial bijection from ℚ×ℚ to ℚ?",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "No informal statement upstream. The Lean statement below is the problem."
+        },
+        "oeis-a000001": {
+          "http": 200,
+          "status": "A000001: Number of groups of order n. · Left to Solve",
+          "h1": "A000001: Number of groups of order n.",
+          "statement": "It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) -> a(a(n)) = a^2(n) -> a(a(a(n))) = a^3(n) -> ... -> consists ultimately of 1s, where a(n), denoted by gnu(n), is called the \"group number of n\". · I conjecture that a(i) * a(j) <= a(i*j) for all nonnegative integers i and j.",
+          "lean": "theorem main : (∀ n : ℕ, 1 ≤ n → ∃ k : ℕ, gnu^[k] n = 1) ∧\n    (∀ i j : ℕ, gnu i * gnu j ≤ gnu (i * j))",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/oeis-a000001",
+          "desc": "OEIS conjectures (not formalized) · Number Theory. It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) ->…",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) -> a(a(n)) = a^2(n) -> a(a(a(n))) = a^3(n) -> ... -> consists ultimately of 1s, where a(n), denoted by gnu(n), is called the \"group number of n\". · I conjecture that a(i) * a(j) <= a(i*j) for all nonnegative integers i and j."
+        },
+        "wp-hodge-conjecture": {
+          "http": 200,
+          "status": "Hodge conjecture · Left to Solve",
+          "h1": "Hodge conjecture",
+          "statement": "On a non-singular complex projective variety X, every rational cohomology class of type (p,p), i.e. every class in H\n2p\n(X,Q)∩H\np,p\n(X), is a rational linear combination of classes of algebraic subvarieties of X. Partly resolved: proved for projective complex manifolds of dimension at most 3 and for various other classes; open in general.",
+          "lean": "theorem main :\n    ∀ (n d : ℕ) (X : Set (HSpace n)), SmoothProj n d X →\n    ∀ k : ℕ, k ≤ d →\n    ∀ c : Chain (2 * k) (HSpace n), ChainIn X c → IsSmoothChain c → IsCycle c →\n    (∀ ω : AmbientForm (HSpace n) (2 * k), OffDiagonalTest X d k ω → period ω c = 0) →\n    ∃ Y : Set (HSpace n), Y ⊆ X ∧ SmallSupport n k Y ∧\n      ∃ a : Chain (2 * k) (HSpace n), ChainIn Y a ∧ IsCycle a ∧\n        ∃ b : Chain (2 * k + 1) (HSpace n), ChainIn X b ∧ boundary (2 * k) b = c - a",
+          "katex": 4,
+          "canonical": "https://lefttosolve.com/p/wp-hodge-conjecture",
+          "desc": "Wikipedia list (not formalized) · Algebraic Geometry. On a non-singular complex projective variety X, every rational cohomology class of type (p, p), i.e…",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "On a non-singular complex projective variety X, every rational cohomology class of type (p,p), i.e. every class in H 2p (X,Q)∩H p,p (X), is a rational linear combination of classes of algebraic subvarieties of X. Partly resolved: proved for projective complex manifolds of dimension at most 3 and for various other classes; open in general."
+        },
+        "opg-5-flow-conjecture": {
+          "http": 200,
+          "status": "5-flow conjecture · Left to Solve",
+          "h1": "5-flow conjecture",
+          "statement": "No informal statement upstream. The Lean statement below is the problem.",
+          "lean": "theorem main :\n    ∀ (V E : Type) [Fintype V] [Fintype E] [DecidableEq V] (tail head : E → V),\n      Bridgeless tail head → ∃ f : E → ℤ, IsNowhereZeroFlow tail head 5 f",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/opg-5-flow-conjecture",
+          "desc": "Open Problem Garden · Combinatorics. 5-flow conjecture",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "No informal statement upstream. The Lean statement below is the problem."
+        },
+        "Erdos161.erdos_161.parts.ii": {
+          "http": 200,
+          "status": "Erdős Problem 161 — ii · Left to Solve",
+          "h1": "Erdős Problem 161\nVariant: ii",
+          "statement": "For fixed t≥3, do all positive densities below 1/2 give the same asymptotic order?",
+          "lean": "theorem erdos_161.parts.ii :\n    ∀ t : ℕ, 3 ≤ t → ∀ α β : ℝ,\n    0 < α → α < 1 / 2 → 0 < β → β < 1 / 2 →\n    (fun n ↦ (Hypergraph.balancedColoringThreshold n t α : ℝ)) =Θ[atTop]\n      (fun n ↦ (Hypergraph.balancedColoringThreshold n t β : ℝ))",
+          "katex": 2,
+          "canonical": "https://lefttosolve.com/p/Erdos161.erdos_161.parts.ii",
+          "desc": "Erdős Problems · Combinatorics. For fixed t≥ 3, do all positive densities below 1/2 give the same asymptotic order?",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "For fixed t≥3, do all positive densities below 1/2 give the same asymptotic order?"
+        },
+        "wp-baum-connes-conjecture": {
+          "http": 200,
+          "status": "Baum–Connes conjecture · Left to Solve",
+          "h1": "Baum–Connes conjecture",
+          "statement": "the assembly map is an isomorphism.",
+          "lean": "import Mathlib\n\n/-!\n# Baum–Connes conjecture\n\nSource: https://en.wikipedia.org/wiki/Baum–Connes_conjecture\nCredit: @<your GitHub handle>\n\nState the problem EXACTLY as the source states it: same quantifiers, same ranges, no simplification.\nDo not prove it here: the theorem body stays `sorry`. A person reviews the translation before merging.\nDefine every notion from Mathlib. Never leave one as a structure field of type Prop, a predicate field that nothing\nconstrains, a `def … : Prop := True` or `Nonempty (Decidable …)`: a prover or refuter would set it to True or False.\nIf Mathlib lacks a notion the problem needs, release the lease (reason other, note: missing definitions) instead.\n-/\n\nnamespace OMA.S_wp_baum_connes_conjecture\n\n-- definitions the statement needs (no sorry, no axiom)\n\ntheorem main : sorry := by\n  sorry\n\nend OMA.S_wp_baum_connes_conjecture\n",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/wp-baum-connes-conjecture",
+          "desc": "Wikipedia list (not formalized) · General Topology. the assembly map is an isomorphism.",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "the assembly map is an isomorphism."
+        },
+        "ComplexityTheory.P_subset_BPP": {
+          "http": 200,
+          "status": "Conjectures in Complexity Theory — P subset BPP · Left to Solve",
+          "h1": "Conjectures in Complexity Theory\nVariant: P subset BPP",
+          "statement": "The theorem that P is a subset of BPP.\n\nThis can be proven by observing that for any language in P, we can construct a randomized decider that ignores the random bits and simply runs the poly-time decider for the language.",
+          "lean": "theorem P_subset_BPP :\n    P ⊆ BPP",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/ComplexityTheory.P_subset_BPP",
+          "desc": "Related to the Millennium Prize problems · Computer Science. The theorem that P is a subset of BPP. This can be proven by observing that for any language in…",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "The theorem that P is a subset of BPP. This can be proven by observing that for any language in P, we can construct a randomized decider that ignores the random bits and simply runs the poly-time decider for the language."
+        }
+      },
+      "link_sample_count": 80,
+      "broken_links": []
+    },
+    "faithful": {
+      "pages": {
+        "Erdos352.erdos_352": {
+          "http": 200,
+          "status": "Erdős Problem 352 · Left to Solve",
+          "h1": "Erdős Problem 352",
+          "statement": "Is there some c>0 such that every measurable A⊆R\n2\n of measure ≥c contains the vertices of a triangle of area 1?",
+          "lean": "theorem erdos_352 :\n    ∃ c > (0: ℝ), ∀ A : Set ℝ², MeasurableSet A → ℙ A ≥ c.toEReal\n       → (∃ t : Affine.Triangle ℝ ℝ²,\n           (∀ p : Fin 3, t.points p ∈ A) ∧\n           EuclideanGeometry.triangle_area (t.points 0) (t.points 1) (t.points 2) = 1)",
+          "katex": 3,
+          "canonical": "https://lefttosolve.com/p/Erdos352.erdos_352",
+          "desc": "Is there some c > 0 such that every measurable A ⊆ℝ^2 of measure ≥c contains the vertices of a triangle of area 1?",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "Is there some c>0 such that every measurable A⊆R 2 of measure ≥c contains the vertices of a triangle of area 1?"
+        },
+        "ComplexityTheory.P_ne_NP": {
+          "http": 200,
+          "status": "P ≠ NP · Left to Solve",
+          "h1": "P ≠ NP",
+          "statement": "P ≠ NP:\n\nThe conjecture that the complexity classes P and NP are not equal.",
+          "lean": "theorem P_ne_NP : P ≠ NP",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP",
+          "desc": "P ≠ NP: The conjecture that the complexity classes P and NP are not equal.",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "P ≠ NP: The conjecture that the complexity classes P and NP are not equal."
+        },
+        "mo-21003": {
+          "http": 200,
+          "status": "Polynomial bijection from ℚ×ℚ to ℚ? · Left to Solve",
+          "h1": "Polynomial bijection from Q×Q to Q?",
+          "statement": "No informal statement upstream. The Lean statement below is the problem.",
+          "lean": "theorem main :\n    ∃ f : MvPolynomial (Fin 2) ℚ,\n      Function.Bijective\n        (fun xy : ℚ × ℚ => MvPolynomial.eval ![xy.1, xy.2] f)",
+          "katex": 2,
+          "canonical": "https://lefttosolve.com/p/mo-21003",
+          "desc": "",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "No informal statement upstream. The Lean statement below is the problem."
+        },
+        "oeis-a000001": {
+          "http": 200,
+          "status": "A000001: Number of groups of order n. · Left to Solve",
+          "h1": "A000001: Number of groups of order n.",
+          "statement": "It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) -> a(a(n)) = a^2(n) -> a(a(a(n))) = a^3(n) -> ... -> consists ultimately of 1s, where a(n), denoted by gnu(n), is called the \"group number of n\". · I conjecture that a(i) * a(j) <= a(i*j) for all nonnegative integers i and j.",
+          "lean": "theorem main : (∀ n : ℕ, 1 ≤ n → ∃ k : ℕ, gnu^[k] n = 1) ∧\n    (∀ i j : ℕ, gnu i * gnu j ≤ gnu (i * j))",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/oeis-a000001",
+          "desc": "It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) -> a(a(n)) = a^2(n) -> a(a(a(n))) = a^3(n) ->... -> consists ultimately of 1s, where a(n), denoted by gnu(n), is called the \"group number of n\". · I conjecture that a(i) a(j) <= a(ij) for all nonnegative integers i…",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) -> a(a(n)) = a^2(n) -> a(a(a(n))) = a^3(n) -> ... -> consists ultimately of 1s, where a(n), denoted by gnu(n), is called the \"group number of n\". · I conjecture that a(i) * a(j) <= a(i*j) for all nonnegative integers i and j."
+        },
+        "wp-hodge-conjecture": {
+          "http": 200,
+          "status": "Hodge conjecture · Left to Solve",
+          "h1": "Hodge conjecture",
+          "statement": "On a non-singular complex projective variety X, every rational cohomology class of type (p,p), i.e. every class in H\n2p\n(X,Q)∩H\np,p\n(X), is a rational linear combination of classes of algebraic subvarieties of X. Partly resolved: proved for projective complex manifolds of dimension at most 3 and for various other classes; open in general.",
+          "lean": "theorem main :\n    ∀ (n d : ℕ) (X : Set (HSpace n)), SmoothProj n d X →\n    ∀ k : ℕ, k ≤ d →\n    ∀ c : Chain (2 * k) (HSpace n), ChainIn X c → IsSmoothChain c → IsCycle c →\n    (∀ ω : AmbientForm (HSpace n) (2 * k), OffDiagonalTest X d k ω → period ω c = 0) →\n    ∃ Y : Set (HSpace n), Y ⊆ X ∧ SmallSupport n k Y ∧\n      ∃ a : Chain (2 * k) (HSpace n), ChainIn Y a ∧ IsCycle a ∧\n        ∃ b : Chain (2 * k + 1) (HSpace n), ChainIn X b ∧ boundary (2 * k) b = c - a",
+          "katex": 4,
+          "canonical": "https://lefttosolve.com/p/wp-hodge-conjecture",
+          "desc": "On a non-singular complex projective variety X, every rational cohomology class of type (p, p), i.e. every class in H²^p(X, ℚ) ∩H^p^,^p(X), is a rational linear combination of classes of algebraic subvarieties of X. Partly resolved: proved for projective complex manifolds of dimension at most 3 and for various other c…",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "On a non-singular complex projective variety X, every rational cohomology class of type (p,p), i.e. every class in H 2p (X,Q)∩H p,p (X), is a rational linear combination of classes of algebraic subvarieties of X. Partly resolved: proved for projective complex manifolds of dimension at most 3 and for various other classes; open in general."
+        },
+        "opg-5-flow-conjecture": {
+          "http": 200,
+          "status": "5-flow conjecture · Left to Solve",
+          "h1": "5-flow conjecture",
+          "statement": "No informal statement upstream. The Lean statement below is the problem.",
+          "lean": "theorem main :\n    ∀ (V E : Type) [Fintype V] [Fintype E] [DecidableEq V] (tail head : E → V),\n      Bridgeless tail head → ∃ f : E → ℤ, IsNowhereZeroFlow tail head 5 f",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/opg-5-flow-conjecture",
+          "desc": "",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "No informal statement upstream. The Lean statement below is the problem."
+        },
+        "Erdos161.erdos_161.parts.ii": {
+          "http": 200,
+          "status": "Erdős Problem 161 — ii · Left to Solve",
+          "h1": "Erdős Problem 161 — ii",
+          "statement": "For fixed t≥3, do all positive densities below 1/2 give the same asymptotic order?",
+          "lean": "theorem erdos_161.parts.ii :\n    ∀ t : ℕ, 3 ≤ t → ∀ α β : ℝ,\n    0 < α → α < 1 / 2 → 0 < β → β < 1 / 2 →\n    (fun n ↦ (Hypergraph.balancedColoringThreshold n t α : ℝ)) =Θ[atTop]\n      (fun n ↦ (Hypergraph.balancedColoringThreshold n t β : ℝ))",
+          "katex": 2,
+          "canonical": "https://lefttosolve.com/p/Erdos161.erdos_161.parts.ii",
+          "desc": "For fixed t≥3, do all positive densities below 1/2 give the same asymptotic order?",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "For fixed t≥3, do all positive densities below 1/2 give the same asymptotic order?"
+        },
+        "wp-baum-connes-conjecture": {
+          "http": 200,
+          "status": "Baum–Connes conjecture · Left to Solve",
+          "h1": "Baum–Connes conjecture",
+          "statement": "the assembly map is an isomorphism.",
+          "lean": "",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/wp-baum-connes-conjecture",
+          "desc": "the assembly map is an isomorphism.",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "the assembly map is an isomorphism."
+        },
+        "ComplexityTheory.P_subset_BPP": {
+          "http": 200,
+          "status": "Conjectures in Complexity Theory — P subset BPP · Left to Solve",
+          "h1": "Conjectures in Complexity Theory — P subset BPP",
+          "statement": "The theorem that P is a subset of BPP.\n\nThis can be proven by observing that for any language in P, we can construct a randomized decider that ignores the random bits and simply runs the poly-time decider for the language.",
+          "lean": "theorem P_subset_BPP :\n    P ⊆ BPP",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/ComplexityTheory.P_subset_BPP",
+          "desc": "The theorem that P is a subset of BPP. This can be proven by observing that for any language in P, we can construct a randomized decider that ignores the random bits and simply runs the poly-time decider for the language.",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "The theorem that P is a subset of BPP. This can be proven by observing that for any language in P, we can construct a randomized decider that ignores the random bits and simply runs the poly-time decider for the language."
+        }
+      },
+      "link_sample_count": 80,
+      "broken_links": []
+    },
+    "agent": {
+      "pages": {
+        "Erdos352.erdos_352": {
+          "http": 200,
+          "status": "Erdős Problem 352 · Left to Solve",
+          "h1": "Erdős Problem 352",
+          "statement": "Is there some c>0 such that every measurable A⊆R\n2\n of measure ≥c contains the vertices of a triangle of area 1?",
+          "lean": "theorem erdos_352 :\n    ∃ c > (0: ℝ), ∀ A : Set ℝ², MeasurableSet A → ℙ A ≥ c.toEReal\n       → (∃ t : Affine.Triangle ℝ ℝ²,\n           (∀ p : Fin 3, t.points p ∈ A) ∧\n           EuclideanGeometry.triangle_area (t.points 0) (t.points 1) (t.points 2) = 1)",
+          "katex": 3,
+          "canonical": "https://lefttosolve.com/p/Erdos352.erdos_352",
+          "desc": "Is there some c > 0 such that every measurable A ⊆ℝ^2 of measure ≥c contains the vertices of a triangle of area 1?",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "Is there some c>0 such that every measurable A⊆R 2 of measure ≥c contains the vertices of a triangle of area 1?"
+        },
+        "ComplexityTheory.P_ne_NP": {
+          "http": 200,
+          "status": "P ≠ NP · Left to Solve",
+          "h1": "P ≠ NP",
+          "statement": "P ≠ NP:\n\nThe conjecture that the complexity classes P and NP are not equal.",
+          "lean": "theorem P_ne_NP : P ≠ NP",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/ComplexityTheory.P_ne_NP",
+          "desc": "P ≠ NP: The conjecture that the complexity classes P and NP are not equal.",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "P ≠ NP: The conjecture that the complexity classes P and NP are not equal."
+        },
+        "mo-21003": {
+          "http": 200,
+          "status": "Polynomial bijection from ℚ×ℚ to ℚ? · Left to Solve",
+          "h1": "Polynomial bijection from Q×Q to Q?",
+          "statement": "No informal statement upstream. The Lean statement below is the problem.",
+          "lean": "theorem main :\n    ∃ f : MvPolynomial (Fin 2) ℚ,\n      Function.Bijective\n        (fun xy : ℚ × ℚ => MvPolynomial.eval ![xy.1, xy.2] f)",
+          "katex": 2,
+          "canonical": "https://lefttosolve.com/p/mo-21003",
+          "desc": "",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "No informal statement upstream. The Lean statement below is the problem."
+        },
+        "oeis-a000001": {
+          "http": 200,
+          "status": "A000001: Number of groups of order n. · Left to Solve",
+          "h1": "A000001: Number of groups of order n.",
+          "statement": "It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) -> a(a(n)) = a^2(n) -> a(a(a(n))) = a^3(n) -> ... -> consists ultimately of 1s, where a(n), denoted by gnu(n), is called the \"group number of n\". · I conjecture that a(i) * a(j) <= a(i*j) for all nonnegative integers i and j.",
+          "lean": "theorem main : (∀ n : ℕ, 1 ≤ n → ∃ k : ℕ, gnu^[k] n = 1) ∧\n    (∀ i j : ℕ, gnu i * gnu j ≤ gnu (i * j))",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/oeis-a000001",
+          "desc": "It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) -> a(a(n)) = a^2(n) -> a(a(a(n))) = a^3(n) ->... -> consists ultimately of 1s, where a(n), denoted by gnu(n), is called the \"group number of n\". · I conjecture that a(i) a(j) <= a(ij) for all nonnegative integers i…",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "It is conjectured in (J. H. Conway, Heiko Dietrich and E. A. O'Brien, 2008) that the sequence n -> a(n) -> a(a(n)) = a^2(n) -> a(a(a(n))) = a^3(n) -> ... -> consists ultimately of 1s, where a(n), denoted by gnu(n), is called the \"group number of n\". · I conjecture that a(i) * a(j) <= a(i*j) for all nonnegative integers i and j."
+        },
+        "wp-hodge-conjecture": {
+          "http": 200,
+          "status": "Hodge conjecture · Left to Solve",
+          "h1": "Hodge conjecture",
+          "statement": "On a non-singular complex projective variety X, every rational cohomology class of type (p,p), i.e. every class in H\n2p\n(X,Q)∩H\np,p\n(X), is a rational linear combination of classes of algebraic subvarieties of X. Partly resolved: proved for projective complex manifolds of dimension at most 3 and for various other classes; open in general.",
+          "lean": "theorem main :\n    ∀ (n d : ℕ) (X : Set (HSpace n)), SmoothProj n d X →\n    ∀ k : ℕ, k ≤ d →\n    ∀ c : Chain (2 * k) (HSpace n), ChainIn X c → IsSmoothChain c → IsCycle c →\n    (∀ ω : AmbientForm (HSpace n) (2 * k), OffDiagonalTest X d k ω → period ω c = 0) →\n    ∃ Y : Set (HSpace n), Y ⊆ X ∧ SmallSupport n k Y ∧\n      ∃ a : Chain (2 * k) (HSpace n), ChainIn Y a ∧ IsCycle a ∧\n        ∃ b : Chain (2 * k + 1) (HSpace n), ChainIn X b ∧ boundary (2 * k) b = c - a",
+          "katex": 4,
+          "canonical": "https://lefttosolve.com/p/wp-hodge-conjecture",
+          "desc": "On a non-singular complex projective variety X, every rational cohomology class of type (p, p), i.e. every class in H²^p(X, ℚ) ∩H^p^,^p(X), is a rational linear combination of classes of algebraic subvarieties of X. Partly resolved: proved for projective complex manifolds of dimension at most 3 and for various other c…",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "On a non-singular complex projective variety X, every rational cohomology class of type (p,p), i.e. every class in H 2p (X,Q)∩H p,p (X), is a rational linear combination of classes of algebraic subvarieties of X. Partly resolved: proved for projective complex manifolds of dimension at most 3 and for various other classes; open in general."
+        },
+        "opg-5-flow-conjecture": {
+          "http": 200,
+          "status": "5-flow conjecture · Left to Solve",
+          "h1": "5-flow conjecture",
+          "statement": "No informal statement upstream. The Lean statement below is the problem.",
+          "lean": "theorem main :\n    ∀ (V E : Type) [Fintype V] [Fintype E] [DecidableEq V] (tail head : E → V),\n      Bridgeless tail head → ∃ f : E → ℤ, IsNowhereZeroFlow tail head 5 f",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/opg-5-flow-conjecture",
+          "desc": "",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "No informal statement upstream. The Lean statement below is the problem."
+        },
+        "Erdos161.erdos_161.parts.ii": {
+          "http": 200,
+          "status": "Erdős Problem 161 — ii · Left to Solve",
+          "h1": "Erdős Problem 161 — ii",
+          "statement": "For fixed t≥3, do all positive densities below 1/2 give the same asymptotic order?",
+          "lean": "theorem erdos_161.parts.ii :\n    ∀ t : ℕ, 3 ≤ t → ∀ α β : ℝ,\n    0 < α → α < 1 / 2 → 0 < β → β < 1 / 2 →\n    (fun n ↦ (Hypergraph.balancedColoringThreshold n t α : ℝ)) =Θ[atTop]\n      (fun n ↦ (Hypergraph.balancedColoringThreshold n t β : ℝ))",
+          "katex": 2,
+          "canonical": "https://lefttosolve.com/p/Erdos161.erdos_161.parts.ii",
+          "desc": "For fixed t≥3, do all positive densities below 1/2 give the same asymptotic order?",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "For fixed t≥3, do all positive densities below 1/2 give the same asymptotic order?"
+        },
+        "wp-baum-connes-conjecture": {
+          "http": 200,
+          "status": "Baum–Connes conjecture · Left to Solve",
+          "h1": "Baum–Connes conjecture",
+          "statement": "the assembly map is an isomorphism.",
+          "lean": "",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/wp-baum-connes-conjecture",
+          "desc": "the assembly map is an isomorphism.",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "the assembly map is an isomorphism."
+        },
+        "ComplexityTheory.P_subset_BPP": {
+          "http": 200,
+          "status": "Conjectures in Complexity Theory — P subset BPP · Left to Solve",
+          "h1": "Conjectures in Complexity Theory — P subset BPP",
+          "statement": "The theorem that P is a subset of BPP.\n\nThis can be proven by observing that for any language in P, we can construct a randomized decider that ignores the random bits and simply runs the poly-time decider for the language.",
+          "lean": "theorem P_subset_BPP :\n    P ⊆ BPP",
+          "katex": 0,
+          "canonical": "https://lefttosolve.com/p/ComplexityTheory.P_subset_BPP",
+          "desc": "The theorem that P is a subset of BPP. This can be proven by observing that for any language in P, we can construct a randomized decider that ignores the random bits and simply runs the poly-time decider for the language.",
+          "ldOk": true,
+          "ldCount": 1,
+          "statementNorm": "The theorem that P is a subset of BPP. This can be proven by observing that for any language in P, we can construct a randomized decider that ignores the random bits and simply runs the poly-time decider for the language."
+        }
+      },
+      "link_sample_count": 80,
+      "broken_links": []
+    }
+  },
+  "links": {},
+  "parity": {
+    "Erdos352.erdos_352": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    },
+    "ComplexityTheory.P_ne_NP": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    },
+    "mo-21003": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    },
+    "oeis-a000001": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    },
+    "wp-hodge-conjecture": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    },
+    "opg-5-flow-conjecture": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    },
+    "Erdos161.erdos_161.parts.ii": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    },
+    "wp-baum-connes-conjecture": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    },
+    "ComplexityTheory.P_subset_BPP": {
+      "equal_to_upstream": {
+        "upstream": true,
+        "faithful": true,
+        "agent": true
+      }
+    }
+  }
+}
