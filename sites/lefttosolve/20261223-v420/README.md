@@ -27,7 +27,9 @@ migration authoring/verification, build/incremental/serving/search benchmarks,
 and lab report build/validation ran on this single host. Node v24.22.0, Python
 3.12.3, nginx 1.24, wrk, Playwright Chromium, axe-core 4.10.2, autocannon 8.0.0.
 The host was deleted after the campaign; see `teardown-receipt.json`.
-List price US$0.108/hour (hourly billing).
+List price US$0.108/hour; estimated campaign cost **US$0.35** for 3.252h
+(actual provider invoice may round). Deletion returned HTTP 404 and the
+instances list was empty (`[]`).
 
 ## Raw files
 
