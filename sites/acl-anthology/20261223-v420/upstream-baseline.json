@@ -1,0 +1,55 @@
+{
+  "upstream_commit": "52af33d12cd14ff3fb543df3fd6ff2b00953ffce",
+  "counts": {
+    "papers": 139893,
+    "people": 150065,
+    "volumes": 3573,
+    "venues": 551,
+    "events": 2334,
+    "sigs": 35,
+    "collections": 1780,
+    "html_routes": 300278,
+    "paper_html": 139893,
+    "person_html": 150065,
+    "person_alias_pages": 3773,
+    "volume_html": 3573,
+    "venue_html": 551,
+    "event_html": 2334,
+    "sig_html": 35
+  },
+  "timings": {
+    "uv_sync_s": 8.85,
+    "data_prep_s": 207,
+    "citation_exports_s": 194,
+    "hugo_s": 5278,
+    "sitemap_s": 8,
+    "complete_make_site_s": 5686,
+    "wall_hms": "1:34:46"
+  },
+  "memory": {
+    "peak_rss_kib": 7659828,
+    "peak_rss_gib": 7.3
+  },
+  "storage": {
+    "output_bytes": 12534772208,
+    "output_files": 311111,
+    "data_bytes": 1619032977,
+    "data_files": 1788,
+    "data_export_bytes": 848767150,
+    "data_export_files": 10724,
+    "venv_bytes": 209768592,
+    "upstream_data_bytes": 214408632,
+    "upstream_hugo_bytes": 5124725
+  },
+  "host": {
+    "id": 114581890,
+    "type": "g6-dedicated-4",
+    "vcpu": 4,
+    "ram_mib": 8192,
+    "disk_gb": 160,
+    "region": "ap-southeast",
+    "swap_gb": 24,
+    "os": "Ubuntu 24.04.5"
+  },
+  "note": "8GB instance + 24GB swap because Linode account plan limit blocked 16GB/32GB plans; upstream README documents 8GB builds via swapping; build took 1:34:46."
+}
