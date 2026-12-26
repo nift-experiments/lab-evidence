@@ -1,0 +1,27 @@
+/opt/campaign/website/scripts/calibration_alloc.c: In function ‘main’:
+/opt/campaign/website/scripts/calibration_alloc.c:24:5: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+   24 |     if(argc<3) return 125; const char *mode=argv[1]; int mib=atoi(argv[2]); int n=(argc>3?atoi(argv[3]):1);
+      |     ^~
+/opt/campaign/website/scripts/calibration_alloc.c:24:28: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   24 |     if(argc<3) return 125; const char *mode=argv[1]; int mib=atoi(argv[2]); int n=(argc>3?atoi(argv[3]):1);
+      |                            ^~~~~
+/opt/campaign/website/scripts/calibration_alloc.c:35:9: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   35 |         for(int i=0;i<n;i++) waitpid(kids[i],NULL,0); munmap(p,b);
+      |         ^~~
+/opt/campaign/website/scripts/calibration_alloc.c:35:55: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   35 |         for(int i=0;i<n;i++) waitpid(kids[i],NULL,0); munmap(p,b);
+      |                                                       ^~~~~~
+/opt/campaign/website/scripts/calibration_alloc.c:41:9: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+   41 |         for(int i=0;i<n;i++) pthread_join(th[i],NULL); free(th);
+      |         ^~~
+/opt/campaign/website/scripts/calibration_alloc.c:41:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+   41 |         for(int i=0;i<n;i++) pthread_join(th[i],NULL); free(th);
+      |                                                        ^~~~
+single_256 light peak MiB 256.7
+concurrent_4x128 light peak MiB 513.8
+sequential_4x128 light peak MiB 129.0
+shared_256_2readers light peak MiB 259.0
+shortchildren_4x64 light peak MiB 64.9
+fileio_256 light peak MiB 265.0
+threads_4x64 light peak MiB 257.2
+CALIBRATION_PASS True {'single_256': True, 'concurrent_4x128': True, 'sequential_4x128': True, 'shared_256_2readers': True, 'shortchildren_4x64': True, 'fileio_256': True, 'threads_4x64': True}
