@@ -1,0 +1,260 @@
+{
+  "kind": "official-same-node",
+  "scope": "v4.22.0 refresh: equivalence-preserving build-system comparison focused on no-op, incremental, shared/global invalidation, batch, targeted, full and large/tiny graphs; bounded official same-node collection.",
+  "graphs": [
+    {
+      "kind": "native",
+      "size": 100,
+      "profile": "light",
+      "jobs": 4,
+      "cases": [
+        {
+          "name": "full",
+          "samples": 3,
+          "warmups": 1
+        },
+        {
+          "name": "noop",
+          "samples": 20,
+          "warmups": 2
+        },
+        {
+          "name": "leaf",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "private",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "medium",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "global",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "generated",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "batch10",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "batch10pct",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "target",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "relink",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "clean-rebuild",
+          "samples": 3,
+          "warmups": 1
+        }
+      ]
+    },
+    {
+      "kind": "native",
+      "size": 1000,
+      "profile": "light",
+      "jobs": 4,
+      "cases": [
+        {
+          "name": "full",
+          "samples": 3,
+          "warmups": 1
+        },
+        {
+          "name": "noop",
+          "samples": 20,
+          "warmups": 2
+        },
+        {
+          "name": "leaf",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "global",
+          "samples": 3,
+          "warmups": 1
+        },
+        {
+          "name": "batch10",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "target",
+          "samples": 5,
+          "warmups": 1
+        }
+      ]
+    },
+    {
+      "kind": "native",
+      "size": 5000,
+      "profile": "light",
+      "jobs": 4,
+      "cases": [
+        {
+          "name": "noop",
+          "samples": 10,
+          "warmups": 1
+        },
+        {
+          "name": "leaf",
+          "samples": 3,
+          "warmups": 1
+        },
+        {
+          "name": "global",
+          "samples": 1,
+          "warmups": 0
+        }
+      ]
+    },
+    {
+      "kind": "native",
+      "size": 10000,
+      "profile": "light",
+      "jobs": 4,
+      "cases": [
+        {
+          "name": "noop",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "leaf",
+          "samples": 3,
+          "warmups": 1
+        },
+        {
+          "name": "full",
+          "samples": 1,
+          "warmups": 0
+        }
+      ]
+    },
+    {
+      "kind": "native",
+      "size": 100,
+      "profile": "light",
+      "jobs": 1,
+      "cases": [
+        {
+          "name": "noop",
+          "samples": 10,
+          "warmups": 1
+        },
+        {
+          "name": "leaf",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "full",
+          "samples": 3,
+          "warmups": 1
+        }
+      ]
+    },
+    {
+      "kind": "native",
+      "size": 100,
+      "profile": "heavy",
+      "jobs": 4,
+      "cases": [
+        {
+          "name": "noop",
+          "samples": 10,
+          "warmups": 1
+        },
+        {
+          "name": "leaf",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "full",
+          "samples": 3,
+          "warmups": 1
+        },
+        {
+          "name": "global",
+          "samples": 3,
+          "warmups": 1
+        }
+      ]
+    },
+    {
+      "kind": "tiny",
+      "size": 1000,
+      "profile": "light",
+      "jobs": 4,
+      "cases": [
+        {
+          "name": "noop",
+          "samples": 20,
+          "warmups": 2
+        },
+        {
+          "name": "leaf",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "full",
+          "samples": 3,
+          "warmups": 1
+        },
+        {
+          "name": "batch10",
+          "samples": 5,
+          "warmups": 1
+        }
+      ]
+    },
+    {
+      "kind": "tiny",
+      "size": 10000,
+      "profile": "light",
+      "jobs": 4,
+      "cases": [
+        {
+          "name": "noop",
+          "samples": 5,
+          "warmups": 1
+        },
+        {
+          "name": "leaf",
+          "samples": 3,
+          "warmups": 1
+        },
+        {
+          "name": "full",
+          "samples": 1,
+          "warmups": 0
+        }
+      ]
+    }
+  ]
+}
