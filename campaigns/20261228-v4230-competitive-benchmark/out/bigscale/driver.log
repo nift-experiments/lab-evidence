@@ -1,0 +1,73 @@
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 90717 files and directories currently installed.)
+Preparing to unpack .../curl_8.5.0-2ubuntu10.17_amd64.deb ...
+Unpacking curl (8.5.0-2ubuntu10.17) over (8.5.0-2ubuntu10.16) ...
+Preparing to unpack .../libcurl4t64_8.5.0-2ubuntu10.17_amd64.deb ...
+Unpacking libcurl4t64:amd64 (8.5.0-2ubuntu10.17) over (8.5.0-2ubuntu10.16) ...
+Preparing to unpack .../libcurl3t64-gnutls_8.5.0-2ubuntu10.17_amd64.deb ...
+Unpacking libcurl3t64-gnutls:amd64 (8.5.0-2ubuntu10.17) over (8.5.0-2ubuntu10.16) ...
+Setting up libcurl4t64:amd64 (8.5.0-2ubuntu10.17) ...
+Setting up libcurl3t64-gnutls:amd64 (8.5.0-2ubuntu10.17) ...
+Setting up curl (8.5.0-2ubuntu10.17) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.13) ...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ systemctl restart packagekit.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda        315G  3.0G  296G   2% /
+/dev/sdc        991G   28K  940G   1% /data
+Filesystem        Inodes  IUsed     IFree IUse% Mounted on
+/dev/sda        20775168 101756  20673412    1% /
+/dev/sdc       134217728     11 134217717    1% /data
+=== tracking scale 100000
+DONE tracking scale 100000
+=== tracking scale 500000
+DONE tracking scale 500000
+=== tracking scale 1000000
+DONE tracking scale 1000000
+=== tracking scale 5000000
+DONE tracking scale 5000000
+=== tracking scale 10000000
+DONE tracking scale 10000000
+TRACKING_COMPLETE
+GENERATING SOURCE nhm 10000000
+SOURCE_GENERATED nhm 10000000 {'profile': 'nhm', 'scale': 10000000, 'seconds': 1390.3, 'root': '/data/scale/src-nhm-10000000', 'tracked_bytes': 1047777795, 'context_bytes': 2450, 'generation_wall_s': 1390.3923340279998}
+SUBSET nhm 100000
+FULL nhm 100000 53402.983983 ms rss 123184
+V422-OPEN nhm 100000 0 286.845422
+NOOP nhm 100000 {'v422': 222.250147, 'v423': 147.882525}
+STATUS nhm 100000 {'v422': 191.780065, 'v423': 125.177612}
+TARGET nhm 100000 {'v422': 19.683069, 'v423': 31.515132}
+SINGLE-EDIT nhm 100000 v423 264.153775 25.06769 followup built 0
+SINGLE-EDIT nhm 100000 v422 271.700118 17.457459 followup built 0
+BATCH-ADD-REMOVE nhm 100000 v422 179.711478 48178.679183 2494.942563 531.174071
+BATCH-ADD-REMOVE nhm 100000 v423 168.782502 661.671114 1698.055077 628.586062
+SHARED-TEMPLATE nhm 100000 v422 10309.666425
+SHARED-TEMPLATE nhm 100000 v423 10374.290817
+COLD-NOOP nhm 100000 v422 1855.755269 45996
+COLD-NOOP nhm 100000 v423 1647.228942 22208
+SUBSET nhm 500000
+FULL nhm 500000 241734.438192 ms rss 576776
+V422-OPEN nhm 500000 0 1267.576699
+NOOP nhm 500000 {'v422': 1028.0445770000001, 'v423': 665.3932910000001}
+STATUS nhm 500000 {'v422': 984.502882, 'v423': 702.313871}
+TARGET nhm 500000 {'v422': 17.587431, 'v423': 89.767681}
+SINGLE-EDIT nhm 500000 v423 1593.652465 102.089106 followup built 0
+SINGLE-EDIT nhm 500000 v422 1592.9524 15.005109 followup built 0
+BATCH-ADD-REMOVE nhm 500000 v422 189.279701 252147.605 2965.425948 2845.916892
+BATCH-ADD-REMOVE nhm 500000 v423 205.426045 3117.695904 1822.068741 2867.559137
+SHARED-TEMPLATE nhm 500000 v422 55089.668661
+SHARED-TEMPLATE nhm 500000 v423 55524.023281
+COLD-NOOP nhm 500000 v422 6693.494222 193096
+COLD-NOOP nhm 500000 v423 5916.948242 68780
+SUBSET nhm 1000000
+Terminated
+EXIT 143

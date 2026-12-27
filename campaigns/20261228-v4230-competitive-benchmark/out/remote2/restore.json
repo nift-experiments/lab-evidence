@@ -1,0 +1,664 @@
+{
+  "dest_path_base": "/root/cross",
+  "modes": {
+    "modified": {
+      "preserved": {
+        "path": "/root/cross/restored-preserved-modified/src-modified",
+        "different_path_from_source": true,
+        "extract_ms": 3427.9966450000074,
+        "preexisting_output_digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "build": {
+          "wall_ms": 199.84994799999356,
+          "peak_rss_kib": 12076,
+          "exit_code": 0,
+          "built": 0,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "\u2713 10000 tracked files are up to date\ntime taken: 0.185848 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "post_build_digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "new_timestamps_identical_content": {
+        "build": {
+          "wall_ms": 1100.5350159999948,
+          "peak_rss_kib": 17964,
+          "exit_code": 0,
+          "built": 10000,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "7.html \u2192 1 file\n  \u21b3 dependency changed: content/p/9998.html \u2192 1 file\n  \u21b3 dependency changed: content/p/9999.html \u2192 1 file\n  \u21b3 dependency changed: templates/template.html \u2192 10000 files\naffected files: p/0, p/1, p/2, p/3, p/4  +9995 more\n\ud83d\udce6 10000 files rebuilt successfully\ntime taken: 1.090928 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "subsequent_noop": {
+        "wall_ms": 143.4319779999953,
+        "peak_rss_kib": 12072,
+        "exit_code": 0,
+        "built": 0,
+        "hybrid_stats": {
+          "hashes": 0,
+          "hash_bytes": 0,
+          "metadata_refreshes": 0,
+          "metadata_bytes": 0
+        },
+        "stdout_tail": "\u2713 10000 tracked files are up to date\ntime taken: 0.137425 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+      },
+      "content_change_after_transfer": {
+        "build": {
+          "wall_ms": 219.99593800001094,
+          "peak_rss_kib": 13608,
+          "exit_code": 0,
+          "built": 1,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "built p/7\n    \u21b3 dependency changed: content/p/7.html\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.214337 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+          "files": 10000,
+          "bytes": 1517803
+        },
+        "reference_digest": {
+          "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+          "files": 10000,
+          "bytes": 1517803
+        },
+        "matches_reference": true,
+        "changed_page_contains_marker": true
+      },
+      "deletion_no_stale": {
+        "rm_rc": 0,
+        "build": {
+          "wall_ms": 209.3764839999892,
+          "peak_rss_kib": 12076,
+          "exit_code": 0,
+          "built": 0,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "\u2713 9999 tracked files are up to date\ntime taken: 0.202479 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "old_output_exists": false,
+        "files_after": {
+          "sha256": "6282111531c3f05b9e474ae5651f0f33941ce4880b23ee4d04151c1ce208fc67",
+          "files": 9999,
+          "bytes": 1517634
+        }
+      },
+      "missing_metadata": {
+        "removed_cache_files": 10000,
+        "build": {
+          "wall_ms": 1553.000143999995,
+          "peak_rss_kib": 16428,
+          "exit_code": 0,
+          "built": 10000,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "rebuild causes:\n  \u21b3 page build metadata is missing \u2192 10000 files\naffected files: p/0, p/1, p/2, p/3, p/4  +9995 more\n\ud83d\udce6 10000 files rebuilt successfully\ntime taken: 1.546709 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "corrupt_metadata": {
+        "corrupted_cache_files": 10000,
+        "build": {
+          "wall_ms": 1685.3213520000027,
+          "peak_rss_kib": 17068,
+          "exit_code": 0,
+          "built": 10000,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "rebuild causes:\n  \u21b3 page build metadata is invalid or from an older metadata format \u2192 10000 files\naffected files: p/0, p/1, p/2, p/3, p/4  +9995 more\n\ud83d\udce6 10000 files rebuilt successfully\ntime taken: 1.678749 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      }
+    },
+    "hash": {
+      "preserved": {
+        "path": "/root/cross/restored-preserved-hash/src-hash",
+        "different_path_from_source": true,
+        "extract_ms": 2647.9751790000137,
+        "preexisting_output_digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "build": {
+          "wall_ms": 1379.8239060000128,
+          "peak_rss_kib": 13092,
+          "exit_code": 0,
+          "built": 0,
+          "hybrid_stats": {
+            "hashes": 10002,
+            "hash_bytes": 169113,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "\u2713 10000 tracked files are up to date\ntime taken: 1.349403 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=10002 bytes=169113 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "post_build_digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "new_timestamps_identical_content": {
+        "build": {
+          "wall_ms": 491.84827300001643,
+          "peak_rss_kib": 13096,
+          "exit_code": 0,
+          "built": 0,
+          "hybrid_stats": {
+            "hashes": 10002,
+            "hash_bytes": 169113,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "\u2713 10000 tracked files are up to date\ntime taken: 0.485407 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=10002 bytes=169113 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "subsequent_noop": {
+        "wall_ms": 452.9392800000096,
+        "peak_rss_kib": 13092,
+        "exit_code": 0,
+        "built": 0,
+        "hybrid_stats": {
+          "hashes": 10002,
+          "hash_bytes": 169113,
+          "metadata_refreshes": 0,
+          "metadata_bytes": 0
+        },
+        "stdout_tail": "\u2713 10000 tracked files are up to date\ntime taken: 0.447138 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=10002 bytes=169113 metadata-refreshes=0 metadata-bytes=0\n"
+      },
+      "content_change_after_transfer": {
+        "build": {
+          "wall_ms": 545.2963059999831,
+          "peak_rss_kib": 14632,
+          "exit_code": 0,
+          "built": 1,
+          "hybrid_stats": {
+            "hashes": 10002,
+            "hash_bytes": 169136,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "built p/7\n    \u21b3 dependency changed: content/p/7.html\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.539974 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=10002 bytes=169136 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+          "files": 10000,
+          "bytes": 1517803
+        },
+        "reference_digest": {
+          "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+          "files": 10000,
+          "bytes": 1517803
+        },
+        "matches_reference": true,
+        "changed_page_contains_marker": true
+      },
+      "deletion_no_stale": {
+        "rm_rc": 0,
+        "build": {
+          "wall_ms": 527.2425080000005,
+          "peak_rss_kib": 13092,
+          "exit_code": 0,
+          "built": 0,
+          "hybrid_stats": {
+            "hashes": 10001,
+            "hash_bytes": 169099,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "\u2713 9999 tracked files are up to date\ntime taken: 0.521692 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=10001 bytes=169099 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "old_output_exists": false,
+        "files_after": {
+          "sha256": "6282111531c3f05b9e474ae5651f0f33941ce4880b23ee4d04151c1ce208fc67",
+          "files": 9999,
+          "bytes": 1517634
+        }
+      },
+      "missing_metadata": {
+        "removed_cache_files": 10000,
+        "build": {
+          "wall_ms": 2210.1901430000053,
+          "peak_rss_kib": 16552,
+          "exit_code": 0,
+          "built": 10000,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "rebuild causes:\n  \u21b3 page build metadata is missing \u2192 10000 files\naffected files: p/0, p/1, p/2, p/3, p/4  +9995 more\n\ud83d\udce6 10000 files rebuilt successfully\ntime taken: 2.203924 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "corrupt_metadata": {
+        "corrupted_cache_files": 10000,
+        "build": {
+          "wall_ms": 2494.350639000004,
+          "peak_rss_kib": 17324,
+          "exit_code": 0,
+          "built": 10000,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "rebuild causes:\n  \u21b3 page build metadata is invalid or from an older metadata format \u2192 10000 files\naffected files: p/0, p/1, p/2, p/3, p/4  +9995 more\n\ud83d\udce6 10000 files rebuilt successfully\ntime taken: 2.488212 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      }
+    },
+    "hybrid": {
+      "preserved": {
+        "path": "/root/cross/restored-preserved-hybrid/src-hybrid",
+        "different_path_from_source": true,
+        "extract_ms": 2354.890699000009,
+        "preexisting_output_digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "build": {
+          "wall_ms": 561.8009599999993,
+          "peak_rss_kib": 17704,
+          "exit_code": 0,
+          "built": 0,
+          "hybrid_stats": {
+            "hashes": 30000,
+            "hash_bytes": 2398890,
+            "metadata_refreshes": 10000,
+            "metadata_bytes": 508890
+          },
+          "stdout_tail": "\u2713 10000 tracked files are up to date\ntime taken: 0.555801 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=30000 bytes=2398890 metadata-refreshes=10000 metadata-bytes=508890\n"
+        },
+        "post_build_digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "new_timestamps_identical_content": {
+        "build": {
+          "wall_ms": 401.63656300001094,
+          "peak_rss_kib": 19876,
+          "exit_code": 0,
+          "built": 0,
+          "hybrid_stats": {
+            "hashes": 20000,
+            "hash_bytes": 1918890,
+            "metadata_refreshes": 10000,
+            "metadata_bytes": 508890
+          },
+          "stdout_tail": "\u2713 10000 tracked files are up to date\ntime taken: 0.39474 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=20000 bytes=1918890 metadata-refreshes=10000 metadata-bytes=508890\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "subsequent_noop": {
+        "wall_ms": 226.06590199998777,
+        "peak_rss_kib": 16636,
+        "exit_code": 0,
+        "built": 0,
+        "hybrid_stats": {
+          "hashes": 0,
+          "hash_bytes": 0,
+          "metadata_refreshes": 0,
+          "metadata_bytes": 0
+        },
+        "stdout_tail": "\u2713 10000 tracked files are up to date\ntime taken: 0.220045 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+      },
+      "content_change_after_transfer": {
+        "build": {
+          "wall_ms": 500.7529750000117,
+          "peak_rss_kib": 18724,
+          "exit_code": 0,
+          "built": 1,
+          "hybrid_stats": {
+            "hashes": 30000,
+            "hash_bytes": 2398913,
+            "metadata_refreshes": 9999,
+            "metadata_bytes": 508842
+          },
+          "stdout_tail": "built p/7\n    \u21b3 dependency changed: content/p/7.html\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.494553 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=30000 bytes=2398913 metadata-refreshes=9999 metadata-bytes=508842\n"
+        },
+        "digest": {
+          "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+          "files": 10000,
+          "bytes": 1517803
+        },
+        "reference_digest": {
+          "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+          "files": 10000,
+          "bytes": 1517803
+        },
+        "matches_reference": true,
+        "changed_page_contains_marker": true
+      },
+      "deletion_no_stale": {
+        "rm_rc": 0,
+        "build": {
+          "wall_ms": 515.1592579999829,
+          "peak_rss_kib": 17576,
+          "exit_code": 0,
+          "built": 0,
+          "hybrid_stats": {
+            "hashes": 29997,
+            "hash_bytes": 2398653,
+            "metadata_refreshes": 9999,
+            "metadata_bytes": 508842
+          },
+          "stdout_tail": "\u2713 9999 tracked files are up to date\ntime taken: 0.50945 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=29997 bytes=2398653 metadata-refreshes=9999 metadata-bytes=508842\n"
+        },
+        "old_output_exists": false,
+        "files_after": {
+          "sha256": "6282111531c3f05b9e474ae5651f0f33941ce4880b23ee4d04151c1ce208fc67",
+          "files": 9999,
+          "bytes": 1517634
+        }
+      },
+      "missing_metadata": {
+        "removed_cache_files": 10000,
+        "build": {
+          "wall_ms": 2185.9722540000066,
+          "peak_rss_kib": 16548,
+          "exit_code": 0,
+          "built": 10000,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "rebuild causes:\n  \u21b3 page build metadata is missing \u2192 10000 files\naffected files: p/0, p/1, p/2, p/3, p/4  +9995 more\n\ud83d\udce6 10000 files rebuilt successfully\ntime taken: 2.180635 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      },
+      "corrupt_metadata": {
+        "corrupted_cache_files": 10000,
+        "build": {
+          "wall_ms": 2962.89186300001,
+          "peak_rss_kib": 17316,
+          "exit_code": 0,
+          "built": 10000,
+          "hybrid_stats": {
+            "hashes": 0,
+            "hash_bytes": 0,
+            "metadata_refreshes": 0,
+            "metadata_bytes": 0
+          },
+          "stdout_tail": "rebuild causes:\n  \u21b3 page build metadata is invalid or from an older metadata format \u2192 10000 files\naffected files: p/0, p/1, p/2, p/3, p/4  +9995 more\n\ud83d\udce6 10000 files rebuilt successfully\ntime taken: 2.956326 seconds\n",
+          "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+        },
+        "digest": {
+          "sha256": "a592db1da730837bb3caaa4ce868460db04e2a95cae71ef4437d3c8fdc6cfb9a",
+          "files": 10000,
+          "bytes": 1517780
+        },
+        "matches_expected": true
+      }
+    }
+  },
+  "compat_v421": {},
+  "incoming_tars": {
+    "cross-compat_v421_modified.tgz": {
+      "bytes": 165731,
+      "sha256": "25ef2b06a64827337e7afe020f62b7c1db4847b68889f61864fd1f41bf7f9c4f"
+    },
+    "cross-compat_v422_hybrid.tgz": {
+      "bytes": 254512,
+      "sha256": "87e70d6cf90fe25be08d44098f41514dd199c48d456dedf1411f4917aad1859f"
+    },
+    "cross-compat_v422_hybridexp.tgz": {
+      "bytes": 292434,
+      "sha256": "6fbf4d4d38aafc8870decde7532f9ba0e8a834dbafc1c99d73d3129cb6106942"
+    },
+    "cross-hash.tgz": {
+      "bytes": 1298600,
+      "sha256": "743013c135bd16b02fbf705b6c2ae15c0f95d33c7393c6c4440c42aac282c61f"
+    },
+    "cross-hybrid.tgz": {
+      "bytes": 1494287,
+      "sha256": "f98243ce1466f7e9621cf48021e7cf1850a01bfbfc35a70649ac51973147a6bc"
+    },
+    "cross-modified.tgz": {
+      "bytes": 837912,
+      "sha256": "0d23bf96f49bc208bc41ca8cbff3bf1cf7c7c085e3a91c7591b0b28672ebeb24"
+    }
+  },
+  "compat": {
+    "compat_v422_hybrid": {
+      "extract_ms": 470.5472979999854,
+      "source_mode": "hybrid",
+      "built_by": "v422",
+      "pages": 2000,
+      "pre_digest": {
+        "sha256": "9e351ca7f22a6725ff940f9a269f97a05b6f10185c32ed679507be0ea98cb09a",
+        "files": 2000,
+        "bytes": 301780
+      },
+      "v423_open": {
+        "wall_ms": 489.8981989999811,
+        "peak_rss_kib": 10772,
+        "exit_code": 0,
+        "built": 2000,
+        "hybrid_stats": {
+          "hashes": 0,
+          "hash_bytes": 0,
+          "metadata_refreshes": 0,
+          "metadata_bytes": 0
+        },
+        "stdout_tail": "p/998.html \u2192 1 file\n  \u21b3 dependency changed: content/p/999.html \u2192 1 file\n  \u21b3 dependency changed: data/site.json \u2192 2000 files\n  \u21b3 dependency changed: templates/template.html \u2192 2000 files\naffected files: p/0, p/1, p/2, p/3, p/4  +1995 more\n\ud83d\udce6 2000 files rebuilt successfully\ntime taken: 0.484122 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+      },
+      "post_digest": {
+        "sha256": "9e351ca7f22a6725ff940f9a269f97a05b6f10185c32ed679507be0ea98cb09a",
+        "files": 2000,
+        "bytes": 301780
+      },
+      "matches_expected": true,
+      "subsequent_v423_noop": {
+        "wall_ms": 88.20396799998775,
+        "peak_rss_kib": 9088,
+        "exit_code": 0,
+        "built": 0,
+        "hybrid_stats": {
+          "hashes": 0,
+          "hash_bytes": 0,
+          "metadata_refreshes": 0,
+          "metadata_bytes": 0
+        },
+        "stdout_tail": "\u2713 2000 tracked files are up to date\ntime taken: 0.080196 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+      }
+    },
+    "compat_v422_hybridexp": {
+      "extract_ms": 1225.0929589999942,
+      "source_mode": "hybrid-exp",
+      "built_by": "v422",
+      "pages": 2000,
+      "pre_digest": {
+        "sha256": "9e351ca7f22a6725ff940f9a269f97a05b6f10185c32ed679507be0ea98cb09a",
+        "files": 2000,
+        "bytes": 301780
+      },
+      "v423_open": {
+        "wall_ms": 250.37489700000037,
+        "peak_rss_kib": 10112,
+        "exit_code": 0,
+        "built": 0,
+        "hybrid_stats": {
+          "hashes": 6000,
+          "hash_bytes": 478890,
+          "metadata_refreshes": 2000,
+          "metadata_bytes": 100890
+        },
+        "stdout_tail": "\u2713 2000 tracked files are up to date\ntime taken: 0.240841 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=6000 bytes=478890 metadata-refreshes=2000 metadata-bytes=100890\n"
+      },
+      "post_digest": {
+        "sha256": "9e351ca7f22a6725ff940f9a269f97a05b6f10185c32ed679507be0ea98cb09a",
+        "files": 2000,
+        "bytes": 301780
+      },
+      "matches_expected": true,
+      "subsequent_v423_noop": {
+        "wall_ms": 126.62603800001193,
+        "peak_rss_kib": 10240,
+        "exit_code": 0,
+        "built": 0,
+        "hybrid_stats": {
+          "hashes": 0,
+          "hash_bytes": 0,
+          "metadata_refreshes": 0,
+          "metadata_bytes": 0
+        },
+        "stdout_tail": "\u2713 2000 tracked files are up to date\ntime taken: 0.115375 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+      }
+    },
+    "compat_v421_modified": {
+      "extract_ms": 520.2889070000083,
+      "source_mode": "modified",
+      "built_by": "v421",
+      "pages": 2000,
+      "pre_digest": {
+        "sha256": "9e351ca7f22a6725ff940f9a269f97a05b6f10185c32ed679507be0ea98cb09a",
+        "files": 2000,
+        "bytes": 301780
+      },
+      "v423_open": {
+        "wall_ms": 44.81158899997695,
+        "peak_rss_kib": 9216,
+        "exit_code": 0,
+        "built": 36,
+        "hybrid_stats": {
+          "hashes": 0,
+          "hash_bytes": 0,
+          "metadata_refreshes": 0,
+          "metadata_bytes": 0
+        },
+        "stdout_tail": "ed: content/p/8.html \u2192 1 file\n  \u21b3 dependency changed: content/p/9.html \u2192 1 file\n  \u21b3 dependency changed: data/site.json \u2192 36 files\n  \u21b3 dependency changed: templates/template.html \u2192 36 files\naffected files: p/0, p/1, p/2, p/4, p/5  +31 more\n\ud83d\udce6 36 files rebuilt successfully\ntime taken: 0.040085 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+      },
+      "post_digest": {
+        "sha256": "9e351ca7f22a6725ff940f9a269f97a05b6f10185c32ed679507be0ea98cb09a",
+        "files": 2000,
+        "bytes": 301780
+      },
+      "matches_expected": true,
+      "subsequent_v423_noop": {
+        "wall_ms": 29.12735999998972,
+        "peak_rss_kib": 9216,
+        "exit_code": 0,
+        "built": 0,
+        "hybrid_stats": {
+          "hashes": 0,
+          "hash_bytes": 0,
+          "metadata_refreshes": 0,
+          "metadata_bytes": 0
+        },
+        "stdout_tail": "\u2713 2000 tracked files are up to date\ntime taken: 0.024207 seconds\n",
+        "stderr_tail": "NIFT_HYBRID_STATS hashes=0 bytes=0 metadata-refreshes=0 metadata-bytes=0\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "note": "Local reference verification of content_change after transfer using the same transferred archive and official v4.23.0 binary; expected digest computed from source archive.",
+  "modes": {
+    "modified": {
+      "preserved_equal": true,
+      "new_timestamps_equal": true,
+      "missing_metadata_equal": true,
+      "corrupt_metadata_equal": true,
+      "content_change_digest": {
+        "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+        "files": 10000,
+        "bytes": 1517803
+      }
+    },
+    "hash": {
+      "preserved_equal": true,
+      "new_timestamps_equal": true,
+      "missing_metadata_equal": true,
+      "corrupt_metadata_equal": true,
+      "content_change_digest": {
+        "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+        "files": 10000,
+        "bytes": 1517803
+      }
+    },
+    "hybrid": {
+      "preserved_equal": true,
+      "new_timestamps_equal": true,
+      "missing_metadata_equal": true,
+      "corrupt_metadata_equal": true,
+      "content_change_digest": {
+        "sha256": "ecd9915eb8f943042897ef0f8e39c6f34daf6afb8009e54461abef61271a96a1",
+        "files": 10000,
+        "bytes": 1517803
+      }
+    }
+  },
+  "compat": {
+    "compat_v422_hybrid": {
+      "post_equal_expected": true,
+      "v423_open_built": 2000,
+      "subsequent_noop_built": 0
+    },
+    "compat_v422_hybridexp": {
+      "post_equal_expected": true,
+      "v423_open_built": 0,
+      "subsequent_noop_built": 0
+    },
+    "compat_v421_modified": {
+      "post_equal_expected": true,
+      "v423_open_built": 2000,
+      "subsequent_noop_built": 0
+    }
+  }
+}

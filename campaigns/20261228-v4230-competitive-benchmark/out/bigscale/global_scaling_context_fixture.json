@@ -1,0 +1,1002 @@
+{
+  "binaries": {
+    "v422": {
+      "path": "/root/v423big/nift-v422",
+      "sha256": "3e890ff16455873af590fdd774615d02642ab04fb7233887c93ab103f69d8f47"
+    },
+    "v423": {
+      "path": "/root/v423big/nift-v423",
+      "sha256": "0cc22a835dc22474f8b38bbfccf24e72a770856741715495fc9756d45088d2a9"
+    }
+  },
+  "environment": {
+    "NIFT_INFO_PACK_THRESHOLD": "20000",
+    "NIFT_VM": "0"
+  },
+  "fixtures": {
+    "nhm-100000": {
+      "profile": "nhm",
+      "pages": 100000,
+      "path": "/data/scale/nhm-100000",
+      "full_build": {
+        "wall_ms": 32710.281735,
+        "timeout": false,
+        "exit_code": 0,
+        "built": 100000,
+        "peak_rss_kib": 109972,
+        "cpu_ms": 45881.612,
+        "cgroup_exact_peak_bytes": 1154240512,
+        "sampled_peak_working_set_bytes": 586559488,
+        "sampled_max_current_bytes": 1129861120,
+        "peak_processes": 1,
+        "peak_threads": 7,
+        "memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "stdout_tail": "\ud83d\udce6 100000 files built successfully\ntime taken: 32.686205 seconds\n",
+        "stderr_tail": "",
+        "binary": "v423",
+        "args": [
+          "build",
+          "--all"
+        ]
+      },
+      "checks_after_full": [
+        {
+          "i": 0,
+          "exists": true,
+          "bytes": 311,
+          "name_present": true,
+          "title_present": true,
+          "content_present": true
+        },
+        {
+          "i": 50000,
+          "exists": true,
+          "bytes": 319,
+          "name_present": true,
+          "title_present": true,
+          "content_present": true
+        },
+        {
+          "i": 99999,
+          "exists": true,
+          "bytes": 319,
+          "name_present": true,
+          "title_present": true,
+          "content_present": true
+        }
+      ],
+      "sizes_after_full": {
+        ".nift/tracked.json": 10077795,
+        ".nift/public/tracked-cache.bin": 7790456,
+        ".nift/public/tracking-index.bin": 12600,
+        ".nift/public/tracked-overlay.bin": 0,
+        ".nift/public/page-cache.bin": 13478248,
+        ".nift/public/page-cache-delta.bin": 0,
+        ".nift/public/authoritative-fast.bin": 136,
+        ".nift/public/sidecar-cache.bin": 53,
+        "_nift_total_bytes": 31359816,
+        "_nift_file_count": 11
+      },
+      "v422_open_on_v423_state": {
+        "wall_ms": 1097.440414,
+        "timeout": false,
+        "exit_code": 0,
+        "built": 0,
+        "peak_rss_kib": 41496,
+        "cpu_ms": 665.242,
+        "cgroup_exact_peak_bytes": 29655040,
+        "sampled_peak_working_set_bytes": 28266496,
+        "sampled_max_current_bytes": 28266496,
+        "peak_processes": 1,
+        "peak_threads": 7,
+        "memory_events": {
+          "low": 0,
+          "high": 0,
+          "max": 0,
+          "oom": 0,
+          "oom_kill": 0,
+          "oom_group_kill": 0
+        },
+        "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 1.078555 seconds\n",
+        "stderr_tail": "",
+        "binary": "v422",
+        "args": [
+          "build"
+        ]
+      },
+      "noop": {
+        "v422": {
+          "samples": [
+            {
+              "wall_ms": 221.176052,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 39968,
+              "cpu_ms": 652.745,
+              "cgroup_exact_peak_bytes": 29904896,
+              "sampled_peak_working_set_bytes": 27594752,
+              "sampled_max_current_bytes": 27594752,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.195357 seconds\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "build"
+              ]
+            },
+            {
+              "wall_ms": 211.609879,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 39932,
+              "cpu_ms": 566.784,
+              "cgroup_exact_peak_bytes": 29904896,
+              "sampled_peak_working_set_bytes": 27553792,
+              "sampled_max_current_bytes": 27553792,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.189112 seconds\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "build"
+              ]
+            },
+            {
+              "wall_ms": 181.113386,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 39948,
+              "cpu_ms": 480.677,
+              "cgroup_exact_peak_bytes": 29614080,
+              "sampled_peak_working_set_bytes": 29614080,
+              "sampled_max_current_bytes": 29614080,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.164115 seconds\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "build"
+              ]
+            },
+            {
+              "wall_ms": 160.94774,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 40100,
+              "cpu_ms": 461.813,
+              "cgroup_exact_peak_bytes": 29904896,
+              "sampled_peak_working_set_bytes": 27578368,
+              "sampled_max_current_bytes": 27578368,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.144717 seconds\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "build"
+              ]
+            }
+          ],
+          "median_ms": 196.36163249999998,
+          "min_ms": 160.94774,
+          "max_ms": 221.176052
+        },
+        "v423": {
+          "samples": [
+            {
+              "wall_ms": 112.835703,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 17868,
+              "cpu_ms": 450.385,
+              "cgroup_exact_peak_bytes": 5263360,
+              "sampled_peak_working_set_bytes": 5058560,
+              "sampled_max_current_bytes": 5058560,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.100999 seconds\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "build"
+              ]
+            },
+            {
+              "wall_ms": 97.148212,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 17868,
+              "cpu_ms": 404.048,
+              "cgroup_exact_peak_bytes": 5271552,
+              "sampled_peak_working_set_bytes": 4988928,
+              "sampled_max_current_bytes": 4988928,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.085496 seconds\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "build"
+              ]
+            },
+            {
+              "wall_ms": 95.979927,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 17960,
+              "cpu_ms": 397.299,
+              "cgroup_exact_peak_bytes": 5271552,
+              "sampled_peak_working_set_bytes": 4997120,
+              "sampled_max_current_bytes": 4997120,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.08264 seconds\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "build"
+              ]
+            },
+            {
+              "wall_ms": 108.031502,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 17960,
+              "cpu_ms": 380.439,
+              "cgroup_exact_peak_bytes": 5271552,
+              "sampled_peak_working_set_bytes": 4878336,
+              "sampled_max_current_bytes": 4878336,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.09404 seconds\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "build"
+              ]
+            }
+          ],
+          "median_ms": 102.589857,
+          "min_ms": 95.979927,
+          "max_ms": 112.835703
+        }
+      },
+      "sizes_after_noop": {
+        ".nift/tracked.json": 10077795,
+        ".nift/public/tracked-cache.bin": 7790456,
+        ".nift/public/tracking-index.bin": 12600,
+        ".nift/public/tracked-overlay.bin": 0,
+        ".nift/public/page-cache.bin": 13478248,
+        ".nift/public/page-cache-delta.bin": 0,
+        ".nift/public/authoritative-fast.bin": 136,
+        ".nift/public/sidecar-cache.bin": 53,
+        "_nift_total_bytes": 31359928,
+        "_nift_file_count": 12
+      },
+      "status": {
+        "v422": {
+          "samples": [
+            {
+              "wall_ms": 141.475748,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 44600,
+              "cpu_ms": 516.293,
+              "cgroup_exact_peak_bytes": 29904896,
+              "sampled_peak_working_set_bytes": 27623424,
+              "sampled_max_current_bytes": 27623424,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "Nift status\n\u2713 all 100000 tracked files are up to date\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "status"
+              ]
+            },
+            {
+              "wall_ms": 133.587672,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 44460,
+              "cpu_ms": 492.852,
+              "cgroup_exact_peak_bytes": 29913088,
+              "sampled_peak_working_set_bytes": 27570176,
+              "sampled_max_current_bytes": 27570176,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "Nift status\n\u2713 all 100000 tracked files are up to date\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "status"
+              ]
+            },
+            {
+              "wall_ms": 138.012105,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 44472,
+              "cpu_ms": 481.474,
+              "cgroup_exact_peak_bytes": 29913088,
+              "sampled_peak_working_set_bytes": 27619328,
+              "sampled_max_current_bytes": 27619328,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "Nift status\n\u2713 all 100000 tracked files are up to date\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "status"
+              ]
+            }
+          ],
+          "median_ms": 138.012105,
+          "min_ms": 133.587672,
+          "max_ms": 141.475748
+        },
+        "v423": {
+          "samples": [
+            {
+              "wall_ms": 80.855418,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 17728,
+              "cpu_ms": 374.009,
+              "cgroup_exact_peak_bytes": 5271552,
+              "sampled_peak_working_set_bytes": 4874240,
+              "sampled_max_current_bytes": 4874240,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "Nift status\n\u2713 all 100000 tracked files are up to date\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "status"
+              ]
+            },
+            {
+              "wall_ms": 82.017562,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 17988,
+              "cpu_ms": 369.214,
+              "cgroup_exact_peak_bytes": 5271552,
+              "sampled_peak_working_set_bytes": 4988928,
+              "sampled_max_current_bytes": 4988928,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "Nift status\n\u2713 all 100000 tracked files are up to date\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "status"
+              ]
+            },
+            {
+              "wall_ms": 78.789264,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 0,
+              "peak_rss_kib": 17760,
+              "cpu_ms": 359.259,
+              "cgroup_exact_peak_bytes": 5283840,
+              "sampled_peak_working_set_bytes": 4788224,
+              "sampled_max_current_bytes": 4788224,
+              "peak_processes": 1,
+              "peak_threads": 7,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "Nift status\n\u2713 all 100000 tracked files are up to date\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "status"
+              ]
+            }
+          ],
+          "median_ms": 80.855418,
+          "min_ms": 78.789264,
+          "max_ms": 82.017562
+        }
+      },
+      "targeted_clean": {
+        "v422": {
+          "samples": [
+            {
+              "wall_ms": 15.60899,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 1,
+              "peak_rss_kib": 8448,
+              "cpu_ms": 5.14,
+              "cgroup_exact_peak_bytes": 962560,
+              "sampled_peak_working_set_bytes": null,
+              "sampled_max_current_bytes": null,
+              "peak_processes": null,
+              "peak_threads": null,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.006406 seconds\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "build",
+                "specimens/1"
+              ]
+            },
+            {
+              "wall_ms": 20.471753,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 1,
+              "peak_rss_kib": 8320,
+              "cpu_ms": 5.569,
+              "cgroup_exact_peak_bytes": 819200,
+              "sampled_peak_working_set_bytes": null,
+              "sampled_max_current_bytes": null,
+              "peak_processes": null,
+              "peak_threads": null,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.007719 seconds\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "build",
+                "specimens/1"
+              ]
+            },
+            {
+              "wall_ms": 25.593251,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 1,
+              "peak_rss_kib": 8320,
+              "cpu_ms": 5.66,
+              "cgroup_exact_peak_bytes": 815104,
+              "sampled_peak_working_set_bytes": null,
+              "sampled_max_current_bytes": null,
+              "peak_processes": null,
+              "peak_threads": null,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.005184 seconds\n",
+              "stderr_tail": "",
+              "binary": "v422",
+              "args": [
+                "build",
+                "specimens/1"
+              ]
+            }
+          ],
+          "median_ms": 20.471753,
+          "min_ms": 15.60899,
+          "max_ms": 25.593251
+        },
+        "v423": {
+          "samples": [
+            {
+              "wall_ms": 24.956007,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 1,
+              "peak_rss_kib": 20352,
+              "cpu_ms": 15.113,
+              "cgroup_exact_peak_bytes": 1921024,
+              "sampled_peak_working_set_bytes": null,
+              "sampled_max_current_bytes": null,
+              "peak_processes": null,
+              "peak_threads": null,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.014733 seconds\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "build",
+                "specimens/1"
+              ]
+            },
+            {
+              "wall_ms": 24.226531,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 1,
+              "peak_rss_kib": 20480,
+              "cpu_ms": 15.694,
+              "cgroup_exact_peak_bytes": 2154496,
+              "sampled_peak_working_set_bytes": null,
+              "sampled_max_current_bytes": null,
+              "peak_processes": null,
+              "peak_threads": null,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.014875 seconds\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "build",
+                "specimens/1"
+              ]
+            },
+            {
+              "wall_ms": 26.859698,
+              "timeout": false,
+              "exit_code": 0,
+              "built": 1,
+              "peak_rss_kib": 20480,
+              "cpu_ms": 14.132,
+              "cgroup_exact_peak_bytes": 2072576,
+              "sampled_peak_working_set_bytes": null,
+              "sampled_max_current_bytes": null,
+              "peak_processes": null,
+              "peak_threads": null,
+              "memory_events": {
+                "low": 0,
+                "high": 0,
+                "max": 0,
+                "oom": 0,
+                "oom_kill": 0,
+                "oom_group_kill": 0
+              },
+              "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.013511 seconds\n",
+              "stderr_tail": "",
+              "binary": "v423",
+              "args": [
+                "build",
+                "specimens/1"
+              ]
+            }
+          ],
+          "median_ms": 24.956007,
+          "min_ms": 24.226531,
+          "max_ms": 26.859698
+        }
+      },
+      "single_edit": {
+        "v423": {
+          "global_edit": {
+            "wall_ms": 218.471245,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 1,
+            "peak_rss_kib": 47168,
+            "cpu_ms": 542.972,
+            "cgroup_exact_peak_bytes": 34381824,
+            "sampled_peak_working_set_bytes": 33796096,
+            "sampled_max_current_bytes": 33812480,
+            "peak_processes": 1,
+            "peak_threads": 7,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "built specimens/1\n    \u21b3 dependency changed: content/specimens/1.html\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.206158 seconds\n",
+            "stderr_tail": "",
+            "binary": "v423",
+            "args": [
+              "build"
+            ]
+          },
+          "global_restore": {
+            "wall_ms": 216.42122,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 1,
+            "peak_rss_kib": 46836,
+            "cpu_ms": 534.229,
+            "cgroup_exact_peak_bytes": 34381824,
+            "sampled_peak_working_set_bytes": 34131968,
+            "sampled_max_current_bytes": 34140160,
+            "peak_processes": 1,
+            "peak_threads": 7,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "built specimens/1\n    \u21b3 dependency changed: content/specimens/1.html\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.200773 seconds\n",
+            "stderr_tail": "",
+            "binary": "v423",
+            "args": [
+              "build"
+            ]
+          },
+          "targeted_edit": {
+            "wall_ms": 24.180141,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 1,
+            "peak_rss_kib": 20608,
+            "cpu_ms": 15.667,
+            "cgroup_exact_peak_bytes": 1843200,
+            "sampled_peak_working_set_bytes": null,
+            "sampled_max_current_bytes": null,
+            "peak_processes": null,
+            "peak_threads": null,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.014767 seconds\n",
+            "stderr_tail": "",
+            "binary": "v423",
+            "args": [
+              "build",
+              "specimens/1"
+            ]
+          },
+          "targeted_restore": {
+            "wall_ms": 21.842711,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 1,
+            "peak_rss_kib": 20352,
+            "cpu_ms": 13.614,
+            "cgroup_exact_peak_bytes": 1843200,
+            "sampled_peak_working_set_bytes": null,
+            "sampled_max_current_bytes": null,
+            "peak_processes": null,
+            "peak_threads": null,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.013227 seconds\n",
+            "stderr_tail": "",
+            "binary": "v423",
+            "args": [
+              "build",
+              "specimens/1"
+            ]
+          },
+          "followup_global": {
+            "wall_ms": 91.047903,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 0,
+            "peak_rss_kib": 18636,
+            "cpu_ms": 415.442,
+            "cgroup_exact_peak_bytes": 5787648,
+            "sampled_peak_working_set_bytes": null,
+            "sampled_max_current_bytes": null,
+            "peak_processes": null,
+            "peak_threads": null,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.07831 seconds\n",
+            "stderr_tail": "",
+            "binary": "v423",
+            "args": [
+              "build"
+            ]
+          }
+        },
+        "v422": {
+          "global_edit": {
+            "wall_ms": 275.117019,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 1,
+            "peak_rss_kib": 46956,
+            "cpu_ms": 562.945,
+            "cgroup_exact_peak_bytes": 34332672,
+            "sampled_peak_working_set_bytes": 34070528,
+            "sampled_max_current_bytes": 34070528,
+            "peak_processes": 1,
+            "peak_threads": 7,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "built specimens/1\n    \u21b3 dependency changed: content/specimens/1.html\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.26091 seconds\n",
+            "stderr_tail": "",
+            "binary": "v422",
+            "args": [
+              "build"
+            ]
+          },
+          "global_restore": {
+            "wall_ms": 726.221474,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 1,
+            "peak_rss_kib": 47100,
+            "cpu_ms": 539.932,
+            "cgroup_exact_peak_bytes": 34496512,
+            "sampled_peak_working_set_bytes": 34234368,
+            "sampled_max_current_bytes": 34234368,
+            "peak_processes": 1,
+            "peak_threads": 7,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "built specimens/1\n    \u21b3 dependency changed: content/specimens/1.html\n\ud83d\udce6 1 file rebuilt successfully\ntime taken: 0.710724 seconds\n",
+            "stderr_tail": "",
+            "binary": "v422",
+            "args": [
+              "build"
+            ]
+          },
+          "targeted_edit": {
+            "wall_ms": 2234.74211,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 1,
+            "peak_rss_kib": 8320,
+            "cpu_ms": 7.934,
+            "cgroup_exact_peak_bytes": 880640,
+            "sampled_peak_working_set_bytes": 544768,
+            "sampled_max_current_bytes": 544768,
+            "peak_processes": 1,
+            "peak_threads": 1,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 2.223831 seconds\n",
+            "stderr_tail": "",
+            "binary": "v422",
+            "args": [
+              "build",
+              "specimens/1"
+            ]
+          },
+          "targeted_restore": {
+            "wall_ms": 50.835063,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 1,
+            "peak_rss_kib": 8320,
+            "cpu_ms": 7.077,
+            "cgroup_exact_peak_bytes": 806912,
+            "sampled_peak_working_set_bytes": null,
+            "sampled_max_current_bytes": null,
+            "peak_processes": null,
+            "peak_threads": null,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "\ud83d\udce6 all 1 specified files built successfully\ntime taken: 0.037781 seconds\n",
+            "stderr_tail": "",
+            "binary": "v422",
+            "args": [
+              "build",
+              "specimens/1"
+            ]
+          },
+          "followup_global": {
+            "wall_ms": 157.095987,
+            "timeout": false,
+            "exit_code": 0,
+            "built": 0,
+            "peak_rss_kib": 40244,
+            "cpu_ms": 506.924,
+            "cgroup_exact_peak_bytes": 29904896,
+            "sampled_peak_working_set_bytes": 27594752,
+            "sampled_max_current_bytes": 27594752,
+            "peak_processes": 1,
+            "peak_threads": 7,
+            "memory_events": {
+              "low": 0,
+              "high": 0,
+              "max": 0,
+              "oom": 0,
+              "oom_kill": 0,
+              "oom_group_kill": 0
+            },
+            "stdout_tail": "\u2713 100000 tracked files are up to date\ntime taken: 0.141126 seconds\n",
+            "stderr_tail": "",
+            "binary": "v422",
+            "args": [
+              "build"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
