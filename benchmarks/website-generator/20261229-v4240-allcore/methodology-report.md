@@ -117,4 +117,4 @@ Development correctness failures retained in raw/summary tables: Hugo delete_pag
 ## Limitations and review
 
 See `docs/METHODOLOGY-IMPROVEMENTS.md` and the published independent review report for boundaries, unsupported-mode handling, cache-state definitions and qualifications. Jarring or unfavourable results are retained.
-Canonical raw evidence: `nift-experiments/lab-evidence` commit `0000000000000000000000000000000000000000` path `benchmarks/website-generator/20261229-v4240-allcore`.
+Canonical raw evidence: `nift-experiments/lab-evidence` commit `3e80f4d6746e30b337e39d320fecf25322df8900` path `benchmarks/website-generator/20261229-v4240-allcore`.
