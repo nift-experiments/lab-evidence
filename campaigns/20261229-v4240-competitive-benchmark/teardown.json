@@ -1,0 +1,65 @@
+{
+  "campaign": "20261229-v4240-competitive-benchmark",
+  "hosts": [
+    {
+      "id": 115100360,
+      "label": "nift-bench-424-website",
+      "type": "g6-dedicated-4",
+      "status": "deleted",
+      "verified_http_404": true,
+      "created": 1798480089.4239607,
+      "deleted": 1798488536.4773989,
+      "hours": 2.346,
+      "volume": null
+    },
+    {
+      "id": 115100362,
+      "label": "nift-bench-424-special",
+      "type": "g6-dedicated-8",
+      "status": "deleted",
+      "verified_http_404": true,
+      "created": 1798480091.4482133,
+      "deleted": 1798488065.7591627,
+      "hours": 2.215,
+      "volume": null
+    },
+    {
+      "id": 115100364,
+      "label": "nift-bench-424-build",
+      "type": "g6-dedicated-4",
+      "status": "deleted",
+      "verified_http_404": true,
+      "created": 1798480093.315093,
+      "deleted": 1798488537.8806674,
+      "hours": 2.346,
+      "volume": null
+    },
+    {
+      "id": 115100377,
+      "label": "nift-bench-424-large",
+      "type": "g6-dedicated-8",
+      "status": "deleted",
+      "verified_http_404": true,
+      "created": 1798480103.6259732,
+      "deleted": 1798490724.7646873,
+      "hours": 2.95,
+      "volume": {
+        "id": 20080861,
+        "size_gb": 1024,
+        "status": "deleted",
+        "verified_http_404": true,
+        "hours": 2.919,
+        "estimated_usd": 0.409
+      }
+    }
+  ],
+  "deleted_verified_http_404": true,
+  "active_campaign_hosts": [],
+  "price_basis_usd_per_hour": {
+    "g6-dedicated-4": 0.108,
+    "g6-dedicated-8": 0.216
+  },
+  "volume_price_basis_usd_per_gb_month": 0.1,
+  "total_estimated_usd": 2.03,
+  "note": "All four campaign Linodes and the 1 TiB volume were deleted with authenticated HTTP 404 verification. Dedicated-CPU hosts were used; g6-dedicated-16 was unavailable under the account plan limit when provisioning was attempted, so the large-project host used g6-dedicated-8 plus the 1 TiB volume. Unrelated active infrastructure belonging to other concurrent sessions was not touched."
+}

@@ -1,0 +1,2348 @@
+{
+  "schema": 1,
+  "suite": "agentic-development-workflows-v1",
+  "publishable": true,
+  "pilot": false,
+  "profile": "interactive",
+  "pages": 100,
+  "sequence": [
+    [
+      "page_text",
+      1
+    ],
+    [
+      "markdown_article",
+      2
+    ],
+    [
+      "shared_header",
+      1
+    ],
+    [
+      "shared_css",
+      1
+    ],
+    [
+      "shared_data",
+      1
+    ],
+    [
+      "js_component",
+      1
+    ],
+    [
+      "page_text",
+      3
+    ],
+    [
+      "shared_template",
+      1
+    ],
+    [
+      "shared_data",
+      1
+    ],
+    [
+      "shared_css",
+      1
+    ]
+  ],
+  "workload": "Deterministic edit -> produce/request -> inspect/verify -> repeat agentic workflows; identical edit sequence, no live LLM latency",
+  "methodology": {
+    "workflows": "dev_browser_automation, incremental_production (Nift only), warm_full_production (full build after each edit with retained state; not the cleaned-output production warm-full cell), targeted_production (Nift only, five single-leaf edits); unsupported workflows are explicit",
+    "edit_sequence": "content page text, article/markdown page, shared header, shared CSS, shared data, shared JS component, content page, shared template, shared data, shared CSS; deterministic writes",
+    "timing": "edit timestamp to verified observable browser/output outcome; final full deployable build measured separately and included in complete_workflow_with_publish_ms",
+    "memory": "each production build executes in an isolated cgroup v2 scope; development server process tree measured in its own cgroup; browser automation outside product cgroup",
+    "unsupported": "workflows not supported by a tool are recorded explicitly, never timed as another operation",
+    "correctness": "browser-visible marker/style/JS state or direct generated-output inspection must pass every step; complete final production site validated with the shared functional contract"
+  },
+  "workflows": {
+    "Nift": {
+      "dev_browser_automation": {
+        "tool": "Nift",
+        "workflow": "dev_browser_automation",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "server_response_ms": 174.92644600042695,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 178.39624199950777,
+            "explicit_reload_attempts": 3,
+            "feedback_ms": 178.39624199950777,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 151.28886200000125,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 175.09065100057342,
+            "explicit_reload_attempts": 3,
+            "feedback_ms": 175.09065100057342,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2
+          },
+          {
+            "server_response_ms": 121.54733699935605,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 199.69621200016263,
+            "explicit_reload_attempts": 3,
+            "feedback_ms": 199.69621200016263,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 179.57869400015625,
+            "explicit_reload_attempts": 3,
+            "feedback_ms": 179.57869400015625,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 196.71938999999838,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 253.78318000002764,
+            "explicit_reload_attempts": 4,
+            "feedback_ms": 253.78318000002764,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 270.05146099963895,
+            "explicit_reload_attempts": 4,
+            "feedback_ms": 270.05146099963895,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 87.99168799941981,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 95.82223399957002,
+            "explicit_reload_attempts": 2,
+            "feedback_ms": 95.82223399957002,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3
+          },
+          {
+            "server_response_ms": 153.1786240002475,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 177.10263700064388,
+            "explicit_reload_attempts": 3,
+            "feedback_ms": 177.10263700064388,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 218.38607900008356,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 258.79076900037035,
+            "explicit_reload_attempts": 4,
+            "feedback_ms": 258.79076900037035,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": false,
+            "auto_update_ms": null,
+            "auto_probe_attempted": false,
+            "explicit_reload_required": true,
+            "explicit_reload_visible_ms": 264.7276930001681,
+            "explicit_reload_attempts": 4,
+            "feedback_ms": 264.7276930001681,
+            "feedback_method": "explicit_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 2053.039773000819,
+        "final_publish": {
+          "final_full_build_ms": 39.623707,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 3166208,
+          "final_full_build_cpu_cgroup_usage_ms": 72.893,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 2092.663480000819,
+        "result_available_on_disk": false,
+        "result_available_on_disk_note": "development server output is not production deployable until final publication build",
+        "peak_cgroup_exact_bytes": 17571840,
+        "server_metrics": {
+          "dev_server_idle_snapshot": {
+            "process_count": 3,
+            "thread_count": 3,
+            "current_bytes": 15511552,
+            "peak_bytes": 15712256,
+            "anon_bytes": 13410304,
+            "file_bytes": 1253376,
+            "kernel_bytes": 847872,
+            "shmem_bytes": 0,
+            "file_dirty_bytes": 1245184,
+            "file_writeback_bytes": 0,
+            "file_mapped_bytes": 0,
+            "slab_reclaimable_bytes": 401480,
+            "slab_unreclaimable_bytes": 107288,
+            "estimated_working_set_bytes": 15503360,
+            "pss_bytes": 20777984,
+            "private_bytes": 16519168,
+            "cpu_usage_usec": 225970
+          },
+          "dev_server_final_snapshot": {
+            "process_count": 3,
+            "thread_count": 3,
+            "current_bytes": 15527936,
+            "peak_bytes": 17571840,
+            "anon_bytes": 13422592,
+            "file_bytes": 1257472,
+            "kernel_bytes": 847872,
+            "shmem_bytes": 0,
+            "file_dirty_bytes": 425984,
+            "file_writeback_bytes": 0,
+            "file_mapped_bytes": 0,
+            "slab_reclaimable_bytes": 402184,
+            "slab_unreclaimable_bytes": 107552,
+            "estimated_working_set_bytes": 14696448,
+            "pss_bytes": 22260736,
+            "private_bytes": 18001920,
+            "cpu_usage_usec": 892775
+          },
+          "dev_server_cpu_seconds": 0.666805,
+          "dev_server_cgroup_peak_bytes": 17571840,
+          "unexpected_server_exit": false
+        },
+        "cpu_cgroup_usage_ms": 739.698
+      },
+      "warm_full_production": {
+        "tool": "Nift",
+        "workflow": "warm-full",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1,
+            "marker": "agent-page_text-0",
+            "correct": true,
+            "workflow_step_ms": 29.925976999329386,
+            "edit_ms": 0.22443599937105319,
+            "build_wall_ms": 29.518656,
+            "verification_ms": 0.18288499995833263,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3203072,
+            "cpu_cgroup_usage_ms": 72.563,
+            "error": null
+          },
+          {
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2,
+            "marker": "agent-markdown_article-1",
+            "correct": true,
+            "workflow_step_ms": 32.584922999570786,
+            "edit_ms": 0.18438499955664156,
+            "build_wall_ms": 32.281815,
+            "verification_ms": 0.1187230000141426,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3223552,
+            "cpu_cgroup_usage_ms": 71.352,
+            "error": null
+          },
+          {
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1,
+            "marker": "agent-shared_header-2",
+            "correct": true,
+            "workflow_step_ms": 34.01623100043499,
+            "edit_ms": 0.1683350001258077,
+            "build_wall_ms": 33.560639,
+            "verification_ms": 0.28725700030918233,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3170304,
+            "cpu_cgroup_usage_ms": 73.108,
+            "error": null
+          },
+          {
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#446622",
+            "correct": true,
+            "workflow_step_ms": 33.457467000159426,
+            "edit_ms": 0.17264399957639398,
+            "build_wall_ms": 32.651825,
+            "verification_ms": 0.6329980005830294,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3178496,
+            "cpu_cgroup_usage_ms": 69.656,
+            "error": null
+          },
+          {
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-4",
+            "correct": true,
+            "workflow_step_ms": 31.174794000421507,
+            "edit_ms": 0.21582600038527744,
+            "build_wall_ms": 30.654829,
+            "verification_ms": 0.30413900003622985,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3203072,
+            "cpu_cgroup_usage_ms": 69.443,
+            "error": null
+          },
+          {
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1,
+            "marker": "agent-js_component-5",
+            "correct": true,
+            "workflow_step_ms": 32.56417300032483,
+            "edit_ms": 0.1858850000644452,
+            "build_wall_ms": 32.145551,
+            "verification_ms": 0.23273700026038568,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3174400,
+            "cpu_cgroup_usage_ms": 70.575,
+            "error": null
+          },
+          {
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3,
+            "marker": "agent-page_text-6",
+            "correct": true,
+            "workflow_step_ms": 31.29655700009853,
+            "edit_ms": 0.1850950002335594,
+            "build_wall_ms": 31.002099,
+            "verification_ms": 0.10936299986497033,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3141632,
+            "cpu_cgroup_usage_ms": 70.312,
+            "error": null
+          },
+          {
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1,
+            "marker": "agent-shared_template-7",
+            "correct": true,
+            "workflow_step_ms": 40.41279999935319,
+            "edit_ms": 0.16320499980793102,
+            "build_wall_ms": 39.983207,
+            "verification_ms": 0.26638799954525894,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3268608,
+            "cpu_cgroup_usage_ms": 72.001,
+            "error": null
+          },
+          {
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-8",
+            "correct": true,
+            "workflow_step_ms": 34.82042499976496,
+            "edit_ms": 0.20460499945329502,
+            "build_wall_ms": 34.307751,
+            "verification_ms": 0.3080690003116615,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3174400,
+            "cpu_cgroup_usage_ms": 70.776,
+            "error": null
+          },
+          {
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#224466",
+            "correct": true,
+            "workflow_step_ms": 34.28797999973407,
+            "edit_ms": 0.12472399976104498,
+            "build_wall_ms": 33.857047,
+            "verification_ms": 0.3062089999730233,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "--all"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3170304,
+            "cpu_cgroup_usage_ms": 71.06,
+            "error": null
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 334.54132699919165,
+        "final_publish": {
+          "final_full_build_ms": 32.876871,
+          "final_full_build_wall_outer_ms": 87.74295999955939,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 3100672,
+          "final_full_build_cpu_cgroup_usage_ms": 70.58,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 367.41819799919165,
+        "peak_cgroup_exact_bytes": 3268608,
+        "cpu_cgroup_usage_ms": 781.426,
+        "result_available_on_disk": true
+      },
+      "incremental_production": {
+        "tool": "Nift",
+        "workflow": "incremental",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1,
+            "marker": "agent-page_text-0",
+            "correct": true,
+            "workflow_step_ms": 14.474959999782907,
+            "edit_ms": 0.19939499998145038,
+            "build_wall_ms": 14.166712,
+            "verification_ms": 0.10885299980145646,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3698688,
+            "cpu_cgroup_usage_ms": 13.062,
+            "error": null
+          },
+          {
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2,
+            "marker": "agent-markdown_article-1",
+            "correct": true,
+            "workflow_step_ms": 18.683277999107613,
+            "edit_ms": 0.2103059996443335,
+            "build_wall_ms": 18.362109,
+            "verification_ms": 0.11086299946327927,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3723264,
+            "cpu_cgroup_usage_ms": 12.678,
+            "error": null
+          },
+          {
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1,
+            "marker": "agent-shared_header-2",
+            "correct": true,
+            "workflow_step_ms": 34.39543300005573,
+            "edit_ms": 0.20032599968544673,
+            "build_wall_ms": 33.92755,
+            "verification_ms": 0.26755700037028873,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3698688,
+            "cpu_cgroup_usage_ms": 77.928,
+            "error": null
+          },
+          {
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#446622",
+            "correct": true,
+            "workflow_step_ms": 34.88699499943835,
+            "edit_ms": 0.12953399982507108,
+            "build_wall_ms": 34.452723,
+            "verification_ms": 0.3047379996132804,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3698688,
+            "cpu_cgroup_usage_ms": 78.711,
+            "error": null
+          },
+          {
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-4",
+            "correct": true,
+            "workflow_step_ms": 36.38890900077498,
+            "edit_ms": 0.19810600042546866,
+            "build_wall_ms": 35.920105,
+            "verification_ms": 0.27069800034951186,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3698688,
+            "cpu_cgroup_usage_ms": 79.207,
+            "error": null
+          },
+          {
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1,
+            "marker": "agent-js_component-5",
+            "correct": true,
+            "workflow_step_ms": 33.36550500034228,
+            "edit_ms": 0.17217499953403603,
+            "build_wall_ms": 32.977974,
+            "verification_ms": 0.21535600080824224,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3698688,
+            "cpu_cgroup_usage_ms": 79.671,
+            "error": null
+          },
+          {
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3,
+            "marker": "agent-page_text-6",
+            "correct": true,
+            "workflow_step_ms": 14.788439999103991,
+            "edit_ms": 0.18179499966208823,
+            "build_wall_ms": 14.497672,
+            "verification_ms": 0.10897299944190308,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3698688,
+            "cpu_cgroup_usage_ms": 13.24,
+            "error": null
+          },
+          {
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1,
+            "marker": "agent-shared_template-7",
+            "correct": true,
+            "workflow_step_ms": 31.76826899905836,
+            "edit_ms": 0.16505399980815127,
+            "build_wall_ms": 31.327898,
+            "verification_ms": 0.275316999250208,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3538944,
+            "cpu_cgroup_usage_ms": 77.99,
+            "error": null
+          },
+          {
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-8",
+            "correct": true,
+            "workflow_step_ms": 31.78534799911061,
+            "edit_ms": 0.16986399987217737,
+            "build_wall_ms": 31.261475,
+            "verification_ms": 0.354008999238431,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3698688,
+            "cpu_cgroup_usage_ms": 77.24,
+            "error": null
+          },
+          {
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#224466",
+            "correct": true,
+            "workflow_step_ms": 33.357904000467016,
+            "edit_ms": 0.1171830008388497,
+            "build_wall_ms": 32.988574,
+            "verification_ms": 0.25214699962816667,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 3702784,
+            "cpu_cgroup_usage_ms": 78.538,
+            "error": null
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 283.89504099724184,
+        "final_publish": {
+          "final_full_build_ms": 29.860817,
+          "final_full_build_wall_outer_ms": 48.93167499994888,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 3100672,
+          "final_full_build_cpu_cgroup_usage_ms": 71.623,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 313.75585799724183,
+        "peak_cgroup_exact_bytes": 3723264,
+        "cpu_cgroup_usage_ms": 659.888,
+        "result_available_on_disk": true
+      },
+      "targeted_production": {
+        "tool": "Nift",
+        "workflow": "targeted_production",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "step": 0,
+            "category": "target_page_text",
+            "target_page": 1,
+            "marker": "target-leaf-0",
+            "correct": true,
+            "workflow_step_ms": 15.330840999717113,
+            "edit_ms": 0.3240189998905407,
+            "build_wall_ms": 14.864689,
+            "verification_ms": 0.1421329998265719,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "page-1"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 962560,
+            "cpu_cgroup_usage_ms": 7.973,
+            "error": null
+          },
+          {
+            "step": 1,
+            "category": "target_page_text",
+            "target_page": 1,
+            "marker": "target-leaf-1",
+            "correct": true,
+            "workflow_step_ms": 20.80388400049263,
+            "edit_ms": 0.28569799997058,
+            "build_wall_ms": 20.397103,
+            "verification_ms": 0.12108300052204868,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "page-1"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 806912,
+            "cpu_cgroup_usage_ms": 8.177,
+            "error": null
+          },
+          {
+            "step": 2,
+            "category": "target_page_text",
+            "target_page": 1,
+            "marker": "target-leaf-2",
+            "correct": true,
+            "workflow_step_ms": 17.35559999956663,
+            "edit_ms": 0.3225089994884911,
+            "build_wall_ms": 16.909816,
+            "verification_ms": 0.12327500007813796,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "page-1"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 815104,
+            "cpu_cgroup_usage_ms": 7.972,
+            "error": null
+          },
+          {
+            "step": 3,
+            "category": "target_page_text",
+            "target_page": 1,
+            "marker": "target-leaf-3",
+            "correct": true,
+            "workflow_step_ms": 21.074410000016158,
+            "edit_ms": 0.3681899997900473,
+            "build_wall_ms": 20.583647,
+            "verification_ms": 0.12257300022611162,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "page-1"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 987136,
+            "cpu_cgroup_usage_ms": 8.566,
+            "error": null
+          },
+          {
+            "step": 4,
+            "category": "target_page_text",
+            "target_page": 1,
+            "marker": "target-leaf-4",
+            "correct": true,
+            "workflow_step_ms": 19.62737100036912,
+            "edit_ms": 0.31976900027075317,
+            "build_wall_ms": 19.192069,
+            "verification_ms": 0.11553300009836676,
+            "build_command": [
+              "/opt/campaign/tools/bin/nift",
+              "build",
+              "page-1"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 815104,
+            "cpu_cgroup_usage_ms": 7.944,
+            "error": null
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 94.19210600016166,
+        "final_publish": {
+          "final_full_build_ms": 36.025604,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true,
+          "final_full_build_cgroup_exact_peak_bytes": 3239936,
+          "final_full_build_cpu_cgroup_usage_ms": 87.322
+        },
+        "complete_workflow_with_publish_ms": 130.21771000016167,
+        "peak_cgroup_exact_bytes": 3239936,
+        "cpu_cgroup_usage_ms": 127.95400000000001,
+        "result_available_on_disk": true,
+        "sequence_note": "targeted workflow tests five deterministic single-leaf edits on page-1; it is intentionally not the shared-change/add/delete sequence used by the other workflows"
+      }
+    },
+    "Hugo": {
+      "dev_browser_automation": {
+        "tool": "Hugo",
+        "workflow": "dev_browser_automation",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "server_response_ms": 356.9670379993113,
+            "auto_update_observed": true,
+            "auto_update_ms": 493.0146149999928,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 493.0146149999928,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 314.2654540006333,
+            "auto_update_observed": true,
+            "auto_update_ms": 428.2122899994647,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 428.2122899994647,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2
+          },
+          {
+            "server_response_ms": 314.3631370003277,
+            "auto_update_observed": true,
+            "auto_update_ms": 461.65965599993797,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 461.65965599993797,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 488.1759219997548,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 488.1759219997548,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 356.4704010004789,
+            "auto_update_observed": true,
+            "auto_update_ms": 494.1626449999603,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 494.1626449999603,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 486.3603599997077,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 486.3603599997077,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 314.7783189997426,
+            "auto_update_observed": true,
+            "auto_update_ms": 432.35717400057183,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 432.35717400057183,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3
+          },
+          {
+            "server_response_ms": 315.30140199993184,
+            "auto_update_observed": true,
+            "auto_update_ms": 449.56943099987257,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 449.56943099987257,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 356.98950400001195,
+            "auto_update_observed": true,
+            "auto_update_ms": 497.1527960005915,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 497.1527960005915,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 498.5303559997192,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 498.5303559997192,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 4729.195244999573,
+        "final_publish": {
+          "final_full_build_ms": 110.15645,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 17047552,
+          "final_full_build_cpu_cgroup_usage_ms": 160.642,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 4839.351694999574,
+        "result_available_on_disk": false,
+        "result_available_on_disk_note": "development server output is not production deployable until final publication build",
+        "peak_cgroup_exact_bytes": 26963968,
+        "server_metrics": {
+          "dev_server_idle_snapshot": {
+            "process_count": 1,
+            "thread_count": 9,
+            "current_bytes": 19283968,
+            "peak_bytes": 19845120,
+            "anon_bytes": 18206720,
+            "file_bytes": 417792,
+            "kernel_bytes": 659456,
+            "shmem_bytes": 0,
+            "file_dirty_bytes": 417792,
+            "file_writeback_bytes": 0,
+            "file_mapped_bytes": 0,
+            "slab_reclaimable_bytes": 165200,
+            "slab_unreclaimable_bytes": 109368,
+            "estimated_working_set_bytes": 19283968,
+            "pss_bytes": 56147968,
+            "private_bytes": 56147968,
+            "cpu_usage_usec": 187117
+          },
+          "dev_server_final_snapshot": {
+            "process_count": 1,
+            "thread_count": 10,
+            "current_bytes": 26329088,
+            "peak_bytes": 26963968,
+            "anon_bytes": 25214976,
+            "file_bytes": 417792,
+            "kernel_bytes": 696320,
+            "shmem_bytes": 0,
+            "file_dirty_bytes": 8192,
+            "file_writeback_bytes": 0,
+            "file_mapped_bytes": 0,
+            "slab_reclaimable_bytes": 165200,
+            "slab_unreclaimable_bytes": 120392,
+            "estimated_working_set_bytes": 25919488,
+            "pss_bytes": 63852544,
+            "private_bytes": 63852544,
+            "cpu_usage_usec": 541581
+          },
+          "dev_server_cpu_seconds": 0.354464,
+          "dev_server_cgroup_peak_bytes": 26963968,
+          "unexpected_server_exit": false
+        },
+        "cpu_cgroup_usage_ms": 515.106
+      },
+      "warm_full_production": {
+        "tool": "Hugo",
+        "workflow": "warm-full",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1,
+            "marker": "agent-page_text-0",
+            "correct": true,
+            "workflow_step_ms": 110.01892600072271,
+            "edit_ms": 0.23086600049282424,
+            "build_wall_ms": 109.633796,
+            "verification_ms": 0.15426400022988673,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17174528,
+            "cpu_cgroup_usage_ms": 152.089,
+            "error": null
+          },
+          {
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2,
+            "marker": "agent-markdown_article-1",
+            "correct": true,
+            "workflow_step_ms": 113.05083200020663,
+            "edit_ms": 0.19143500048812712,
+            "build_wall_ms": 112.736733,
+            "verification_ms": 0.12266399971849751,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17395712,
+            "cpu_cgroup_usage_ms": 173.538,
+            "error": null
+          },
+          {
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1,
+            "marker": "agent-shared_header-2",
+            "correct": true,
+            "workflow_step_ms": 108.95332699996995,
+            "edit_ms": 0.18241499947180273,
+            "build_wall_ms": 108.495455,
+            "verification_ms": 0.27545700049813604,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17207296,
+            "cpu_cgroup_usage_ms": 166.114,
+            "error": null
+          },
+          {
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#446622",
+            "correct": true,
+            "workflow_step_ms": 106.78293599973746,
+            "edit_ms": 0.13397299971984467,
+            "build_wall_ms": 106.323494,
+            "verification_ms": 0.3254690000176197,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17592320,
+            "cpu_cgroup_usage_ms": 161.799,
+            "error": null
+          },
+          {
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-4",
+            "correct": true,
+            "workflow_step_ms": 108.9697560003799,
+            "edit_ms": 0.20412499998201383,
+            "build_wall_ms": 108.443982,
+            "verification_ms": 0.32164900039788336,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17399808,
+            "cpu_cgroup_usage_ms": 150.917,
+            "error": null
+          },
+          {
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1,
+            "marker": "agent-js_component-5",
+            "correct": true,
+            "workflow_step_ms": 99.72665200051726,
+            "edit_ms": 0.19412600067880703,
+            "build_wall_ms": 99.29059,
+            "verification_ms": 0.2419359998384607,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17211392,
+            "cpu_cgroup_usage_ms": 150.831,
+            "error": null
+          },
+          {
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3,
+            "marker": "agent-page_text-6",
+            "correct": true,
+            "workflow_step_ms": 103.75514199906819,
+            "edit_ms": 0.22448599975177785,
+            "build_wall_ms": 103.409803,
+            "verification_ms": 0.12085299931641202,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17330176,
+            "cpu_cgroup_usage_ms": 147.792,
+            "error": null
+          },
+          {
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1,
+            "marker": "agent-shared_template-7",
+            "correct": true,
+            "workflow_step_ms": 107.84541700012129,
+            "edit_ms": 0.20567600040521938,
+            "build_wall_ms": 107.359953,
+            "verification_ms": 0.2797879997160635,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17272832,
+            "cpu_cgroup_usage_ms": 166.225,
+            "error": null
+          },
+          {
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-8",
+            "correct": true,
+            "workflow_step_ms": 109.31748700047773,
+            "edit_ms": 0.17785500040190527,
+            "build_wall_ms": 108.858244,
+            "verification_ms": 0.28138800007582176,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 17170432,
+            "cpu_cgroup_usage_ms": 168.352,
+            "error": null
+          },
+          {
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#224466",
+            "correct": true,
+            "workflow_step_ms": 107.42666300028031,
+            "edit_ms": 0.13273300010041567,
+            "build_wall_ms": 107.026613,
+            "verification_ms": 0.2673170001799008,
+            "build_command": [
+              "/opt/campaign/website/.benchmark-tools/hugo",
+              "--quiet",
+              "--destination",
+              "public"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 16871424,
+            "cpu_cgroup_usage_ms": 158.254,
+            "error": null
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 1075.8471380014814,
+        "final_publish": {
+          "final_full_build_ms": 107.066324,
+          "final_full_build_wall_outer_ms": 137.6783619998605,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 17408000,
+          "final_full_build_cpu_cgroup_usage_ms": 154.996,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 1182.9134620014813,
+        "peak_cgroup_exact_bytes": 17592320,
+        "cpu_cgroup_usage_ms": 1750.907,
+        "result_available_on_disk": true
+      }
+    },
+    "Astro": {
+      "dev_browser_automation": {
+        "tool": "Astro",
+        "workflow": "dev_browser_automation",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "server_response_ms": 152.04948900009185,
+            "auto_update_observed": true,
+            "auto_update_ms": 254.0657529998498,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 254.0657529998498,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 95.19080599966401,
+            "auto_update_observed": true,
+            "auto_update_ms": 203.57933599916578,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 203.57933599916578,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2
+          },
+          {
+            "server_response_ms": 56.47932400006539,
+            "auto_update_observed": true,
+            "auto_update_ms": 211.17826499994408,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 211.17826499994408,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 29.523828000492358,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 29.523828000492358,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 111.64606000056665,
+            "auto_update_observed": true,
+            "auto_update_ms": 249.68134199934866,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 249.68134199934866,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 230.0936300007379,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 230.0936300007379,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 97.25948100003734,
+            "auto_update_observed": true,
+            "auto_update_ms": 206.67330200012657,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 206.67330200012657,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3
+          },
+          {
+            "server_response_ms": 59.75696400037123,
+            "auto_update_observed": true,
+            "auto_update_ms": 200.3369650001332,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 200.3369650001332,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": 92.47866999976395,
+            "auto_update_observed": true,
+            "auto_update_ms": 208.70020799975464,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 208.70020799975464,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 23.481189999984053,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 23.481189999984053,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 1817.313818999537,
+        "final_publish": {
+          "final_full_build_ms": 2123.233407,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 290435072,
+          "final_full_build_cpu_cgroup_usage_ms": 3028.51,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 3940.547225999537,
+        "result_available_on_disk": false,
+        "result_available_on_disk_note": "development server output is not production deployable until final publication build",
+        "peak_cgroup_exact_bytes": 410980352,
+        "server_metrics": {
+          "dev_server_idle_snapshot": {
+            "process_count": 1,
+            "thread_count": 37,
+            "current_bytes": 362405888,
+            "peak_bytes": 362786816,
+            "anon_bytes": 294727680,
+            "file_bytes": 1241088,
+            "kernel_bytes": 10125312,
+            "shmem_bytes": 0,
+            "file_dirty_bytes": 1236992,
+            "file_writeback_bytes": 0,
+            "file_mapped_bytes": 86016,
+            "slab_reclaimable_bytes": 157312,
+            "slab_unreclaimable_bytes": 875032,
+            "estimated_working_set_bytes": 362405888,
+            "pss_bytes": 380054528,
+            "private_bytes": 379449344,
+            "cpu_usage_usec": 4818643
+          },
+          "dev_server_final_snapshot": {
+            "process_count": 1,
+            "thread_count": 37,
+            "current_bytes": 404758528,
+            "peak_bytes": 410980352,
+            "anon_bytes": 336396288,
+            "file_bytes": 1241088,
+            "kernel_bytes": 10973184,
+            "shmem_bytes": 0,
+            "file_dirty_bytes": 1236992,
+            "file_writeback_bytes": 0,
+            "file_mapped_bytes": 86016,
+            "slab_reclaimable_bytes": 156672,
+            "slab_unreclaimable_bytes": 912936,
+            "estimated_working_set_bytes": 404758528,
+            "pss_bytes": 421784576,
+            "private_bytes": 421179392,
+            "cpu_usage_usec": 6652460
+          },
+          "dev_server_cpu_seconds": 1.833817,
+          "dev_server_cgroup_peak_bytes": 410980352,
+          "unexpected_server_exit": false
+        },
+        "cpu_cgroup_usage_ms": 4862.327
+      },
+      "warm_full_production": {
+        "tool": "Astro",
+        "workflow": "warm-full",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1,
+            "marker": "agent-page_text-0",
+            "correct": true,
+            "workflow_step_ms": 1987.43385599977,
+            "edit_ms": 0.24390599992329953,
+            "build_wall_ms": 1987.057236,
+            "verification_ms": 0.13271399984660093,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 272429056,
+            "cpu_cgroup_usage_ms": 2753.886,
+            "error": null
+          },
+          {
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2,
+            "marker": "agent-markdown_article-1",
+            "correct": true,
+            "workflow_step_ms": 2020.7654530009947,
+            "edit_ms": 0.23441600023943465,
+            "build_wall_ms": 2020.405633,
+            "verification_ms": 0.12540400075522484,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 264675328,
+            "cpu_cgroup_usage_ms": 2804.237,
+            "error": null
+          },
+          {
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1,
+            "marker": "agent-shared_header-2",
+            "correct": true,
+            "workflow_step_ms": 1986.8091769996356,
+            "edit_ms": 0.20964599934814032,
+            "build_wall_ms": 1986.316873,
+            "verification_ms": 0.28265800028748345,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 268218368,
+            "cpu_cgroup_usage_ms": 2731.582,
+            "error": null
+          },
+          {
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#446622",
+            "correct": true,
+            "workflow_step_ms": 1982.1094520010793,
+            "edit_ms": 0.1742550002745702,
+            "build_wall_ms": 1981.573037,
+            "verification_ms": 0.3621600008045789,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 275513344,
+            "cpu_cgroup_usage_ms": 2723.457,
+            "error": null
+          },
+          {
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-4",
+            "correct": true,
+            "workflow_step_ms": 2088.400465999599,
+            "edit_ms": 0.23992699971131515,
+            "build_wall_ms": 2087.862621,
+            "verification_ms": 0.2979179998874315,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 275218432,
+            "cpu_cgroup_usage_ms": 2822.045,
+            "error": null
+          },
+          {
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1,
+            "marker": "agent-js_component-5",
+            "correct": true,
+            "workflow_step_ms": 1975.7357249994216,
+            "edit_ms": 0.2140259994121152,
+            "build_wall_ms": 1975.264901,
+            "verification_ms": 0.2567980000094394,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 269377536,
+            "cpu_cgroup_usage_ms": 2736.706,
+            "error": null
+          },
+          {
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3,
+            "marker": "agent-page_text-6",
+            "correct": true,
+            "workflow_step_ms": 2043.6606769998498,
+            "edit_ms": 0.2110659997924813,
+            "build_wall_ms": 2043.323797,
+            "verification_ms": 0.12581400005728938,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 273575936,
+            "cpu_cgroup_usage_ms": 2837.792,
+            "error": null
+          },
+          {
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1,
+            "marker": "agent-shared_template-7",
+            "correct": true,
+            "workflow_step_ms": 2080.3985549993627,
+            "edit_ms": 0.21877599920117063,
+            "build_wall_ms": 2079.890831,
+            "verification_ms": 0.2889480001613265,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 275222528,
+            "cpu_cgroup_usage_ms": 2896.806,
+            "error": null
+          },
+          {
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-8",
+            "correct": true,
+            "workflow_step_ms": 2266.330299999223,
+            "edit_ms": 0.23678699926676927,
+            "build_wall_ms": 2265.750064,
+            "verification_ms": 0.3434489999563084,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 268234752,
+            "cpu_cgroup_usage_ms": 3149.728,
+            "error": null
+          },
+          {
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#224466",
+            "correct": true,
+            "workflow_step_ms": 2183.97170599979,
+            "edit_ms": 0.2415469998595654,
+            "build_wall_ms": 2183.425881,
+            "verification_ms": 0.3042779999304912,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/astro",
+              "build",
+              "--silent"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 264761344,
+            "cpu_cgroup_usage_ms": 3012.67,
+            "error": null
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 20615.615366998725,
+        "final_publish": {
+          "final_full_build_ms": 2051.787836,
+          "final_full_build_wall_outer_ms": 2089.148647000002,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 270667776,
+          "final_full_build_cpu_cgroup_usage_ms": 2844.172,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 22667.403202998725,
+        "peak_cgroup_exact_bytes": 275513344,
+        "cpu_cgroup_usage_ms": 31313.081,
+        "result_available_on_disk": true
+      }
+    },
+    "VitePress": {
+      "dev_browser_automation": {
+        "tool": "VitePress",
+        "workflow": "dev_browser_automation",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 96.42095499930292,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 96.42095499930292,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 47.19730500073638,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 47.19730500073638,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 20.30632100013463,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 20.30632100013463,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 24.04828499948053,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 24.04828499948053,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 29.05005299999175,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 29.05005299999175,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 27.97792399996979,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 27.97792399996979,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 31.933782999658433,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 31.933782999658433,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 20.588129999850935,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 20.588129999850935,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 25.074012999539264,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 25.074012999539264,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1
+          },
+          {
+            "server_response_ms": null,
+            "auto_update_observed": true,
+            "auto_update_ms": 11.996422000265738,
+            "auto_probe_attempted": true,
+            "explicit_reload_required": false,
+            "explicit_reload_visible_ms": null,
+            "explicit_reload_attempts": 0,
+            "feedback_ms": 11.996422000265738,
+            "feedback_method": "server_update_no_explicit_playwright_reload",
+            "correct": true,
+            "error": null,
+            "baseline_ok": false,
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 334.59319099893037,
+        "final_publish": {
+          "final_full_build_ms": 3370.821883,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 348209152,
+          "final_full_build_cpu_cgroup_usage_ms": 6170.343,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 3705.4150739989304,
+        "result_available_on_disk": false,
+        "result_available_on_disk_note": "development server output is not production deployable until final publication build",
+        "peak_cgroup_exact_bytes": 348209152,
+        "server_metrics": {
+          "dev_server_idle_snapshot": {
+            "process_count": 2,
+            "thread_count": 19,
+            "current_bytes": 164397056,
+            "peak_bytes": 164790272,
+            "anon_bytes": 157216768,
+            "file_bytes": 2383872,
+            "kernel_bytes": 4784128,
+            "shmem_bytes": 0,
+            "file_dirty_bytes": 2375680,
+            "file_writeback_bytes": 0,
+            "file_mapped_bytes": 114688,
+            "slab_reclaimable_bytes": 148504,
+            "slab_unreclaimable_bytes": 441720,
+            "estimated_working_set_bytes": 164397056,
+            "pss_bytes": 220513280,
+            "private_bytes": 218103808,
+            "cpu_usage_usec": 2008649
+          },
+          "dev_server_final_snapshot": {
+            "process_count": 2,
+            "thread_count": 19,
+            "current_bytes": 166744064,
+            "peak_bytes": 168583168,
+            "anon_bytes": 159535104,
+            "file_bytes": 2383872,
+            "kernel_bytes": 4820992,
+            "shmem_bytes": 0,
+            "file_dirty_bytes": 2375680,
+            "file_writeback_bytes": 0,
+            "file_mapped_bytes": 114688,
+            "slab_reclaimable_bytes": 152104,
+            "slab_unreclaimable_bytes": 442856,
+            "estimated_working_set_bytes": 166744064,
+            "pss_bytes": 228078592,
+            "private_bytes": 225669120,
+            "cpu_usage_usec": 2509663
+          },
+          "dev_server_cpu_seconds": 0.501014,
+          "dev_server_cgroup_peak_bytes": 168583168,
+          "unexpected_server_exit": false
+        },
+        "cpu_cgroup_usage_ms": 6671.357
+      },
+      "warm_full_production": {
+        "tool": "VitePress",
+        "workflow": "warm-full",
+        "profile": "interactive",
+        "pages": 100,
+        "steps": [
+          {
+            "step": 0,
+            "category": "page_text",
+            "target_page": 1,
+            "marker": "agent-page_text-0",
+            "correct": true,
+            "workflow_step_ms": 3349.314607999602,
+            "edit_ms": 0.24083700009214226,
+            "build_wall_ms": 3348.927437,
+            "verification_ms": 0.14633399950980674,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 345935872,
+            "cpu_cgroup_usage_ms": 6048.814,
+            "error": null
+          },
+          {
+            "step": 1,
+            "category": "markdown_article",
+            "target_page": 2,
+            "marker": "agent-markdown_article-1",
+            "correct": true,
+            "workflow_step_ms": 3294.67784399939,
+            "edit_ms": 0.24924699937400874,
+            "build_wall_ms": 3294.294824,
+            "verification_ms": 0.1337730000159354,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 349663232,
+            "cpu_cgroup_usage_ms": 5953.351,
+            "error": null
+          },
+          {
+            "step": 2,
+            "category": "shared_header",
+            "target_page": 1,
+            "marker": "agent-shared_header-2",
+            "correct": true,
+            "workflow_step_ms": 3376.539118999955,
+            "edit_ms": 0.2121460001944797,
+            "build_wall_ms": 3376.030505,
+            "verification_ms": 0.29646799976035254,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 346353664,
+            "cpu_cgroup_usage_ms": 6161.366,
+            "error": null
+          },
+          {
+            "step": 3,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#446622",
+            "correct": true,
+            "workflow_step_ms": 3376.8061820003622,
+            "edit_ms": 0.17925500014825957,
+            "build_wall_ms": 3362.934389,
+            "verification_ms": 13.692538000213972,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 347017216,
+            "cpu_cgroup_usage_ms": 6101.711,
+            "error": null
+          },
+          {
+            "step": 4,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-4",
+            "correct": true,
+            "workflow_step_ms": 3416.0443210010876,
+            "edit_ms": 0.2749780005615321,
+            "build_wall_ms": 3415.436483,
+            "verification_ms": 0.3328600005261251,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 348463104,
+            "cpu_cgroup_usage_ms": 6213.959,
+            "error": null
+          },
+          {
+            "step": 5,
+            "category": "js_component",
+            "target_page": 1,
+            "marker": "agent-js_component-5",
+            "correct": true,
+            "workflow_step_ms": 3910.6301740002946,
+            "edit_ms": 0.32940900018729735,
+            "build_wall_ms": 3895.018274,
+            "verification_ms": 15.282491000107257,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 346914816,
+            "cpu_cgroup_usage_ms": 7163.798,
+            "error": null
+          },
+          {
+            "step": 6,
+            "category": "page_text",
+            "target_page": 3,
+            "marker": "agent-page_text-6",
+            "correct": true,
+            "workflow_step_ms": 3998.8400800001405,
+            "edit_ms": 0.2927879995695548,
+            "build_wall_ms": 3998.372807,
+            "verification_ms": 0.17448500057071215,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 353300480,
+            "cpu_cgroup_usage_ms": 7446.663,
+            "error": null
+          },
+          {
+            "step": 7,
+            "category": "shared_template",
+            "target_page": 1,
+            "marker": "agent-shared_template-7",
+            "correct": true,
+            "workflow_step_ms": 4010.059898999681,
+            "edit_ms": 0.32109999938256806,
+            "build_wall_ms": 4009.361799,
+            "verification_ms": 0.3770000002987217,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 351199232,
+            "cpu_cgroup_usage_ms": 7440.791,
+            "error": null
+          },
+          {
+            "step": 8,
+            "category": "shared_data",
+            "target_page": 1,
+            "marker": "agent-shared_data-8",
+            "correct": true,
+            "workflow_step_ms": 3960.255664000459,
+            "edit_ms": 0.3198180002073059,
+            "build_wall_ms": 3959.597456,
+            "verification_ms": 0.3383900002518203,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 352292864,
+            "cpu_cgroup_usage_ms": 7285.3,
+            "error": null
+          },
+          {
+            "step": 9,
+            "category": "shared_css",
+            "target_page": 1,
+            "marker": "#224466",
+            "correct": true,
+            "workflow_step_ms": 3753.035008000511,
+            "edit_ms": 0.21266600015223958,
+            "build_wall_ms": 3744.306818,
+            "verification_ms": 8.51552400035871,
+            "build_command": [
+              "/opt/campaign/website/node_modules/.bin/vitepress",
+              "build",
+              "docs"
+            ],
+            "build_exit_code": 0,
+            "cgroup_exact_peak_bytes": 352972800,
+            "cpu_cgroup_usage_ms": 6914.569,
+            "error": null
+          }
+        ],
+        "correct": true,
+        "workflow_steps_ms": 36446.20289900148,
+        "final_publish": {
+          "final_full_build_ms": 3807.703718,
+          "final_full_build_wall_outer_ms": 3857.277325000723,
+          "final_full_build_exit_code": 0,
+          "final_full_build_cgroup_exact_peak_bytes": 348393472,
+          "final_full_build_cpu_cgroup_usage_ms": 7093.526,
+          "final_full_validation": {
+            "routes": 100,
+            "content_checked": 100
+          },
+          "final_full_correct": true
+        },
+        "complete_workflow_with_publish_ms": 40253.90661700148,
+        "peak_cgroup_exact_bytes": 353300480,
+        "cpu_cgroup_usage_ms": 73823.848,
+        "result_available_on_disk": true
+      }
+    }
+  },
+  "unsupported": [
+    {
+      "tool": "Hugo",
+      "workflow": "incremental_production",
+      "support": "unsupported",
+      "reason": "no native incremental production generation in pinned version; do not substitute full warm build as incremental"
+    },
+    {
+      "tool": "Astro",
+      "workflow": "incremental_production",
+      "support": "unsupported",
+      "reason": "no native incremental production generation in pinned version; do not substitute full warm build as incremental"
+    },
+    {
+      "tool": "VitePress",
+      "workflow": "incremental_production",
+      "support": "unsupported",
+      "reason": "no native incremental production generation in pinned version; do not substitute full warm build as incremental"
+    },
+    {
+      "tool": "Hugo",
+      "workflow": "targeted_production",
+      "support": "unsupported",
+      "reason": "no documented production targeted-page command in pinned version"
+    },
+    {
+      "tool": "Astro",
+      "workflow": "targeted_production",
+      "support": "unsupported",
+      "reason": "no documented production targeted-page command in pinned version"
+    },
+    {
+      "tool": "VitePress",
+      "workflow": "targeted_production",
+      "support": "unsupported",
+      "reason": "no documented production targeted-page command in pinned version"
+    }
+  ],
+  "affected_page_reporting": {
+    "Nift": {
+      "supported": true,
+      "probe": "edit page-1 then run public CLI status commands",
+      "results": {
+        "status -p": {
+          "exit_code": 0,
+          "stdout": "Nift status\n1 of 100 tracked files need rebuilding\n\npage-1\n  \u21b3 dependency changed: content/page-1.html\n\nrun nift build to rebuild this file\n",
+          "stderr": ""
+        },
+        "status": {
+          "exit_code": 0,
+          "stdout": "Nift status\n1 of 100 tracked files need rebuilding\n\npage-1\n  \u21b3 dependency changed: content/page-1.html\n\nrun nift build to rebuild this file\n",
+          "stderr": ""
+        }
+      }
+    },
+    "Hugo": {
+      "supported": false,
+      "reason": "no generic cross-tool affected-page reporting CLI; development-server module graphs are internal and not a portable matched contract"
+    },
+    "Astro": {
+      "supported": false,
+      "reason": "no generic cross-tool affected-page reporting CLI; development-server module graphs are internal and not a portable matched contract"
+    },
+    "VitePress": {
+      "supported": false,
+      "reason": "no generic cross-tool affected-page reporting CLI; development-server module graphs are internal and not a portable matched contract"
+    }
+  }
+}

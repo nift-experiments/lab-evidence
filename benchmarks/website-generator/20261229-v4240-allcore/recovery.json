@@ -1,0 +1,1094 @@
+{
+  "schema": 1,
+  "suite": "interrupted-recovery-v1",
+  "publishable": true,
+  "pilot": false,
+  "full_pages": 1000,
+  "incremental_pages": 5000,
+  "workload": "Interrupted production/incremental build recovery and correctness against independently generated clean-build reference",
+  "methodology": {
+    "interrupt_trigger": "SIGTERM/SIGKILL sent shortly after detecting target page output creation/modification; retries on fresh fixtures if build completed before signal; all attempts retained",
+    "recovery": "normal build command run once without manually clearing cache or repair flags; timed in isolated cgroup",
+    "correctness": "complete recovered output tree compared by relative path, size and SHA-256 against a clean-build reference generated separately from identical source; no stale/missing/corrupted output accepted",
+    "subsequent_incremental": "Nift only: edit page-2, run normal build, require marker update + unrelated output stability; follow-up no-op build must not change output",
+    "phases": "partial output/metadata state at signal is recorded; interruption phase is observed rather than assumed"
+  },
+  "scenarios": {
+    "Nift": {
+      "full_build/SIGTERM": {
+        "tool": "Nift",
+        "scenario": "full_build",
+        "pages": 1000,
+        "signal": "SIGTERM",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGTERM",
+            "activity": {
+              "detected": "output_created",
+              "process_exited_before_activity": false,
+              "observation_ms": 15.094735999809927
+            },
+            "signal_exit_code": 143,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_created",
+          "process_exited_before_activity": false,
+          "observation_ms": 15.094735999809927
+        },
+        "interrupt_exit_code": 143,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 24,
+          "output_bytes_present": 149192,
+          "reference_files": 1000,
+          "missing_vs_reference": 976,
+          "mismatched_vs_reference": 0,
+          "metadata_files_present": {
+            ".nift": 28
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/tools/bin/nift",
+          "build",
+          "--all"
+        ],
+        "recovery_wall_ms": 264.991217,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 18751488,
+        "recovery_wait4_peak_rss_kib": 9472,
+        "recovery_output_files_changed_or_new": 976,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 1000,
+          "recovered_files": 1000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "subsequent_incremental": {
+          "exit_code": 0,
+          "marker_present": true,
+          "unrelated_outputs_unchanged": true,
+          "noop_exit_code": 0,
+          "noop_unchanged": true,
+          "correct": true
+        },
+        "correct": true
+      },
+      "full_build/SIGKILL": {
+        "tool": "Nift",
+        "scenario": "full_build",
+        "pages": 1000,
+        "signal": "SIGKILL",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGKILL",
+            "activity": {
+              "detected": "output_created",
+              "process_exited_before_activity": false,
+              "observation_ms": 12.680890000410727
+            },
+            "signal_exit_code": -9,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_created",
+          "process_exited_before_activity": false,
+          "observation_ms": 12.680890000410727
+        },
+        "interrupt_exit_code": -9,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 30,
+          "output_bytes_present": 186530,
+          "reference_files": 1000,
+          "missing_vs_reference": 970,
+          "mismatched_vs_reference": 0,
+          "metadata_files_present": {
+            ".nift": 34
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/tools/bin/nift",
+          "build",
+          "--all"
+        ],
+        "recovery_wall_ms": 262.090796,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 19419136,
+        "recovery_wait4_peak_rss_kib": 10992,
+        "recovery_output_files_changed_or_new": 970,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 1000,
+          "recovered_files": 1000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "subsequent_incremental": {
+          "exit_code": 0,
+          "marker_present": true,
+          "unrelated_outputs_unchanged": true,
+          "noop_exit_code": 0,
+          "noop_unchanged": true,
+          "correct": true
+        },
+        "correct": true
+      },
+      "single_page_incremental/SIGTERM": {
+        "tool": "Nift",
+        "scenario": "single_page_incremental",
+        "pages": 5000,
+        "signal": "SIGTERM",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGTERM",
+            "activity": {
+              "detected": "short_delay_metadata_or_scan_phase",
+              "observation_ms": 1.073079999514448,
+              "phase_note": "single-page incremental is very fast; trigger interrupts startup/scan/metadata phase rather than a guaranteed partial page write"
+            },
+            "signal_exit_code": -15,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "short_delay_metadata_or_scan_phase",
+          "observation_ms": 1.073079999514448,
+          "phase_note": "single-page incremental is very fast; trigger interrupts startup/scan/metadata phase rather than a guaranteed partial page write"
+        },
+        "interrupt_exit_code": -15,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 5000,
+          "output_bytes_present": 31257240,
+          "reference_files": 5000,
+          "missing_vs_reference": 0,
+          "mismatched_vs_reference": 1,
+          "metadata_files_present": {
+            ".nift": 5003
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/tools/bin/nift",
+          "build"
+        ],
+        "recovery_wall_ms": 99.358388,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 5308416,
+        "recovery_wait4_peak_rss_kib": 10228,
+        "recovery_output_files_changed_or_new": 1,
+        "recovery_pages_reported_by_stdout": 1,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 5000,
+          "recovered_files": 5000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "subsequent_incremental": {
+          "exit_code": 0,
+          "marker_present": true,
+          "unrelated_outputs_unchanged": true,
+          "noop_exit_code": 0,
+          "noop_unchanged": true,
+          "correct": true
+        },
+        "correct": true
+      },
+      "single_page_incremental/SIGKILL": {
+        "tool": "Nift",
+        "scenario": "single_page_incremental",
+        "pages": 5000,
+        "signal": "SIGKILL",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGKILL",
+            "activity": {
+              "detected": "short_delay_metadata_or_scan_phase",
+              "observation_ms": 1.0699690001274575,
+              "phase_note": "single-page incremental is very fast; trigger interrupts startup/scan/metadata phase rather than a guaranteed partial page write"
+            },
+            "signal_exit_code": -9,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "short_delay_metadata_or_scan_phase",
+          "observation_ms": 1.0699690001274575,
+          "phase_note": "single-page incremental is very fast; trigger interrupts startup/scan/metadata phase rather than a guaranteed partial page write"
+        },
+        "interrupt_exit_code": -9,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 5000,
+          "output_bytes_present": 31257240,
+          "reference_files": 5000,
+          "missing_vs_reference": 0,
+          "mismatched_vs_reference": 1,
+          "metadata_files_present": {
+            ".nift": 5003
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/tools/bin/nift",
+          "build"
+        ],
+        "recovery_wall_ms": 100.257882,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 5165056,
+        "recovery_wait4_peak_rss_kib": 10264,
+        "recovery_output_files_changed_or_new": 1,
+        "recovery_pages_reported_by_stdout": 1,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 5000,
+          "recovered_files": 5000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "subsequent_incremental": {
+          "exit_code": 0,
+          "marker_present": true,
+          "unrelated_outputs_unchanged": true,
+          "noop_exit_code": 0,
+          "noop_unchanged": true,
+          "correct": true
+        },
+        "correct": true
+      },
+      "shared_template_rebuild/SIGTERM": {
+        "tool": "Nift",
+        "scenario": "shared_template_rebuild",
+        "pages": 5000,
+        "signal": "SIGTERM",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGTERM",
+            "activity": {
+              "detected": "output_modified",
+              "process_exited_before_activity": false,
+              "observation_ms": 84.28287199967599
+            },
+            "signal_exit_code": 143,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_modified",
+          "process_exited_before_activity": false,
+          "observation_ms": 84.28287199967599
+        },
+        "interrupt_exit_code": 143,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 5000,
+          "output_bytes_present": 31283672,
+          "reference_files": 5000,
+          "missing_vs_reference": 0,
+          "mismatched_vs_reference": 4968,
+          "metadata_files_present": {
+            ".nift": 5003
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/tools/bin/nift",
+          "build"
+        ],
+        "recovery_wall_ms": 1021.338815,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 49332224,
+        "recovery_wait4_peak_rss_kib": 10856,
+        "recovery_output_files_changed_or_new": 4968,
+        "recovery_pages_reported_by_stdout": 4968,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 5000,
+          "recovered_files": 5000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "subsequent_incremental": {
+          "exit_code": 0,
+          "marker_present": true,
+          "unrelated_outputs_unchanged": true,
+          "noop_exit_code": 0,
+          "noop_unchanged": true,
+          "correct": true
+        },
+        "correct": true
+      },
+      "shared_template_rebuild/SIGKILL": {
+        "tool": "Nift",
+        "scenario": "shared_template_rebuild",
+        "pages": 5000,
+        "signal": "SIGKILL",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGKILL",
+            "activity": {
+              "detected": "output_modified",
+              "process_exited_before_activity": false,
+              "observation_ms": 86.06103100009932
+            },
+            "signal_exit_code": -9,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_modified",
+          "process_exited_before_activity": false,
+          "observation_ms": 86.06103100009932
+        },
+        "interrupt_exit_code": -9,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 5000,
+          "output_bytes_present": 31270456,
+          "reference_files": 5000,
+          "missing_vs_reference": 0,
+          "mismatched_vs_reference": 4984,
+          "metadata_files_present": {
+            ".nift": 5004
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/tools/bin/nift",
+          "build"
+        ],
+        "recovery_wall_ms": 1176.016787,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 56811520,
+        "recovery_wait4_peak_rss_kib": 18656,
+        "recovery_output_files_changed_or_new": 4984,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 5000,
+          "recovered_files": 5000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "subsequent_incremental": {
+          "exit_code": 0,
+          "marker_present": true,
+          "unrelated_outputs_unchanged": true,
+          "noop_exit_code": 0,
+          "noop_unchanged": true,
+          "correct": true
+        },
+        "correct": true
+      },
+      "fully_dirty_incremental/SIGTERM": {
+        "tool": "Nift",
+        "scenario": "fully_dirty_incremental",
+        "pages": 5000,
+        "signal": "SIGTERM",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGTERM",
+            "activity": {
+              "detected": "output_modified",
+              "process_exited_before_activity": false,
+              "observation_ms": 84.57637900028203
+            },
+            "signal_exit_code": 143,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_modified",
+          "process_exited_before_activity": false,
+          "observation_ms": 84.57637900028203
+        },
+        "interrupt_exit_code": 143,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 5000,
+          "output_bytes_present": 31257412,
+          "reference_files": 5000,
+          "missing_vs_reference": 0,
+          "mismatched_vs_reference": 4996,
+          "metadata_files_present": {
+            ".nift": 5003
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/tools/bin/nift",
+          "build"
+        ],
+        "recovery_wall_ms": 998.463536,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 49618944,
+        "recovery_wait4_peak_rss_kib": 11008,
+        "recovery_output_files_changed_or_new": 4996,
+        "recovery_pages_reported_by_stdout": 4996,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 5000,
+          "recovered_files": 5000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "subsequent_incremental": {
+          "exit_code": 0,
+          "marker_present": true,
+          "unrelated_outputs_unchanged": true,
+          "noop_exit_code": 0,
+          "noop_unchanged": true,
+          "correct": true
+        },
+        "correct": true
+      },
+      "fully_dirty_incremental/SIGKILL": {
+        "tool": "Nift",
+        "scenario": "fully_dirty_incremental",
+        "pages": 5000,
+        "signal": "SIGKILL",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGKILL",
+            "activity": {
+              "detected": "output_modified",
+              "process_exited_before_activity": false,
+              "observation_ms": 85.75804000065546
+            },
+            "signal_exit_code": -9,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_modified",
+          "process_exited_before_activity": false,
+          "observation_ms": 85.75804000065546
+        },
+        "interrupt_exit_code": -9,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 5000,
+          "output_bytes_present": 31257412,
+          "reference_files": 5000,
+          "missing_vs_reference": 0,
+          "mismatched_vs_reference": 4996,
+          "metadata_files_present": {
+            ".nift": 5004
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/tools/bin/nift",
+          "build"
+        ],
+        "recovery_wall_ms": 1312.270361,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 57135104,
+        "recovery_wait4_peak_rss_kib": 18648,
+        "recovery_output_files_changed_or_new": 4996,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 5000,
+          "recovered_files": 5000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "subsequent_incremental": {
+          "exit_code": 0,
+          "marker_present": true,
+          "unrelated_outputs_unchanged": true,
+          "noop_exit_code": 0,
+          "noop_unchanged": true,
+          "correct": true
+        },
+        "correct": true
+      }
+    },
+    "Hugo": {
+      "full_build/SIGTERM": {
+        "tool": "Hugo",
+        "scenario": "full_build",
+        "pages": 1000,
+        "signal": "SIGTERM",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGTERM",
+            "activity": {
+              "detected": "output_created",
+              "process_exited_before_activity": false,
+              "observation_ms": 212.32980199965823
+            },
+            "signal_exit_code": -15,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_created",
+          "process_exited_before_activity": false,
+          "observation_ms": 212.32980199965823
+        },
+        "interrupt_exit_code": -15,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 77,
+          "output_bytes_present": 88811,
+          "reference_files": 1000,
+          "missing_vs_reference": 923,
+          "mismatched_vs_reference": 1,
+          "metadata_files_present": {
+            "resources": 0
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/website/.benchmark-tools/hugo",
+          "--quiet",
+          "--destination",
+          "public"
+        ],
+        "recovery_wall_ms": 285.145015,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 43524096,
+        "recovery_wait4_peak_rss_kib": 72064,
+        "recovery_output_files_changed_or_new": 924,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 1000,
+          "recovered_files": 1000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "correct": true
+      },
+      "full_build/SIGKILL": {
+        "tool": "Hugo",
+        "scenario": "full_build",
+        "pages": 1000,
+        "signal": "SIGKILL",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGKILL",
+            "activity": {
+              "detected": "output_created",
+              "process_exited_before_activity": false,
+              "observation_ms": 206.41821999925014
+            },
+            "signal_exit_code": -9,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_created",
+          "process_exited_before_activity": false,
+          "observation_ms": 206.41821999925014
+        },
+        "interrupt_exit_code": -9,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 81,
+          "output_bytes_present": 93487,
+          "reference_files": 1000,
+          "missing_vs_reference": 919,
+          "mismatched_vs_reference": 1,
+          "metadata_files_present": {
+            "resources": 0
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/website/.benchmark-tools/hugo",
+          "--quiet",
+          "--destination",
+          "public"
+        ],
+        "recovery_wall_ms": 297.471664,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 41549824,
+        "recovery_wait4_peak_rss_kib": 69888,
+        "recovery_output_files_changed_or_new": 920,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 1000,
+          "recovered_files": 1000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "correct": true
+      }
+    },
+    "Astro": {
+      "full_build/SIGTERM": {
+        "tool": "Astro",
+        "scenario": "full_build",
+        "pages": 1000,
+        "signal": "SIGTERM",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGTERM",
+            "activity": {
+              "detected": "output_created",
+              "process_exited_before_activity": false,
+              "observation_ms": 5123.101199999837
+            },
+            "signal_exit_code": -15,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_created",
+          "process_exited_before_activity": false,
+          "observation_ms": 5123.101199999837
+        },
+        "interrupt_exit_code": -15,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 1009,
+          "output_bytes_present": 3282610,
+          "reference_files": 1000,
+          "missing_vs_reference": 999,
+          "mismatched_vs_reference": 0,
+          "metadata_files_present": {
+            ".astro": 2
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/website/node_modules/.bin/astro",
+          "build",
+          "--silent"
+        ],
+        "recovery_wall_ms": 7181.662572,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 546951168,
+        "recovery_wait4_peak_rss_kib": 597368,
+        "recovery_output_files_changed_or_new": 999,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 1000,
+          "recovered_files": 1000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "correct": true
+      },
+      "full_build/SIGKILL": {
+        "tool": "Astro",
+        "scenario": "full_build",
+        "pages": 1000,
+        "signal": "SIGKILL",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGKILL",
+            "activity": {
+              "detected": "output_created",
+              "process_exited_before_activity": false,
+              "observation_ms": 5324.652998000602
+            },
+            "signal_exit_code": -9,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_created",
+          "process_exited_before_activity": false,
+          "observation_ms": 5324.652998000602
+        },
+        "interrupt_exit_code": -9,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 1009,
+          "output_bytes_present": 3282610,
+          "reference_files": 1000,
+          "missing_vs_reference": 999,
+          "mismatched_vs_reference": 0,
+          "metadata_files_present": {
+            ".astro": 2
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/website/node_modules/.bin/astro",
+          "build",
+          "--silent"
+        ],
+        "recovery_wall_ms": 7382.466677,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 557228032,
+        "recovery_wait4_peak_rss_kib": 613636,
+        "recovery_output_files_changed_or_new": 999,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 1000,
+          "recovered_files": 1000,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "correct": true
+      }
+    },
+    "VitePress": {
+      "full_build/SIGTERM": {
+        "tool": "VitePress",
+        "scenario": "full_build",
+        "pages": 1000,
+        "signal": "SIGTERM",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGTERM",
+            "activity": {
+              "detected": "output_created",
+              "process_exited_before_activity": false,
+              "observation_ms": 9735.077614999682
+            },
+            "signal_exit_code": -15,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_created",
+          "process_exited_before_activity": false,
+          "observation_ms": 9735.077614999682
+        },
+        "interrupt_exit_code": -15,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 2044,
+          "output_bytes_present": 1075696,
+          "reference_files": 3007,
+          "missing_vs_reference": 963,
+          "mismatched_vs_reference": 40,
+          "metadata_files_present": {
+            "docs/.vitepress/cache": 0
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/website/node_modules/.bin/vitepress",
+          "build",
+          "docs"
+        ],
+        "recovery_wall_ms": 12268.240763,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 736567296,
+        "recovery_wait4_peak_rss_kib": 659916,
+        "recovery_output_files_changed_or_new": 1003,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 3007,
+          "recovered_files": 3007,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "correct": true
+      },
+      "full_build/SIGKILL": {
+        "tool": "VitePress",
+        "scenario": "full_build",
+        "pages": 1000,
+        "signal": "SIGKILL",
+        "interrupted": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "completed_before_signal": false,
+            "signal": "SIGKILL",
+            "activity": {
+              "detected": "output_created",
+              "process_exited_before_activity": false,
+              "observation_ms": 9829.28721100052
+            },
+            "signal_exit_code": -9,
+            "graceful_timeout": false,
+            "escalated": false,
+            "interrupted": true
+          }
+        ],
+        "interrupt_activity": {
+          "detected": "output_created",
+          "process_exited_before_activity": false,
+          "observation_ms": 9829.28721100052
+        },
+        "interrupt_exit_code": -9,
+        "graceful_timeout": false,
+        "escalated_to_sigkill": false,
+        "partial_state_at_interrupt": {
+          "output_files_present": 2026,
+          "output_bytes_present": 1075696,
+          "reference_files": 3007,
+          "missing_vs_reference": 981,
+          "mismatched_vs_reference": 22,
+          "metadata_files_present": {
+            "docs/.vitepress/cache": 0
+          }
+        },
+        "recovery_command": [
+          "/opt/campaign/website/node_modules/.bin/vitepress",
+          "build",
+          "docs"
+        ],
+        "recovery_wall_ms": 12275.218772,
+        "recovery_exit_code": 0,
+        "recovery_timeout": false,
+        "recovery_cgroup_exact_peak_bytes": 746700800,
+        "recovery_wait4_peak_rss_kib": 656720,
+        "recovery_output_files_changed_or_new": 1003,
+        "recovery_pages_reported_by_stdout": null,
+        "manual_intervention_required": false,
+        "output_comparison": {
+          "reference_files": 3007,
+          "recovered_files": 3007,
+          "missing": 0,
+          "extra": 0,
+          "mismatched": 0,
+          "correct": true,
+          "missing_examples": [],
+          "extra_examples": [],
+          "mismatch_examples": []
+        },
+        "recovery_correct": true,
+        "missing_or_stale_or_corrupted": false,
+        "correct": true
+      }
+    }
+  },
+  "unsupported": [
+    {
+      "tool": "Hugo",
+      "scenario": "single_page_incremental",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    },
+    {
+      "tool": "Hugo",
+      "scenario": "shared_template_rebuild",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    },
+    {
+      "tool": "Hugo",
+      "scenario": "fully_dirty_incremental",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    },
+    {
+      "tool": "Astro",
+      "scenario": "single_page_incremental",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    },
+    {
+      "tool": "Astro",
+      "scenario": "shared_template_rebuild",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    },
+    {
+      "tool": "Astro",
+      "scenario": "fully_dirty_incremental",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    },
+    {
+      "tool": "VitePress",
+      "scenario": "single_page_incremental",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    },
+    {
+      "tool": "VitePress",
+      "scenario": "shared_template_rebuild",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    },
+    {
+      "tool": "VitePress",
+      "scenario": "fully_dirty_incremental",
+      "support": "unsupported",
+      "reason": "no native incremental production rebuild mode in pinned version; full-build interruption/recovery is measured separately; no artificial incremental timing substituted"
+    }
+  ]
+}
